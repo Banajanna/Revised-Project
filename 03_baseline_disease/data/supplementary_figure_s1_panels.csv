@@ -1,0 +1,53 @@
+cohort,outcome,label,panel_order,gray_p_display,x_max,y_max_pct
+CHARLS,arthre,Arthritis,1,<0.001,10,60.0
+CHARLS,diabe,Diabetes,2,<0.001,10,40.0
+CHARLS,dyslipe,Dyslipidemia,3,=0.124,10,50.0
+CHARLS,digeste,Gastric disease,4,<0.001,10,40.0
+CHARLS,hearte,Heart disease,5,<0.001,10,40.0
+CHARLS,hibpe,Hypertension,6,<0.001,10,60.0
+CHARLS,livere,Liver disease,7,=0.003,10,25.0
+CHARLS,lunge,Lung disease,8,<0.001,10,40.0
+CHARLS,cancre,Malignancy,9,=0.011,10,20.0
+CHARLS,memrye,Memory disease,10,<0.001,10,30.0
+CHARLS,psyche,Psychiatric,11,<0.001,10,15.0
+CHARLS,kidneye,Renal disease,12,<0.001,10,25.0
+CHARLS,stroke,Stroke,13,<0.001,10,20.0
+ELSA,angine,Angina pectoris,1,<0.001,10,10.0
+ELSA,hrtrhme,Arrhythmia,2,<0.001,10,15.0
+ELSA,arthre,Arthritis,3,<0.001,10,40.0
+ELSA,catracte,Cataracts,4,<0.001,10,50.0
+ELSA,diabe,Diabetes,5,<0.001,10,15.0
+ELSA,hearte,Heart disease,6,<0.001,10,25.0
+ELSA,hrtatte,Myocardial infarction,7,<0.001,10,10.0
+ELSA,conhrtfe,Heart failure,8,<0.001,10,5.0
+ELSA,hrtmre,Heart murmur,9,<0.001,10,10.0
+ELSA,hchole,Hyperlipidemia,10,<0.001,10,40.0
+ELSA,hibpe,Hypertension,11,=0.002,10,30.0
+ELSA,lunge,Lung disease,12,<0.001,10,10.0
+ELSA,cancre,Malignancy,13,=0.153,10,12.5
+ELSA,osteoe,Osteoporosis,14,<0.001,10,20.0
+ELSA,parkine,Parkinson's,15,=0.469,10,2.5
+ELSA,psyche,Psychiatric,16,<0.001,10,10.0
+ELSA,stroke,Stroke,17,<0.001,10,10.0
+HRS,alzhee,Alzheimer's,1,<0.001,18,10.0
+HRS,arthre,Arthritis,2,<0.001,18,75.0
+HRS,demene,Dementia,3,<0.001,18,15.0
+HRS,diabe,Diabetes,4,=0.573,18,40.0
+HRS,hearte,Heart disease,5,<0.001,18,50.0
+HRS,lunge,Lung disease,6,<0.001,18,20.0
+HRS,cancre,Malignancy,7,=0.020,18,40.0
+HRS,psyche,Psychiatric,8,<0.001,18,25.0
+HRS,stroke,Stroke,9,<0.001,18,25.0
+SHARE,arthre,Arthritis,1,<0.001,16,75.0
+SHARE,catracte,Cataracts,2,<0.001,16,50.0
+SHARE,diabe,Diabetes,3,<0.001,16,50.0
+SHARE,ulcere,Gastric disease,4,<0.001,16,30.0
+SHARE,hearte,Heart disease,5,<0.001,16,50.0
+SHARE,hchole,Hyperlipidemia,6,<0.001,16,75.0
+SHARE,hibpe,Hypertension,7,<0.001,16,80.0
+SHARE,lunge,Lung disease,8,<0.001,16,30.0
+SHARE,cancre,Malignancy,9,=0.128,16,30.0
+SHARE,parkine,Parkinson's,10,<0.001,16,10.0
+SHARE,psyche,Psychiatric,11,<0.001,16,40.0
+SHARE,kidneye,Renal disease,12,<0.001,16,10.0
+SHARE,stroke,Stroke,13,<0.001,16,25.0

@@ -1,0 +1,109 @@
+"Supplementary Table S4.  Baseline characteristics by complete-case inclusion
+Within each eligible baseline FFI Cox risk set, participants are grouped by whether they have complete data for the M2 covariates at their first valid FFI assessment. Age and baseline FFI are summarized by the mean and standard deviation (SD).",,,,,,,,
+,,,,,,,,
+,,,,,,,,
+Cohort,Target disease,Population,N,Disease events,Mean age (y),Age SD (y),Mean FFI,FFI SD
+CHARLS,Heart Disease,Included in M2,"14,421","2,555",58.0,9.8,0.209,0.148
+CHARLS,Heart Disease,Excluded from M2,"2,576",260,56.0,9.9,0.162,0.168
+CHARLS,Hypertension,Included in M2,"12,249","3,651",57.4,9.7,0.206,0.145
+CHARLS,Hypertension,Excluded from M2,"2,154",356,55.3,9.6,0.148,0.149
+CHARLS,Dyslipidemia,Included in M2,"14,403","3,335",58.3,9.9,0.215,0.152
+CHARLS,Dyslipidemia,Excluded from M2,"2,434",347,56.2,10.1,0.166,0.170
+CHARLS,Diabetes,Included in M2,"15,328","1,963",58.2,9.9,0.216,0.152
+CHARLS,Diabetes,Excluded from M2,"2,667",166,56.3,10.1,0.168,0.170
+CHARLS,Malignancy,Included in M2,"16,256",479,58.3,9.8,0.218,0.153
+CHARLS,Malignancy,Excluded from M2,"2,894",62,56.5,10.0,0.172,0.173
+CHARLS,Lung Disease,Included in M2,"14,827","2,152",58.0,9.7,0.211,0.150
+CHARLS,Lung Disease,Excluded from M2,"2,650",216,56.1,9.8,0.163,0.168
+CHARLS,Liver Disease,Included in M2,"15,758","1,178",58.3,9.8,0.216,0.152
+CHARLS,Liver Disease,Excluded from M2,"2,792",118,56.6,10.1,0.172,0.174
+CHARLS,Stroke,Included in M2,"16,056","1,293",58.2,9.8,0.215,0.150
+CHARLS,Stroke,Excluded from M2,"2,809",127,56.3,9.9,0.164,0.162
+CHARLS,Renal Disease,Included in M2,"15,454","1,648",58.3,9.9,0.215,0.151
+CHARLS,Renal Disease,Excluded from M2,"2,729",164,56.5,10.0,0.167,0.170
+CHARLS,Gastric Disease,Included in M2,"12,649","2,839",58.4,9.9,0.207,0.148
+CHARLS,Gastric Disease,Excluded from M2,"2,296",319,56.4,10.0,0.163,0.169
+CHARLS,Psychiatric,Included in M2,"16,210",583,58.3,9.8,0.217,0.152
+CHARLS,Psychiatric,Excluded from M2,"2,876",71,56.6,10.0,0.170,0.171
+CHARLS,Memory Disease,Included in M2,"16,184","1,132",58.2,9.8,0.215,0.150
+CHARLS,Memory Disease,Excluded from M2,"2,864",136,56.3,9.9,0.167,0.166
+CHARLS,Arthritis,Included in M2,"10,961","3,247",57.8,10.0,0.192,0.139
+CHARLS,Arthritis,Excluded from M2,"2,129",302,55.6,9.7,0.142,0.147
+ELSA,Heart Disease,Included in M2,"2,996",413,58.6,7.4,0.140,0.120
+ELSA,Heart Disease,Excluded from M2,"2,070",208,59.8,9.1,0.141,0.153
+ELSA,Hypertension,Included in M2,"5,676","1,292",61.6,8.7,0.157,0.128
+ELSA,Hypertension,Excluded from M2,"2,297",417,61.5,10.1,0.161,0.157
+ELSA,Diabetes,Included in M2,"8,071",652,62.7,9.0,0.170,0.136
+ELSA,Diabetes,Excluded from M2,"3,388",253,63.1,10.4,0.181,0.168
+ELSA,Malignancy,Included in M2,"8,113",842,62.7,9.0,0.174,0.140
+ELSA,Malignancy,Excluded from M2,"3,473",261,63.0,10.3,0.185,0.172
+ELSA,Lung Disease,Included in M2,"8,254",420,62.7,9.0,0.170,0.136
+ELSA,Lung Disease,Excluded from M2,"3,539",117,63.1,10.4,0.183,0.169
+ELSA,Hyperlipidemia,Included in M2,"6,965","2,162",62.7,9.1,0.169,0.137
+ELSA,Hyperlipidemia,Excluded from M2,"2,863",625,63.2,10.7,0.182,0.168
+ELSA,Stroke,Included in M2,"8,436",403,62.7,9.0,0.172,0.137
+ELSA,Stroke,Excluded from M2,"3,586",149,63.0,10.3,0.182,0.166
+ELSA,Cataracts,Included in M2,"7,688","2,468",61.6,8.3,0.164,0.133
+ELSA,Cataracts,Excluded from M2,"3,212",806,61.7,9.5,0.172,0.162
+ELSA,Psychiatric,Included in M2,"7,958",320,63.1,9.2,0.172,0.137
+ELSA,Psychiatric,Excluded from M2,"3,356",149,63.7,10.5,0.182,0.167
+ELSA,Parkinson's,Included in M2,"8,635",90,62.9,9.1,0.175,0.140
+ELSA,Parkinson's,Excluded from M2,"3,702",29,63.3,10.4,0.188,0.171
+ELSA,Arthritis,Included in M2,"6,112","1,374",61.8,8.7,0.139,0.108
+ELSA,Arthritis,Excluded from M2,"2,543",456,61.7,9.9,0.138,0.137
+ELSA,Angina Pectoris,Included in M2,"7,925",258,62.4,8.9,0.167,0.134
+ELSA,Angina Pectoris,Excluded from M2,"2,911",75,61.7,10.2,0.183,0.168
+ELSA,Myocardial Infarction,Included in M2,"8,296",281,62.6,9.0,0.172,0.138
+ELSA,Myocardial Infarction,Excluded from M2,"3,567",108,63.0,10.3,0.184,0.169
+ELSA,Heart Failure,Included in M2,"8,639",117,62.9,9.1,0.176,0.140
+ELSA,Heart Failure,Excluded from M2,"3,697",40,63.3,10.4,0.187,0.170
+ELSA,Heart Murmur,Included in M2,"8,359",267,62.8,9.0,0.174,0.139
+ELSA,Heart Murmur,Excluded from M2,"3,547",96,63.2,10.3,0.185,0.170
+ELSA,Arrhythmia,Included in M2,"8,104",805,62.7,9.0,0.172,0.138
+ELSA,Arrhythmia,Excluded from M2,"3,445",250,62.9,10.2,0.182,0.167
+ELSA,Osteoporosis,Included in M2,"8,291",587,62.7,9.0,0.170,0.136
+ELSA,Osteoporosis,Excluded from M2,"3,530",215,63.0,10.2,0.181,0.167
+HRS,Heart Disease,Included in M2,"17,172","2,680",61.0,10.1,0.201,0.154
+HRS,Heart Disease,Excluded from M2,"2,514",590,65.0,11.5,0.228,0.187
+HRS,Diabetes,Included in M2,"16,833","2,339",61.8,10.6,0.203,0.155
+HRS,Diabetes,Excluded from M2,"2,551",404,66.5,11.8,0.229,0.188
+HRS,Malignancy,Included in M2,"18,535","1,798",61.5,10.3,0.213,0.163
+HRS,Malignancy,Excluded from M2,"2,872",336,65.5,11.5,0.247,0.198
+HRS,Lung Disease,Included in M2,"19,177","1,348",61.9,10.5,0.206,0.156
+HRS,Lung Disease,Excluded from M2,"2,994",256,66.2,11.7,0.239,0.193
+HRS,Stroke,Included in M2,"19,567","1,307",61.8,10.4,0.210,0.159
+HRS,Stroke,Excluded from M2,"3,011",311,65.9,11.5,0.240,0.191
+HRS,Psychiatric,Included in M2,"17,356","1,535",62.5,10.6,0.198,0.149
+HRS,Psychiatric,Excluded from M2,"2,825",312,66.8,11.7,0.235,0.188
+HRS,Arthritis,Included in M2,"10,897","3,229",59.3,9.9,0.156,0.124
+HRS,Arthritis,Excluded from M2,"1,391",546,63.5,11.7,0.171,0.162
+HRS,Alzheimer's,Included in M2,"9,529",75,56.5,8.0,0.205,0.172
+HRS,Alzheimer's,Excluded from M2,724,6,57.1,8.5,0.295,0.234
+HRS,Dementia,Included in M2,"9,444",211,56.5,7.9,0.202,0.169
+HRS,Dementia,Excluded from M2,716,15,57.1,8.5,0.291,0.232
+SHARE,Heart Disease,Included in M2,"70,891","9,154",62.4,9.8,0.158,0.130
+SHARE,Heart Disease,Excluded from M2,"2,264",314,65.1,11.2,0.205,0.184
+SHARE,Hypertension,Included in M2,"51,559","15,808",61.6,9.9,0.151,0.126
+SHARE,Hypertension,Excluded from M2,"1,557",559,64.6,11.6,0.196,0.184
+SHARE,Diabetes,Included in M2,"71,773","6,552",62.8,10.0,0.161,0.133
+SHARE,Diabetes,Excluded from M2,"2,258",279,65.7,11.5,0.211,0.190
+SHARE,Malignancy,Included in M2,"75,829","5,524",63.0,10.0,0.167,0.139
+SHARE,Malignancy,Excluded from M2,"2,484",173,66.1,11.5,0.221,0.196
+SHARE,Lung Disease,Included in M2,"76,043","5,300",63.0,10.0,0.164,0.136
+SHARE,Lung Disease,Excluded from M2,"2,456",217,66.0,11.4,0.216,0.193
+SHARE,Stroke,Included in M2,"77,498","4,665",63.0,10.0,0.163,0.132
+SHARE,Stroke,Excluded from M2,"2,483",162,65.9,11.4,0.214,0.189
+SHARE,Renal Disease,Excluded from M2,79,0,66.8,12.7,0.251,0.236
+SHARE,Renal Disease,Included in M2,"5,073",84,61.7,9.7,0.154,0.129
+SHARE,Parkinson's,Included in M2,"79,975",919,63.1,10.0,0.168,0.138
+SHARE,Parkinson's,Excluded from M2,"2,577",39,66.1,11.4,0.221,0.195
+SHARE,Psychiatric,Included in M2,"52,117","4,234",63.3,10.0,0.164,0.135
+SHARE,Psychiatric,Excluded from M2,"1,978",210,65.9,11.4,0.209,0.192
+SHARE,Cataracts,Included in M2,"74,052","9,120",62.4,9.6,0.161,0.134
+SHARE,Cataracts,Excluded from M2,"2,338",328,65.0,11.1,0.207,0.188
+SHARE,Gastric Disease,Included in M2,"75,501","3,564",63.1,10.0,0.165,0.137
+SHARE,Gastric Disease,Excluded from M2,"2,440",122,65.9,11.4,0.218,0.195
+SHARE,Arthritis,Included in M2,"63,314","17,243",62.4,9.9,0.146,0.122
+SHARE,Arthritis,Excluded from M2,"1,954",613,64.9,11.3,0.192,0.181
+SHARE,Hyperlipidemia,Included in M2,"62,429","14,060",62.7,10.2,0.161,0.135
+SHARE,Hyperlipidemia,Excluded from M2,"1,977",457,65.5,11.6,0.211,0.192

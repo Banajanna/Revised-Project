@@ -1,0 +1,45 @@
+"Supplementary Table S5. Concurrent validity of the functional frailty index
+Each participant contributed the first eligible FFI visit. Low self-rated health was defined as either of the two poorest response categories. Fall-related measures differed by cohort. Odds ratios (ORs) and Wald 95% confidence intervals (CIs) are per 0.10 higher FFI. Disease-burden models add the number of positive target diagnoses and the number assessed, require at least one target diagnosis with known status and omit constant predictors.",,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+Availability of validation measures,,,,,,,,,,
+Cohort,Fall-related measure,,"Eligible at first FFI visit, n","Target
+diagnoses","Health
+available, n","Fall data
+available, n","All targets
+assessed, n","All targets
+negative, n","Age ≥50 years, n",
+CHARLS,Reported fall,,"23,579",13,"23,062","23,453","20,006","6,469","17,062",
+ELSA,Fall in the past two years,,"13,937",17,"13,934","6,315","5,922","2,076","13,709",
+HRS,Fall in the past two years,,"26,083",9,"26,067","10,490","11,408","4,259","24,703",
+SHARE,Bothered by falling in the past six months,,"136,267",13,"136,153","136,196","29,238","8,983","131,566",
+,,,,,,,,,,
+Associations per 0.10 higher FFI,,,,,,,,,,
+Cohort,Outcome,Sample,Adjustment,"Eligible, n","Analysed, n","Positive, n",OR,95% CI lower,95% CI upper,P value
+CHARLS,Low self-rated health,First eligible visit,Age and sex,"23,579","23,062","5,737",2.105,2.048,2.163,<1E-300
+CHARLS,Low self-rated health,First eligible visit,"Age, sex and measured disease burden","23,579","20,608","5,275",1.950,1.895,2.007,<1E-300
+CHARLS,Reported fall,First eligible visit,Age and sex,"23,579","23,453","4,262",1.313,1.285,1.342,3.66E-132
+CHARLS,Reported fall,First eligible visit,"Age, sex and measured disease burden","23,579","20,956","3,891",1.257,1.228,1.286,2.30E-81
+CHARLS,Low self-rated health,All target diagnoses observed and negative,Age and sex,"6,469","6,304",626,2.200,2.042,2.369,2.58E-96
+CHARLS,Low self-rated health,Age ≥50 at first eligible visit,"Age, sex and measured disease burden","17,062","15,765","4,348",1.902,1.844,1.961,<1E-300
+ELSA,Low self-rated health,First eligible visit,Age and sex,"13,937","13,934","3,498",2.772,2.661,2.889,<1E-300
+ELSA,Low self-rated health,First eligible visit,"Age, sex and measured disease burden","13,937","13,934","3,498",2.405,2.305,2.509,<1E-300
+ELSA,Fall in the past two years,First eligible visit,Age and sex,"13,937","6,315","1,958",1.345,1.296,1.395,6.88E-56
+ELSA,Fall in the past two years,First eligible visit,"Age, sex and measured disease burden","13,937","6,315","1,958",1.314,1.262,1.368,1.11E-40
+ELSA,Low self-rated health,All target diagnoses observed and negative,Age and sex,"2,076","2,076",144,3.936,3.165,4.894,6.66E-35
+ELSA,Low self-rated health,Age ≥50 at first eligible visit,"Age, sex and measured disease burden","13,709","13,706","3,470",2.403,2.303,2.508,<1E-300
+HRS,Low self-rated health,First eligible visit,Age and sex,"26,083","26,067","7,531",2.288,2.235,2.342,<1E-300
+HRS,Low self-rated health,First eligible visit,"Age, sex and measured disease burden","26,083","26,067","7,531",2.037,1.988,2.087,<1E-300
+HRS,Fall in the past two years,First eligible visit,Age and sex,"26,083","10,490","3,636",1.361,1.325,1.397,8.77E-116
+HRS,Fall in the past two years,First eligible visit,"Age, sex and measured disease burden","26,083","10,490","3,636",1.289,1.252,1.327,3.31E-66
+HRS,Low self-rated health,All target diagnoses observed and negative,Age and sex,"4,259","4,256",559,2.406,2.202,2.629,6.72E-84
+HRS,Low self-rated health,Age ≥50 at first eligible visit,"Age, sex and measured disease burden","24,703","24,687","7,196",2.041,1.991,2.093,<1E-300
+SHARE,Low self-rated health,First eligible visit,Age and sex,"136,267","136,153","50,614",2.781,2.741,2.822,<1E-300
+SHARE,Low self-rated health,First eligible visit,"Age, sex and measured disease burden","136,267","136,099","50,594",2.407,2.372,2.443,<1E-300
+SHARE,Bothered by falling in the past six months,First eligible visit,Age and sex,"136,267","136,196","6,970",1.585,1.566,1.604,<1E-300
+SHARE,Bothered by falling in the past six months,First eligible visit,"Age, sex and measured disease burden","136,267","136,149","6,968",1.496,1.477,1.515,<1E-300
+SHARE,Low self-rated health,All target diagnoses observed and negative,Age and sex,"8,983","8,982","1,256",3.020,2.770,3.294,5.30E-138
+SHARE,Low self-rated health,Age ≥50 at first eligible visit,"Age, sex and measured disease burden","131,566","131,405","49,834",2.400,2.364,2.436,<1E-300
+,,,,,,,,,,
+"Note. No consecutive eligible FFI assessments were within 3 months in any cohort (0 of 293,798 pairs), so short-term test–retest reliability could not be estimated. P values that underflowed to zero are displayed as <1E-300.",,,,,,,,,,

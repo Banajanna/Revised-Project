@@ -1,0 +1,16 @@
+stage,cohort,count
+source,CHARLS,25873
+source,ELSA,19802
+source,HRS,36529
+source,SHARE,136843
+source,All,219047
+valid_baseline_ffi,CHARLS,23579
+valid_baseline_ffi,ELSA,13937
+valid_baseline_ffi,HRS,26083
+valid_baseline_ffi,SHARE,136267
+valid_baseline_ffi,All,199866
+repeated_ffi,All,129890
+repeated_function_and_cognition,All,95878
+no_shared_visit,All,92
+bivariate_total,All,95786
+cohort_disease_combinations,All,52

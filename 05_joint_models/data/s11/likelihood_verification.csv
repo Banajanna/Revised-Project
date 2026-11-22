@@ -1,0 +1,10 @@
+"Supplementary Table S11. Delayed-entry longitudinal–survival joint models — warm-start and independent-integration checks
+One fully adjusted fit per cohort was re-evaluated on a fixed quadrature grid and reoptimized starting from its fitted parameter estimates.
+Independent numerical integration and the compiled 19-node likelihood were compared in five participants per fit. Negative log likelihood (NLL) is averaged over those participants.",,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,
+Cohort,Outcome,Survival adjustment tier,Longitudinal time function,Association structure,Participants,Disease events,Longitudinal FFI observations,Min entry years,Max entry years,Fitted log likelihood,Fixed-grid log likelihood,Warm-start log likelihood,Max. warm-start |Δ log HR|,Optimizer code,"Independent check, participants",Independent mean NLL,Compiled mean NLL,Compiled minus independent mean NLL
+CHARLS,Stroke,M2,Quadratic,Current value,"16,005","1,088","50,402",1.3333,7.1667,-81418.0153,-81418.0212,-81418.0212,1.78E-07,0,5.0000,6.2711,6.2711,-1.02E-08
+ELSA,Heart Disease,M2,Linear,Instantaneous slope,"5,988",906,"26,201",[withheld],[withheld],-36041.1524,-36041.1524,-36041.1524,7.84E-08,0,5.0000,6.5499,6.5499,0.00E+00
+HRS,Dementia,M2,Natural cubic spline,Current value and slope,"13,173",739,"37,174",1.8333,12.8333,-60288.0942,-60288.1144,-60288.1144,3.55E-06,0,5.0000,6.9513,6.9513,-1.09E-07
+SHARE,Renal Disease,M2,Quadratic,Random intercept and slope,"30,506",566,"136,562",1.1667,13.4167,-197876.6240,-197876.6240,-197876.6240,5.74E-08,0,5.0000,6.8176,6.8176,2.66E-15

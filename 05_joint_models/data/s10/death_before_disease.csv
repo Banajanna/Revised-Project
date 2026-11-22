@@ -1,0 +1,65 @@
+"Supplementary Table S10. Delayed-entry cause-specific Cox models for death before first recorded disease
+Fourteen cohort–outcome pairs are analysed using time since the first valid FFI, with risk starting at disease-specific longitudinal eligibility. The models adjust for age, sex, education, marital status, smoking, alcohol use and body mass index.
+The latest observed FFI at or before risk entry and the least-squares FFI slope estimated through entry are fitted in separate models. First recorded disease censors the death analysis. Supplementary Table S6 defines the wave-supported and linked-death rules.
+HRs are scaled to 0.10 higher FFI or 0.01 FFI units per year higher slope. Limits are nominal 95% Wald intervals. The proportional-hazards (PH) P value is exposure-specific. Fit warnings are shown with the corresponding estimate.",,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+Cohort,Disease outcome,Death window,FFI marker available by risk entry,FFI increment,Participants,First recorded disease events,Deaths before first positive,Censored,Person-years,Cause-specific death HR,Lower 95% CI,Upper 95% CI,Nominal Wald P,Exposure PH P,Fit status,Model note
+CHARLS,Lung Disease,Linked death,Latest observed FFI by entry,0.1,"14,559","1,673",619,"12,267","73,856.3",1.197,1.142,1.254,4.54E-14,8.06E-01,ok,
+CHARLS,Lung Disease,Linked death,Observed FFI slope through entry,0.01,"14,559","1,673",619,"12,267","73,856.3",1.009,0.996,1.022,1.60E-01,1.00E+00,ok,
+CHARLS,Lung Disease,Survey-supported,Latest observed FFI by entry,0.1,"14,559","1,673",619,"12,267","73,856.3",1.197,1.142,1.254,4.54E-14,8.06E-01,ok,
+CHARLS,Lung Disease,Survey-supported,Observed FFI slope through entry,0.01,"14,559","1,673",619,"12,267","73,856.3",1.009,0.996,1.022,1.60E-01,1.00E+00,ok,
+CHARLS,Memory Disease,Linked death,Latest observed FFI by entry,0.1,"16,188",933,783,"14,472","84,327.6",1.203,1.155,1.254,1.66E-18,5.65E-01,ok,
+CHARLS,Memory Disease,Linked death,Observed FFI slope through entry,0.01,"16,188",933,783,"14,472","84,327.6",1.019,1.008,1.030,9.35E-04,7.53E-01,ok,
+CHARLS,Memory Disease,Survey-supported,Latest observed FFI by entry,0.1,"16,188",933,782,"14,473","84,323.2",1.202,1.154,1.253,2.51E-18,5.22E-01,ok,
+CHARLS,Memory Disease,Survey-supported,Observed FFI slope through entry,0.01,"16,188",933,782,"14,473","84,323.2",1.019,1.007,1.030,1.10E-03,8.32E-01,ok,
+CHARLS,Stroke,Linked death,Latest observed FFI by entry,0.1,"16,005","1,088",776,"14,141","82,872.3",1.212,1.162,1.264,1.86E-19,9.31E-01,ok,
+CHARLS,Stroke,Linked death,Observed FFI slope through entry,0.01,"16,005","1,088",776,"14,141","82,872.3",1.020,1.009,1.031,5.19E-04,9.97E-01,ok,
+CHARLS,Stroke,Survey-supported,Latest observed FFI by entry,0.1,"16,005","1,088",775,"14,142","82,867.9",1.211,1.162,1.263,2.84E-19,8.79E-01,ok,
+CHARLS,Stroke,Survey-supported,Observed FFI slope through entry,0.01,"16,005","1,088",775,"14,142","82,867.9",1.020,1.008,1.031,6.14E-04,9.13E-01,ok,
+ELSA,Heart Failure,Linked death,Latest observed FFI by entry,0.1,"5,987",19,34,"5,934","18,249.4",1.286,1.030,1.605,2.61E-02,1.90E-01,warning,Sparse competing deaths relative to fitted model degrees of freedom
+ELSA,Heart Failure,Linked death,Observed FFI slope through entry,0.01,"5,987",19,34,"5,934","18,249.4",1.151,1.017,1.304,2.65E-02,4.68E-01,warning,Sparse competing deaths relative to fitted model degrees of freedom
+ELSA,Heart Failure,Survey-supported,Latest observed FFI by entry,0.1,"5,987",19,34,"5,934","18,249.4",1.286,1.030,1.605,2.61E-02,1.90E-01,warning,Sparse competing deaths relative to fitted model degrees of freedom
+ELSA,Heart Failure,Survey-supported,Observed FFI slope through entry,0.01,"5,987",19,34,"5,934","18,249.4",1.151,1.017,1.304,2.65E-02,4.68E-01,warning,Sparse competing deaths relative to fitted model degrees of freedom
+ELSA,Lung Disease,Linked death,Latest observed FFI by entry,0.1,"5,667",89,29,"5,549","17,155.9",1.208,0.924,1.580,1.67E-01,1.03E-01,warning,Sparse competing deaths relative to fitted model degrees of freedom
+ELSA,Lung Disease,Linked death,Observed FFI slope through entry,0.01,"5,667",89,29,"5,549","17,155.9",1.205,1.054,1.379,6.46E-03,2.92E-01,warning,Sparse competing deaths relative to fitted model degrees of freedom
+ELSA,Lung Disease,Survey-supported,Latest observed FFI by entry,0.1,"5,667",89,29,"5,549","17,155.9",1.208,0.924,1.580,1.67E-01,1.03E-01,warning,Sparse competing deaths relative to fitted model degrees of freedom
+ELSA,Lung Disease,Survey-supported,Observed FFI slope through entry,0.01,"5,667",89,29,"5,549","17,155.9",1.205,1.054,1.379,6.46E-03,2.92E-01,warning,Sparse competing deaths relative to fitted model degrees of freedom
+ELSA,Parkinson's,Linked death,Latest observed FFI by entry,0.1,"5,979",16,34,"5,929","18,215.6",1.212,0.959,1.532,1.08E-01,2.25E-01,warning,Sparse competing deaths relative to fitted model degrees of freedom
+ELSA,Parkinson's,Linked death,Observed FFI slope through entry,0.01,"5,979",16,34,"5,929","18,215.6",1.142,1.008,1.295,3.77E-02,5.61E-01,warning,Sparse competing deaths relative to fitted model degrees of freedom
+ELSA,Parkinson's,Survey-supported,Latest observed FFI by entry,0.1,"5,979",16,34,"5,929","18,215.6",1.212,0.959,1.532,1.08E-01,2.25E-01,warning,Sparse competing deaths relative to fitted model degrees of freedom
+ELSA,Parkinson's,Survey-supported,Observed FFI slope through entry,0.01,"5,979",16,34,"5,929","18,215.6",1.142,1.008,1.295,3.77E-02,5.61E-01,warning,Sparse competing deaths relative to fitted model degrees of freedom
+ELSA,Stroke,Linked death,Latest observed FFI by entry,0.1,"5,806",93,31,"5,682","17,562.3",1.315,1.010,1.713,4.21E-02,7.52E-01,warning,Sparse competing deaths relative to fitted model degrees of freedom
+ELSA,Stroke,Linked death,Observed FFI slope through entry,0.01,"5,806",93,31,"5,682","17,562.3",1.154,1.011,1.318,3.35E-02,9.83E-01,warning,Sparse competing deaths relative to fitted model degrees of freedom
+ELSA,Stroke,Survey-supported,Latest observed FFI by entry,0.1,"5,806",93,31,"5,682","17,562.3",1.315,1.010,1.713,4.21E-02,7.52E-01,warning,Sparse competing deaths relative to fitted model degrees of freedom
+ELSA,Stroke,Survey-supported,Observed FFI slope through entry,0.01,"5,806",93,31,"5,682","17,562.3",1.154,1.011,1.318,3.35E-02,9.83E-01,warning,Sparse competing deaths relative to fitted model degrees of freedom
+HRS,Alzheimer's,Linked death,Latest observed FFI by entry,0.1,"13,320",298,"2,163","10,859","86,162.2",1.270,1.239,1.303,8.88E-79,7.68E-01,ok,
+HRS,Alzheimer's,Linked death,Observed FFI slope through entry,0.01,"13,320",298,"2,163","10,859","86,162.2",1.075,1.059,1.092,2.20E-21,4.92E-01,ok,
+HRS,Alzheimer's,Survey-supported,Latest observed FFI by entry,0.1,"13,320",298,"2,038","10,984","85,643.8",1.278,1.245,1.311,2.42E-78,4.68E-01,ok,
+HRS,Alzheimer's,Survey-supported,Observed FFI slope through entry,0.01,"13,320",298,"2,038","10,984","85,643.8",1.078,1.061,1.094,2.04E-21,9.44E-01,ok,
+HRS,Dementia,Linked death,Latest observed FFI by entry,0.1,"13,173",739,"1,919","10,515","84,417.5",1.286,1.252,1.321,4.88E-75,4.53E-01,ok,
+HRS,Dementia,Linked death,Observed FFI slope through entry,0.01,"13,173",739,"1,919","10,515","84,417.5",1.075,1.058,1.093,1.10E-18,7.13E-01,ok,
+HRS,Dementia,Survey-supported,Latest observed FFI by entry,0.1,"13,173",739,"1,812","10,622","83,974.4",1.293,1.258,1.329,4.70E-75,2.76E-01,ok,
+HRS,Dementia,Survey-supported,Observed FFI slope through entry,0.01,"13,173",739,"1,812","10,622","83,974.4",1.076,1.058,1.094,3.45E-18,9.37E-01,ok,
+HRS,Lung Disease,Linked death,Latest observed FFI by entry,0.1,"12,165",690,"1,798","9,677","78,530.2",1.252,1.217,1.288,2.74E-54,1.85E-01,ok,
+HRS,Lung Disease,Linked death,Observed FFI slope through entry,0.01,"12,165",690,"1,798","9,677","78,530.2",1.067,1.050,1.085,4.54E-15,5.07E-02,ok,
+HRS,Lung Disease,Survey-supported,Latest observed FFI by entry,0.1,"12,165",690,"1,686","9,789","78,055.7",1.260,1.224,1.297,2.28E-54,8.91E-02,ok,
+HRS,Lung Disease,Survey-supported,Observed FFI slope through entry,0.01,"12,165",690,"1,686","9,789","78,055.7",1.072,1.054,1.090,3.26E-16,4.10E-01,ok,
+HRS,Stroke,Linked death,Latest observed FFI by entry,0.1,"12,437",662,"1,848","9,927","80,201.7",1.265,1.231,1.301,3.32E-62,9.58E-01,ok,
+HRS,Stroke,Linked death,Observed FFI slope through entry,0.01,"12,437",662,"1,848","9,927","80,201.7",1.070,1.052,1.087,7.18E-16,1.03E-02,ok,
+HRS,Stroke,Survey-supported,Latest observed FFI by entry,0.1,"12,437",662,"1,725","10,050","79,693.7",1.273,1.237,1.310,2.09E-61,8.21E-01,ok,
+HRS,Stroke,Survey-supported,Observed FFI slope through entry,0.01,"12,437",662,"1,725","10,050","79,693.7",1.073,1.055,1.092,2.36E-16,8.09E-02,ok,
+SHARE,Lung Disease,Linked death,Latest observed FFI by entry,0.1,"46,211","2,728","3,906","39,577","296,267.7",1.226,1.205,1.248,1.66E-114,7.06E-01,ok,
+SHARE,Lung Disease,Linked death,Observed FFI slope through entry,0.01,"46,211","2,728","3,906","39,577","296,267.7",1.024,1.017,1.030,6.37E-13,7.31E-01,ok,
+SHARE,Lung Disease,Survey-supported,Latest observed FFI by entry,0.1,"46,211","2,728","3,238","40,245","293,620.2",1.241,1.218,1.265,7.04E-110,8.73E-01,ok,
+SHARE,Lung Disease,Survey-supported,Observed FFI slope through entry,0.01,"46,211","2,728","3,238","40,245","293,620.2",1.025,1.018,1.032,2.01E-12,8.36E-01,ok,
+SHARE,Parkinson's,Linked death,Latest observed FFI by entry,0.1,"49,855",547,"4,811","44,497","323,416.9",1.237,1.217,1.256,2.01E-155,8.02E-01,ok,
+SHARE,Parkinson's,Linked death,Observed FFI slope through entry,0.01,"49,855",547,"4,811","44,497","323,416.9",1.023,1.017,1.029,9.75E-15,7.36E-01,ok,
+SHARE,Parkinson's,Survey-supported,Latest observed FFI by entry,0.1,"49,855",547,"4,002","45,306","320,250.8",1.251,1.230,1.273,7.00E-149,6.42E-01,ok,
+SHARE,Parkinson's,Survey-supported,Observed FFI slope through entry,0.01,"49,855",547,"4,002","45,306","320,250.8",1.024,1.017,1.030,1.08E-13,8.85E-01,ok,
+SHARE,Stroke,Linked death,Latest observed FFI by entry,0.1,"47,556","2,630","3,995","40,931","305,628.3",1.238,1.215,1.261,1.82E-111,6.26E-01,ok,
+SHARE,Stroke,Linked death,Observed FFI slope through entry,0.01,"47,556","2,630","3,995","40,931","305,628.3",1.020,1.013,1.027,2.78E-09,1.39E-01,ok,
+SHARE,Stroke,Survey-supported,Latest observed FFI by entry,0.1,"47,556","2,630","3,306","41,620","302,927.6",1.250,1.225,1.275,8.72E-105,9.15E-01,ok,
+SHARE,Stroke,Survey-supported,Observed FFI slope through entry,0.01,"47,556","2,630","3,306","41,620","302,927.6",1.021,1.014,1.029,8.99E-09,5.42E-01,ok,

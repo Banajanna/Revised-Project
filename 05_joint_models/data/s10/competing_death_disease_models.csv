@@ -1,0 +1,16 @@
+"Supplementary Table S10. Matched longitudinal–survival joint models for disease and competing death
+Five model comparisons cover three cohort–outcome pairs under the survey-supported death window. Both matched fits use the same people, FFI records, entry, exit, covariates and baseline hazard cutpoints.
+The main disease-model HR comes from the fully adjusted quadratic-time joint analysis in Supplementary Table S8. The matched disease-only fit censors at death. The shared-death fit adds a death hazard linked to latent current FFI. The death HR is per 0.10 higher latent current FFI.
+Disease HR changes compare the shared-death fit with the matched disease-only fit. These changes are descriptive. The current-value and slope model estimates each disease association conditional on the other. Intervals are nominal 95% confidence intervals.",,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,
+Cohort,Outcome,Disease association structure,Disease coefficient and FFI increment,Matched people,Disease events,Competing deaths,FFI visits,Data cutoff,Main disease-model HR,Main model lower 95% CI,Main model upper 95% CI,Matched disease-only HR,Disease-only lower 95% CI,Disease-only upper 95% CI,Disease HR with shared death,Shared-death lower 95% CI,Shared-death upper 95% CI,Shared-model death HR,Death HR lower 95% CI,Death HR upper 95% CI,Disease log HR change,Relative disease HR change (%)
+CHARLS,Stroke,Current value,Current FFI (+0.10),"16,005","1,088",775,"50,402",2020-12,1.442,1.382,1.504,1.423,1.364,1.484,1.426,1.367,1.487,1.415,1.350,1.484,0.002,0.194
+CHARLS,Stroke,Value + slope,Current FFI (+0.10),"16,005","1,088",775,"50,402",2020-12,1.537,1.418,1.667,1.558,1.434,1.692,1.548,1.428,1.677,1.414,1.348,1.482,-0.006,-0.635
+CHARLS,Stroke,Value + slope,Annual slope (+0.01/year),"16,005","1,088",775,"50,402",2020-12,0.876,0.759,1.011,0.831,0.717,0.964,0.847,0.736,0.974,1.414,1.348,1.482,0.018,1.866
+HRS,Dementia,Current value,Current FFI (+0.10),"13,173",739,"1,812","37,174",2021-05,1.359,1.288,1.433,1.321,1.252,1.393,1.321,1.252,1.394,1.430,1.384,1.477,0.001,0.058
+HRS,Dementia,Value + slope,Current FFI (+0.10),"13,173",739,"1,812","37,174",2021-05,1.320,1.235,1.410,1.292,1.209,1.380,1.297,1.213,1.385,1.430,1.384,1.477,0.004,0.382
+HRS,Dementia,Value + slope,Annual slope (+0.01/year),"13,173",739,"1,812","37,174",2021-05,1.159,0.959,1.400,1.117,0.921,1.353,1.098,0.912,1.322,1.430,1.384,1.477,-0.017,-1.697
+SHARE,Parkinson's,Current value,Current FFI (+0.10),"49,855",547,"4,002","201,553",2020-06,1.397,1.325,1.472,1.351,1.282,1.424,1.353,1.283,1.426,1.425,1.400,1.450,0.001,0.117

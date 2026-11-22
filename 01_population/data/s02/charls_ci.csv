@@ -1,0 +1,15 @@
+"CHARLS cognitive index and component tasks
+Task scores are in points. The cognitive index (CI) equals 1 minus the proportion of the 31 possible points scored. CI ranges from 0 to 1, with higher values indicating poorer cognition. Scoring uses total word recall (tr20) and the executive score (executive), which covers serial sevens, time orientation and figure copying. A valid episodic-memory summary (recall) is also required for eligibility.",,,
+,,,
+,,,
+No.,Task or index,Range,Scoring
+1,Immediate word recall,0–10,One point per word recalled.
+2,Delayed word recall,0–10,One point per word recalled. The two recall tasks contribute up to 20 points together.
+3,Serial sevens,0–5,Number of correct subtractions.
+4,Time orientation — year,0–1,One point for a correct response.
+5,Time orientation — month,0–1,One point for a correct response.
+6,Time orientation — day of the month,0–1,One point for a correct response.
+7,Time orientation — day of the week,0–1,One point for a correct response.
+8,Time orientation — season,0–1,One point for a correct response.
+9,Figure copying,0–1,One point for a correct copy.
+,Cognitive index (CI),0–1,CI = 1 − (sum of observed item scores) / 31

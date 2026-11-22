@@ -1,0 +1,57 @@
+"Supplementary Table S1.  Disease endpoints and ascertainment
+Disease status uses the cohort-specific harmonized diagnosis field. A recorded 1 indicates a positive status and 0 indicates an explicit negative response. Missing status is unknown. The wave column lists waves with observed status. For CHARLS, participant-level values in the analysis data were verified against the harmonized source fields in waves 1–4. The last column describes the scope of each measure.",,,,,
+,,,,,
+,,,,,
+Cohort,Target disease,Harmonized field,Waves with observed status,Source fields verified against data,Question or scope
+CHARLS,Heart Disease,hearte,"1,2,3,4,5","r1hearte,r2hearte,r3hearte,r4hearte",DA007_7 asks about physician-diagnosed heart problems at baseline.
+CHARLS,Hypertension,hibpe,"1,2,3,4,5","r1hibpe,r2hibpe,r3hibpe,r4hibpe",Baseline doctor-diagnosis question DA007_1.
+CHARLS,Dyslipidemia,dyslipe,"1,2,3,4,5","r1dyslipe,r2dyslipe,r3dyslipe,r4dyslipe",Baseline doctor-diagnosis question DA007_2.
+CHARLS,Diabetes,diabe,"1,2,3,4,5","r1diabe,r2diabe,r3diabe,r4diabe",DA007_3 asks about diagnosed diabetes or high blood sugar at baseline.
+CHARLS,Malignancy,cancre,"1,2,3,4,5","r1cancre,r2cancre,r3cancre,r4cancre",DA007_4 asks about diagnosed cancer or malignant tumour at baseline.
+CHARLS,Lung Disease,lunge,"1,2,3,4,5","r1lunge,r2lunge,r3lunge,r4lunge",DA007_5 asks about diagnosed chronic lung disease at baseline.
+CHARLS,Liver Disease,livere,"1,2,3,4,5","r1livere,r2livere,r3livere,r4livere",Baseline doctor-diagnosis question DA007_6.
+CHARLS,Stroke,stroke,"1,2,3,4,5","r1stroke,r2stroke,r3stroke,r4stroke",Baseline doctor-diagnosis question DA007_8. Wave 4 status was recovered from r4stroke in the harmonized release.
+CHARLS,Renal Disease,kidneye,"1,2,3,4,5","r1kidneye,r2kidneye,r3kidneye,r4kidneye",Baseline doctor-diagnosis question DA007_9.
+CHARLS,Gastric Disease,digeste,"1,2,3,4,5","r1digeste,r2digeste,r3digeste,r4digeste",DA007_10 asks about diagnosed stomach or other digestive disease at baseline.
+CHARLS,Psychiatric,psyche,"1,2,3,4,5","r1psyche,r2psyche,r3psyche,r4psyche","DA007_11 asks about diagnosed emotional, nervous or psychiatric problems at baseline."
+CHARLS,Memory Disease,memrye,"1,2,3,4,5","r1memrye,r2memrye,r3memrye,r4memrye",DA007_12 asks about diagnosed memory-related disease at baseline.
+CHARLS,Arthritis,arthre,"1,2,3,4,5","r1arthre,r2arthre,r3arthre,r4arthre",DA007_13 asks about diagnosed arthritis or rheumatism at baseline.
+ELSA,Heart Disease,hearte,"1,3,4,5,6,7,8,9",,"Composite includes angina, heart attack, congestive heart failure, heart murmur, abnormal rhythm or other heart problems."
+ELSA,Hypertension,hibpe,"1,2,3,4,5,6,7,8,9",,
+ELSA,Diabetes,diabe,"1,2,3,4,5,6,7,8,9",,
+ELSA,Malignancy,cancre,"1,2,3,4,5,6,7,8,9",,The diagnosis item refers to cancer or a malignant tumour.
+ELSA,Lung Disease,lunge,"1,2,3,4,5,6,7,8,9",,The diagnosis item refers to chronic lung disease.
+ELSA,Hyperlipidemia,hchole,"2,3,4,5,6,7,8,9",,The diagnosis item refers to high cholesterol.
+ELSA,Stroke,stroke,"1,2,3,4,5,6,7,8,9",,
+ELSA,Cataracts,catracte,"1,2,3,4,5,6,7,8,9",,
+ELSA,Psychiatric,psyche,"1,2,3,4,5,6,7,8,9",,"The diagnosis item refers to emotional, nervous or psychiatric problems."
+ELSA,Parkinson's,parkine,"1,2,3,4,5,6,7,8,9",,
+ELSA,Arthritis,arthre,"1,2,3,4,5,6,7,8,9",,
+ELSA,Angina Pectoris,angine,"1,2,3,4,6,7,8,9",,
+ELSA,Myocardial Infarction,hrtatte,"1,2,3,4,5,6,7,8,9",,"Heart attack, including myocardial infarction or coronary thrombosis."
+ELSA,Heart Failure,conhrtfe,"1,2,3,4,5,6,7,8,9",,The diagnosis item specifically refers to congestive heart failure.
+ELSA,Heart Murmur,hrtmre,"1,2,3,4,5,6,7,8,9",,
+ELSA,Arrhythmia,hrtrhme,"1,2,3,4,5,6,7,8,9",,
+ELSA,Osteoporosis,osteoe,"1,2,3,4,5,6,7,8,9",,
+HRS,Heart Disease,hearte,"5,6,7,8,9,10,11,12,13,14,15",,
+HRS,Diabetes,diabe,"5,6,7,8,9,10,11,12,13,14,15",,The diagnosis item includes diabetes or high blood sugar.
+HRS,Malignancy,cancre,"5,6,7,8,9,10,11,12,13,14,15",,The diagnosis item refers to cancer or a malignant tumour.
+HRS,Lung Disease,lunge,"5,6,7,8,9,10,11,12,13,14,15",,The diagnosis item refers to chronic lung disease.
+HRS,Stroke,stroke,"5,6,7,8,9,10,11,12,13,14,15",,Includes transient ischaemic attack.
+HRS,Psychiatric,psyche,"5,6,7,8,9,10,11,12,13,14,15",,"The diagnosis item refers to emotional, nervous or psychiatric problems."
+HRS,Arthritis,arthre,"5,6,7,8,9,10,11,12,13,14,15",,The diagnosis item includes arthritis or rheumatism.
+HRS,Alzheimer's,alzhee,"10,11,12,13,14,15",,
+HRS,Dementia,demene,"10,11,12,13,14,15",,
+SHARE,Heart Disease,hearte,"1,2,4,5,6,7,8",,"The wave 2 question (PH006, option 1) includes heart attack and other heart problems, including congestive heart failure. Wording across all releases and waves was not verified."
+SHARE,Hypertension,hibpe,"1,2,4,5,6,7,8",,
+SHARE,Diabetes,diabe,"1,2,4,5,6,7,8",,The diagnosis item includes diabetes or high blood sugar.
+SHARE,Malignancy,cancre,"1,2,4,5,6,7,8",,The diagnosis item refers to cancer or a malignant tumour.
+SHARE,Lung Disease,lunge,"1,2,4,5,6,7,8",,The diagnosis item refers to chronic lung disease.
+SHARE,Stroke,stroke,"1,2,4,5,6,7,8",,The diagnosis item includes stroke or other cerebrovascular disease.
+SHARE,Renal Disease,kidneye,"6,7,8",,
+SHARE,Parkinson's,parkine,"1,2,4,5,6,7,8",,
+SHARE,Psychiatric,psyche,"2,4,5,6,7,8",,The diagnosis item refers to an affective or emotional disorder.
+SHARE,Cataracts,catracte,"1,2,4,5,6,7,8",,
+SHARE,Gastric Disease,ulcere,"1,2,4,5,6,7,8",,"The diagnosis item covers gastric, duodenal or other peptic ulcer."
+SHARE,Arthritis,arthre,"1,2,4,5,6,7,8",,
+SHARE,Hyperlipidemia,hchole,"1,2,4,5,6,7,8",,The diagnosis item refers to high blood cholesterol.

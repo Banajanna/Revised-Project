@@ -1,0 +1,147 @@
+"Supplementary Table S10. Bivariate mixed-effects models in fixed samples over 48 and 72 months
+Both windows use the same people within cohort, with 72 months of potential death coverage and at least two distinct observation times per index by 48 months. Each fit uses records up to the specified horizon or recorded death, whichever comes first.
+Latent levels are evaluated at years since the first paired visit. Differences in latent level correlations compare years within a fit. Dual-span counts indicate how many participants had observations of both indices spanning the requested year.
+Levels and corresponding differences require dual-span support at each requested year. Correlations use nominal 95% Fisher-z intervals. Within-fit differences use delta-method Wald intervals. The local ELSA death cutoff is December 2012, before eligible cognitive follow-up.",,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+Cohort,Functional index,Model follow-up window (months),Participants,Recorded deaths,Participant-visits,Paired visits,Bivariate model result,Quantity,From year after paired visit,At or to year after paired visit,"Dual-span participants, start","Dual-span participants, end",Correlation or within-fit difference,Lower 95% CI,Upper 95% CI,Status
+CHARLS,FFI,48,"11,739",236,"30,929","27,586",Parameters,Random intercepts,,,,,0.401,0.371,0.430,ok
+CHARLS,FFI,48,"11,739",236,"30,929","27,586",Parameters,Random slopes,,,,,0.656,0.176,0.884,ok
+CHARLS,FFI,48,"11,739",236,"30,929","27,586",Parameters,Latent levels at year 2,,,,,0.374,0.351,0.397,ok
+CHARLS,FFI,48,"11,739",236,"30,929","27,586",Parameters,Functional intercept / cognitive slope,,,,,-0.069,-0.187,0.051,ok
+CHARLS,FFI,48,"11,739",236,"30,929","27,586",Parameters,Functional slope / cognitive intercept,,,,,0.001,-0.069,0.071,ok
+CHARLS,FFI,48,"11,739",236,"30,929","27,586",Parameters,Same-visit residuals,,,,,0.045,0.023,0.066,ok
+CHARLS,FFI,72,"11,739",653,"35,228","30,807",Parameters,Random intercepts,,,,,0.395,0.367,0.423,ok
+CHARLS,FFI,72,"11,739",653,"35,228","30,807",Parameters,Random slopes,,,,,0.348,0.186,0.492,ok
+CHARLS,FFI,72,"11,739",653,"35,228","30,807",Parameters,Latent levels at year 2,,,,,0.368,0.347,0.388,ok
+CHARLS,FFI,72,"11,739",653,"35,228","30,807",Parameters,Functional intercept / cognitive slope,,,,,0.009,-0.071,0.089,ok
+CHARLS,FFI,72,"11,739",653,"35,228","30,807",Parameters,Functional slope / cognitive intercept,,,,,0.008,-0.044,0.060,ok
+CHARLS,FFI,72,"11,739",653,"35,228","30,807",Parameters,Same-visit residuals,,,,,0.056,0.037,0.074,ok
+CHARLS,rFFI,48,"11,739",236,"30,929","27,586",Parameters,Random intercepts,,,,,0.400,0.370,0.429,ok
+CHARLS,rFFI,48,"11,739",236,"30,929","27,586",Parameters,Random slopes,,,,,0.664,0.026,0.918,ok
+CHARLS,rFFI,48,"11,739",236,"30,929","27,586",Parameters,Latent levels at year 2,,,,,0.370,0.347,0.393,ok
+CHARLS,rFFI,48,"11,739",236,"30,929","27,586",Parameters,Functional intercept / cognitive slope,,,,,-0.061,-0.183,0.063,ok
+CHARLS,rFFI,48,"11,739",236,"30,929","27,586",Parameters,Functional slope / cognitive intercept,,,,,-0.070,-0.158,0.019,ok
+CHARLS,rFFI,48,"11,739",236,"30,929","27,586",Parameters,Same-visit residuals,,,,,0.040,0.019,0.062,ok
+CHARLS,rFFI,72,"11,739",653,"35,228","30,807",Parameters,Random intercepts,,,,,0.395,0.367,0.423,ok
+CHARLS,rFFI,72,"11,739",653,"35,228","30,807",Parameters,Random slopes,,,,,0.245,0.075,0.402,ok
+CHARLS,rFFI,72,"11,739",653,"35,228","30,807",Parameters,Latent levels at year 2,,,,,0.361,0.339,0.382,ok
+CHARLS,rFFI,72,"11,739",653,"35,228","30,807",Parameters,Functional intercept / cognitive slope,,,,,-0.001,-0.081,0.080,ok
+CHARLS,rFFI,72,"11,739",653,"35,228","30,807",Parameters,Functional slope / cognitive intercept,,,,,-0.038,-0.094,0.019,ok
+CHARLS,rFFI,72,"11,739",653,"35,228","30,807",Parameters,Same-visit residuals,,,,,0.049,0.030,0.067,ok
+HRS,FFI,48,"8,161",65,"38,388","16,322",Parameters,Random intercepts,,,,,0.362,0.338,0.386,ok
+HRS,FFI,48,"8,161",65,"38,388","16,322",Parameters,Random slopes,,,,,0.151,0.004,0.292,ok
+HRS,FFI,48,"8,161",65,"38,388","16,322",Parameters,Latent levels at year 2,,,,,0.383,0.360,0.405,ok
+HRS,FFI,48,"8,161",65,"38,388","16,322",Parameters,Functional intercept / cognitive slope,,,,,0.058,-0.015,0.130,ok
+HRS,FFI,48,"8,161",65,"38,388","16,322",Parameters,Functional slope / cognitive intercept,,,,,0.129,0.074,0.183,ok
+HRS,FFI,48,"8,161",65,"38,388","16,322",Parameters,Same-visit residuals,,,,,0.081,0.053,0.109,ok
+HRS,FFI,72,"8,161",380,"43,265","16,525",Parameters,Random intercepts,,,,,0.366,0.342,0.389,ok
+HRS,FFI,72,"8,161",380,"43,265","16,525",Parameters,Random slopes,,,,,0.206,0.077,0.328,ok
+HRS,FFI,72,"8,161",380,"43,265","16,525",Parameters,Latent levels at year 2,,,,,0.389,0.367,0.410,ok
+HRS,FFI,72,"8,161",380,"43,265","16,525",Parameters,Functional intercept / cognitive slope,,,,,0.080,0.016,0.144,ok
+HRS,FFI,72,"8,161",380,"43,265","16,525",Parameters,Functional slope / cognitive intercept,,,,,0.130,0.078,0.182,ok
+HRS,FFI,72,"8,161",380,"43,265","16,525",Parameters,Same-visit residuals,,,,,0.074,0.047,0.101,ok
+HRS,rFFI,48,"8,161",65,"38,388","16,322",Parameters,Random intercepts,,,,,0.357,0.333,0.381,ok
+HRS,rFFI,48,"8,161",65,"38,388","16,322",Parameters,Random slopes,,,,,0.132,-0.039,0.295,ok
+HRS,rFFI,48,"8,161",65,"38,388","16,322",Parameters,Latent levels at year 2,,,,,0.377,0.354,0.399,ok
+HRS,rFFI,48,"8,161",65,"38,388","16,322",Parameters,Functional intercept / cognitive slope,,,,,0.065,-0.009,0.138,ok
+HRS,rFFI,48,"8,161",65,"38,388","16,322",Parameters,Functional slope / cognitive intercept,,,,,0.109,0.045,0.174,ok
+HRS,rFFI,48,"8,161",65,"38,388","16,322",Parameters,Same-visit residuals,,,,,0.066,0.039,0.093,ok
+HRS,rFFI,72,"8,161",380,"43,265","16,525",Parameters,Random intercepts,,,,,0.360,0.335,0.383,ok
+HRS,rFFI,72,"8,161",380,"43,265","16,525",Parameters,Random slopes,,,,,0.184,0.036,0.324,ok
+HRS,rFFI,72,"8,161",380,"43,265","16,525",Parameters,Latent levels at year 2,,,,,0.382,0.360,0.403,ok
+HRS,rFFI,72,"8,161",380,"43,265","16,525",Parameters,Functional intercept / cognitive slope,,,,,0.086,0.021,0.150,ok
+HRS,rFFI,72,"8,161",380,"43,265","16,525",Parameters,Functional slope / cognitive intercept,,,,,0.108,0.048,0.168,ok
+HRS,rFFI,72,"8,161",380,"43,265","16,525",Parameters,Same-visit residuals,,,,,0.060,0.034,0.086,ok
+SHARE,FFI,48,"13,658",319,"27,548","27,346",Parameters,Random intercepts,,,,,0.314,0.269,0.357,ok
+SHARE,FFI,48,"13,658",319,"27,548","27,346",Parameters,Random slopes,,,,,0.734,-0.961,0.999,ok
+SHARE,FFI,48,"13,658",319,"27,548","27,346",Parameters,Latent levels at year 2,,,,,0.364,0.320,0.406,ok
+SHARE,FFI,48,"13,658",319,"27,548","27,346",Parameters,Functional intercept / cognitive slope,,,,,0.004,-0.159,0.167,ok
+SHARE,FFI,48,"13,658",319,"27,548","27,346",Parameters,Functional slope / cognitive intercept,,,,,-0.022,-0.174,0.131,ok
+SHARE,FFI,48,"13,658",319,"27,548","27,346",Parameters,Same-visit residuals,,,,,0.028,-0.030,0.086,ok
+SHARE,FFI,72,"13,658",611,"27,843","27,632",Parameters,Random intercepts,,,,,0.292,0.262,0.322,ok
+SHARE,FFI,72,"13,658",611,"27,843","27,632",Parameters,Random slopes,,,,,0.131,-0.534,0.695,ok
+SHARE,FFI,72,"13,658",611,"27,843","27,632",Parameters,Latent levels at year 2,,,,,0.345,0.319,0.372,ok
+SHARE,FFI,72,"13,658",611,"27,843","27,632",Parameters,Functional intercept / cognitive slope,,,,,0.247,-0.160,0.582,ok
+SHARE,FFI,72,"13,658",611,"27,843","27,632",Parameters,Functional slope / cognitive intercept,,,,,0.070,-0.022,0.162,ok
+SHARE,FFI,72,"13,658",611,"27,843","27,632",Parameters,Same-visit residuals,,,,,0.065,0.039,0.091,ok
+SHARE,rFFI,48,"13,658",319,"27,548","27,346",Parameters,Random intercepts,,,,,0.312,0.266,0.357,ok
+SHARE,rFFI,48,"13,658",319,"27,548","27,346",Parameters,Random slopes,,,,,0.142,-0.732,0.839,ok
+SHARE,rFFI,48,"13,658",319,"27,548","27,346",Parameters,Latent levels at year 2,,,,,0.343,0.298,0.387,ok
+SHARE,rFFI,48,"13,658",319,"27,548","27,346",Parameters,Functional intercept / cognitive slope,,,,,0.044,-0.107,0.192,ok
+SHARE,rFFI,48,"13,658",319,"27,548","27,346",Parameters,Functional slope / cognitive intercept,,,,,0.082,-0.122,0.279,ok
+SHARE,rFFI,48,"13,658",319,"27,548","27,346",Parameters,Same-visit residuals,,,,,0.057,0.006,0.107,ok
+SHARE,rFFI,72,"13,658",611,"27,843","27,632",Parameters,Random intercepts,,,,,0.313,0.283,0.343,ok
+SHARE,rFFI,72,"13,658",611,"27,843","27,632",Parameters,Random slopes,,,,,0.134,-0.609,0.752,ok
+SHARE,rFFI,72,"13,658",611,"27,843","27,632",Parameters,Latent levels at year 2,,,,,0.350,0.323,0.376,ok
+SHARE,rFFI,72,"13,658",611,"27,843","27,632",Parameters,Functional intercept / cognitive slope,,,,,0.157,-0.127,0.417,ok
+SHARE,rFFI,72,"13,658",611,"27,843","27,632",Parameters,Functional slope / cognitive intercept,,,,,0.101,-0.022,0.222,ok
+SHARE,rFFI,72,"13,658",611,"27,843","27,632",Parameters,Same-visit residuals,,,,,0.058,0.034,0.082,ok
+CHARLS,FFI,48,"11,739",236,"30,929","27,586",Levels,Latent levels,,0,,11739,0.401,0.371,0.430,ok
+CHARLS,FFI,48,"11,739",236,"30,929","27,586",Levels,Latent levels,,2,,11654,0.374,0.351,0.397,ok
+CHARLS,FFI,48,"11,739",236,"30,929","27,586",Levels,Latent levels,,4,,5702,0.374,0.338,0.408,ok
+CHARLS,FFI,72,"11,739",653,"35,228","30,807",Levels,Latent levels,,0,,11739,0.395,0.367,0.423,ok
+CHARLS,FFI,72,"11,739",653,"35,228","30,807",Levels,Latent levels,,2,,11699,0.368,0.347,0.388,ok
+CHARLS,FFI,72,"11,739",653,"35,228","30,807",Levels,Latent levels,,4,,8923,0.346,0.319,0.372,ok
+CHARLS,FFI,72,"11,739",653,"35,228","30,807",Levels,Latent levels,,6,,0,,,,No dual-span support
+CHARLS,rFFI,48,"11,739",236,"30,929","27,586",Levels,Latent levels,,0,,11739,0.400,0.370,0.429,ok
+CHARLS,rFFI,48,"11,739",236,"30,929","27,586",Levels,Latent levels,,2,,11654,0.370,0.347,0.393,ok
+CHARLS,rFFI,48,"11,739",236,"30,929","27,586",Levels,Latent levels,,4,,5702,0.363,0.325,0.399,ok
+CHARLS,rFFI,72,"11,739",653,"35,228","30,807",Levels,Latent levels,,0,,11739,0.395,0.367,0.423,ok
+CHARLS,rFFI,72,"11,739",653,"35,228","30,807",Levels,Latent levels,,2,,11699,0.361,0.339,0.382,ok
+CHARLS,rFFI,72,"11,739",653,"35,228","30,807",Levels,Latent levels,,4,,8923,0.324,0.296,0.351,ok
+CHARLS,rFFI,72,"11,739",653,"35,228","30,807",Levels,Latent levels,,6,,0,,,,No dual-span support
+HRS,FFI,48,"8,161",65,"38,388","16,322",Levels,Latent levels,,0,,8161,0.362,0.338,0.386,ok
+HRS,FFI,48,"8,161",65,"38,388","16,322",Levels,Latent levels,,2,,8161,0.383,0.360,0.405,ok
+HRS,FFI,48,"8,161",65,"38,388","16,322",Levels,Latent levels,,4,,7222,0.389,0.363,0.414,ok
+HRS,FFI,72,"8,161",380,"43,265","16,525",Levels,Latent levels,,0,,8161,0.366,0.342,0.389,ok
+HRS,FFI,72,"8,161",380,"43,265","16,525",Levels,Latent levels,,2,,8161,0.389,0.367,0.410,ok
+HRS,FFI,72,"8,161",380,"43,265","16,525",Levels,Latent levels,,4,,7425,0.399,0.375,0.423,ok
+HRS,FFI,72,"8,161",380,"43,265","16,525",Levels,Latent levels,,6,,203,0.398,0.368,0.428,ok
+HRS,rFFI,48,"8,161",65,"38,388","16,322",Levels,Latent levels,,0,,8161,0.357,0.333,0.381,ok
+HRS,rFFI,48,"8,161",65,"38,388","16,322",Levels,Latent levels,,2,,8161,0.377,0.354,0.399,ok
+HRS,rFFI,48,"8,161",65,"38,388","16,322",Levels,Latent levels,,4,,7222,0.385,0.358,0.411,ok
+HRS,rFFI,72,"8,161",380,"43,265","16,525",Levels,Latent levels,,0,,8161,0.360,0.335,0.383,ok
+HRS,rFFI,72,"8,161",380,"43,265","16,525",Levels,Latent levels,,2,,8161,0.382,0.360,0.403,ok
+HRS,rFFI,72,"8,161",380,"43,265","16,525",Levels,Latent levels,,4,,7425,0.394,0.369,0.418,ok
+HRS,rFFI,72,"8,161",380,"43,265","16,525",Levels,Latent levels,,6,,203,0.396,0.363,0.427,ok
+SHARE,FFI,48,"13,658",319,"27,548","27,346",Levels,Latent levels,,0,,13658,0.314,0.269,0.357,ok
+SHARE,FFI,48,"13,658",319,"27,548","27,346",Levels,Latent levels,,2,,13658,0.364,0.320,0.406,ok
+SHARE,FFI,48,"13,658",319,"27,548","27,346",Levels,Latent levels,,4,,31,0.458,0.279,0.606,ok
+SHARE,FFI,72,"13,658",611,"27,843","27,632",Levels,Latent levels,,0,,13658,0.292,0.262,0.322,ok
+SHARE,FFI,72,"13,658",611,"27,843","27,632",Levels,Latent levels,,2,,13658,0.345,0.319,0.372,ok
+SHARE,FFI,72,"13,658",611,"27,843","27,632",Levels,Latent levels,,4,,317,0.374,0.310,0.435,ok
+SHARE,FFI,72,"13,658",611,"27,843","27,632",Levels,Latent levels,,6,,201,0.376,0.246,0.493,ok
+SHARE,rFFI,48,"13,658",319,"27,548","27,346",Levels,Latent levels,,0,,13658,0.312,0.266,0.357,ok
+SHARE,rFFI,48,"13,658",319,"27,548","27,346",Levels,Latent levels,,2,,13658,0.343,0.298,0.387,ok
+SHARE,rFFI,48,"13,658",319,"27,548","27,346",Levels,Latent levels,,4,,31,0.349,0.178,0.499,ok
+SHARE,rFFI,72,"13,658",611,"27,843","27,632",Levels,Latent levels,,0,,13658,0.313,0.283,0.343,ok
+SHARE,rFFI,72,"13,658",611,"27,843","27,632",Levels,Latent levels,,2,,13658,0.350,0.323,0.376,ok
+SHARE,rFFI,72,"13,658",611,"27,843","27,632",Levels,Latent levels,,4,,317,0.371,0.308,0.431,ok
+SHARE,rFFI,72,"13,658",611,"27,843","27,632",Levels,Latent levels,,6,,201,0.375,0.247,0.491,ok
+CHARLS,FFI,48,"11,739",236,"30,929","27,586",Change in level correlation,Later minus earlier level r,0,2,11739,11654,-0.026,-0.049,-0.003,ok
+CHARLS,FFI,48,"11,739",236,"30,929","27,586",Change in level correlation,Later minus earlier level r,0,4,11739,5702,-0.027,-0.065,0.011,ok
+CHARLS,FFI,72,"11,739",653,"35,228","30,807",Change in level correlation,Later minus earlier level r,0,2,11739,11699,-0.028,-0.047,-0.008,ok
+CHARLS,FFI,72,"11,739",653,"35,228","30,807",Change in level correlation,Later minus earlier level r,0,4,11739,8923,-0.050,-0.082,-0.018,ok
+CHARLS,rFFI,48,"11,739",236,"30,929","27,586",Change in level correlation,Later minus earlier level r,0,2,11739,11654,-0.030,-0.053,-0.007,ok
+CHARLS,rFFI,48,"11,739",236,"30,929","27,586",Change in level correlation,Later minus earlier level r,0,4,11739,5702,-0.037,-0.077,0.003,ok
+CHARLS,rFFI,72,"11,739",653,"35,228","30,807",Change in level correlation,Later minus earlier level r,0,2,11739,11699,-0.034,-0.054,-0.015,ok
+CHARLS,rFFI,72,"11,739",653,"35,228","30,807",Change in level correlation,Later minus earlier level r,0,4,11739,8923,-0.071,-0.104,-0.039,ok
+HRS,FFI,48,"8,161",65,"38,388","16,322",Change in level correlation,Later minus earlier level r,0,2,8161,8161,0.020,0.009,0.032,ok
+HRS,FFI,48,"8,161",65,"38,388","16,322",Change in level correlation,Later minus earlier level r,0,4,8161,7222,0.027,0.006,0.048,ok
+HRS,FFI,72,"8,161",380,"43,265","16,525",Change in level correlation,Later minus earlier level r,0,2,8161,8161,0.023,0.012,0.034,ok
+HRS,FFI,72,"8,161",380,"43,265","16,525",Change in level correlation,Later minus earlier level r,0,4,8161,7425,0.033,0.013,0.053,ok
+HRS,rFFI,48,"8,161",65,"38,388","16,322",Change in level correlation,Later minus earlier level r,0,2,8161,8161,0.020,0.008,0.031,ok
+HRS,rFFI,48,"8,161",65,"38,388","16,322",Change in level correlation,Later minus earlier level r,0,4,8161,7222,0.028,0.006,0.050,ok
+HRS,rFFI,72,"8,161",380,"43,265","16,525",Change in level correlation,Later minus earlier level r,0,2,8161,8161,0.022,0.012,0.033,ok
+HRS,rFFI,72,"8,161",380,"43,265","16,525",Change in level correlation,Later minus earlier level r,0,4,8161,7425,0.034,0.014,0.054,ok
+SHARE,FFI,48,"13,658",319,"27,548","27,346",Change in level correlation,Later minus earlier level r,0,2,13658,13658,0.050,0.020,0.080,ok
+SHARE,FFI,48,"13,658",319,"27,548","27,346",Change in level correlation,Later minus earlier level r,0,4,13658,31,0.144,0.010,0.279,ok
+SHARE,FFI,72,"13,658",611,"27,843","27,632",Change in level correlation,Later minus earlier level r,0,2,13658,13658,0.053,0.024,0.082,ok
+SHARE,FFI,72,"13,658",611,"27,843","27,632",Change in level correlation,Later minus earlier level r,0,4,13658,317,0.082,0.021,0.142,ok
+SHARE,rFFI,48,"13,658",319,"27,548","27,346",Change in level correlation,Later minus earlier level r,0,2,13658,13658,0.031,0.001,0.062,ok
+SHARE,rFFI,48,"13,658",319,"27,548","27,346",Change in level correlation,Later minus earlier level r,0,4,13658,31,0.037,-0.093,0.167,ok
+SHARE,rFFI,72,"13,658",611,"27,843","27,632",Change in level correlation,Later minus earlier level r,0,2,13658,13658,0.037,0.008,0.066,ok
+SHARE,rFFI,72,"13,658",611,"27,843","27,632",Change in level correlation,Later minus earlier level r,0,4,13658,317,0.058,-0.003,0.119,ok

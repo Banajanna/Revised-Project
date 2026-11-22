@@ -1,0 +1,943 @@
+"Supplementary Table S11. Delayed-entry longitudinal–survival joint models — nested likelihood-ratio comparisons
+The model containing both current FFI and its instantaneous slope is compared with each one-term model on the same sample and time function.
+Likelihood-ratio (LR) tests use 1 degree of freedom. Benjamini–Hochberg (BH) q values use 52 planned hypotheses per adjustment tier, time function and reduced structure.
+Comparisons require accepted fits and nested likelihood ordering within 0.035 log-likelihood units.",,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+Cohort,Outcome,Survival adjustment tier,Longitudinal time function,Reduced structure,Participants,Disease events,Combined fit status,Reduced fit status,Combined log likelihood,Reduced log likelihood,LR test supported,LR statistic (1 df),Nominal LR P,BH q (52 hypotheses),"ΔAIC, combined minus reduced"
+CHARLS,Arthritis,M0,Linear,Instantaneous slope,"11,128","2,568",OK,OK,"-53,135.66","-53,243.08",Yes,214.8406,1.21E-48,1.26E-47,-212.84
+CHARLS,Arthritis,M0,Linear,Current value,"11,128","2,568",OK,OK,"-53,135.66","-53,147.88",Yes,24.4549,7.61E-07,3.04E-06,-22.45
+CHARLS,Arthritis,M0,Natural cubic spline,Instantaneous slope,"11,128","2,568",Optimization review,OK,"411,258.91","-53,230.79",No,,,,
+CHARLS,Arthritis,M0,Natural cubic spline,Current value,"11,128","2,568",Optimization review,OK,"411,258.91","-53,129.34",No,,,,
+CHARLS,Arthritis,M0,Quadratic,Instantaneous slope,"11,128","2,568",Quadrature review,OK,"-51,780.69","-53,218.17",No,,,,
+CHARLS,Arthritis,M0,Quadratic,Current value,"11,128","2,568",Quadrature review,OK,"-51,780.69","-53,147.88",No,,,,
+CHARLS,Arthritis,M1,Linear,Instantaneous slope,"11,128","2,568",OK,OK,"-53,117.98","-53,191.83",Yes,147.7006,5.52E-34,2.61E-33,-145.70
+CHARLS,Arthritis,M1,Linear,Current value,"11,128","2,568",OK,OK,"-53,117.98","-53,126.49",Yes,17.0168,3.71E-05,1.93E-04,-15.02
+CHARLS,Arthritis,M1,Natural cubic spline,Instantaneous slope,"11,128","2,568",Optimization review,OK,"977,405,693.75","-53,179.85",No,,,,
+CHARLS,Arthritis,M1,Natural cubic spline,Current value,"11,128","2,568",Optimization review,OK,"977,405,693.75","-53,108.07",No,,,,
+CHARLS,Arthritis,M1,Quadratic,Instantaneous slope,"11,128","2,568",Optimization review,Optimization review,"-51,832.87","-52,106.67",No,,,,
+CHARLS,Arthritis,M1,Quadratic,Current value,"11,128","2,568",Optimization review,OK,"-51,832.87","-53,126.49",No,,,,
+CHARLS,Arthritis,M2,Linear,Instantaneous slope,"10,301","2,463",OK,OK,"-48,962.04","-49,023.80",Yes,123.5199,1.07E-28,5.58E-28,-121.52
+CHARLS,Arthritis,M2,Linear,Current value,"10,301","2,463",OK,OK,"-48,962.04","-48,972.60",Yes,21.1159,4.32E-06,1.73E-05,-19.12
+CHARLS,Arthritis,M2,Natural cubic spline,Instantaneous slope,"10,301","2,463",Optimization review,OK,"-48,353.79","-48,740.32",No,,,,
+CHARLS,Arthritis,M2,Natural cubic spline,Current value,"10,301","2,463",Optimization review,OK,"-48,353.79","-48,941.66",No,,,,
+CHARLS,Arthritis,M2,Quadratic,Instantaneous slope,"10,301","2,463",OK,OK,"-48,953.32","-49,021.55",Yes,136.4684,1.58E-31,7.45E-31,-134.47
+CHARLS,Arthritis,M2,Quadratic,Current value,"10,301","2,463",OK,OK,"-48,953.32","-48,972.43",Yes,38.2138,6.34E-10,6.59E-09,-36.21
+CHARLS,Malignancy,M0,Linear,Instantaneous slope,"17,616",405,OK,OK,"-90,616.57","-90,628.02",Yes,22.9121,1.70E-06,2.20E-06,-20.91
+CHARLS,Malignancy,M0,Linear,Current value,"17,616",405,OK,OK,"-90,616.57","-90,619.07",Yes,4.9988,2.54E-02,4.25E-02,-3.00
+CHARLS,Malignancy,M0,Natural cubic spline,Instantaneous slope,"17,616",405,OK,OK,"-90,558.94","-90,588.35",Yes,58.8268,1.72E-14,3.89E-14,-56.83
+CHARLS,Malignancy,M0,Natural cubic spline,Current value,"17,616",405,OK,OK,"-90,558.94","-90,579.50",Yes,41.1282,1.43E-10,5.70E-10,-39.13
+CHARLS,Malignancy,M0,Quadratic,Instantaneous slope,"17,616",405,OK,OK,"-90,605.62","-90,621.00",Yes,30.7639,2.91E-08,4.89E-08,-28.76
+CHARLS,Malignancy,M0,Quadratic,Current value,"17,616",405,OK,OK,"-90,605.62","-90,611.49",Yes,11.7319,6.14E-04,1.23E-03,-9.73
+CHARLS,Malignancy,M1,Linear,Instantaneous slope,"17,616",405,OK,OK,"-90,612.54","-90,618.17",Yes,11.2637,7.90E-04,8.74E-04,-9.26
+CHARLS,Malignancy,M1,Linear,Current value,"17,616",405,OK,OK,"-90,612.54","-90,613.32",Yes,1.5585,2.12E-01,2.94E-01,0.44
+CHARLS,Malignancy,M1,Natural cubic spline,Instantaneous slope,"17,616",405,OK,OK,"-90,554.83","-90,579.26",Yes,48.8626,2.75E-12,5.95E-12,-46.86
+CHARLS,Malignancy,M1,Natural cubic spline,Current value,"17,616",405,OK,OK,"-90,554.83","-90,573.74",Yes,37.8360,7.69E-10,4.45E-09,-35.84
+CHARLS,Malignancy,M1,Quadratic,Instantaneous slope,"17,616",405,OK,OK,"-90,602.47","-90,611.43",Yes,17.9183,2.31E-05,3.43E-05,-15.92
+CHARLS,Malignancy,M1,Quadratic,Current value,"17,616",405,OK,OK,"-90,602.47","-90,605.73",Yes,6.5210,1.07E-02,2.52E-02,-4.52
+CHARLS,Malignancy,M2,Linear,Instantaneous slope,"16,311",376,OK,OK,"-84,551.80","-84,556.76",Yes,9.9275,1.63E-03,1.88E-03,-7.93
+CHARLS,Malignancy,M2,Linear,Current value,"16,311",376,OK,OK,"-84,551.80","-84,552.84",Yes,2.0791,1.49E-01,2.04E-01,-0.08
+CHARLS,Malignancy,M2,Natural cubic spline,Instantaneous slope,"16,311",376,Optimization review,OK,"-82,572.61","-84,514.21",No,,,,
+CHARLS,Malignancy,M2,Natural cubic spline,Current value,"16,311",376,Optimization review,OK,"-82,572.61","-84,510.62",No,,,,
+CHARLS,Malignancy,M2,Quadratic,Instantaneous slope,"16,311",376,OK,OK,"-84,543.26","-84,551.13",Yes,15.7336,7.29E-05,1.05E-04,-13.73
+CHARLS,Malignancy,M2,Quadratic,Current value,"16,311",376,OK,OK,"-84,543.26","-84,546.67",Yes,6.8132,9.05E-03,1.88E-02,-4.81
+CHARLS,Diabetes,M0,Linear,Instantaneous slope,"16,253","1,668",OK,OK,"-84,210.43","-84,227.08",Yes,33.2959,7.92E-09,1.21E-08,-31.30
+CHARLS,Diabetes,M0,Linear,Current value,"16,253","1,668",OK,OK,"-84,210.43","-84,210.48",Yes,0.0973,7.55E-01,7.70E-01,1.90
+CHARLS,Diabetes,M0,Natural cubic spline,Instantaneous slope,"16,253","1,668",OK,OK,"-84,116.82","-84,202.93",Yes,172.2214,2.42E-39,1.40E-38,-170.22
+CHARLS,Diabetes,M0,Natural cubic spline,Current value,"16,253","1,668",OK,OK,"-84,116.82","-84,168.21",Yes,102.7832,3.74E-24,4.86E-23,-100.78
+CHARLS,Diabetes,M0,Quadratic,Instantaneous slope,"16,253","1,668",OK,OK,"-84,199.20","-84,224.14",Yes,49.8837,1.63E-12,3.39E-12,-47.88
+CHARLS,Diabetes,M0,Quadratic,Current value,"16,253","1,668",OK,OK,"-84,199.20","-84,201.38",Yes,4.3756,3.65E-02,5.92E-02,-2.38
+CHARLS,Diabetes,M1,Linear,Instantaneous slope,"16,253","1,668",OK,OK,"-84,200.12","-84,215.22",Yes,30.1839,3.93E-08,6.01E-08,-28.18
+CHARLS,Diabetes,M1,Linear,Current value,"16,253","1,668",OK,OK,"-84,200.12","-84,200.17",Yes,0.0859,7.69E-01,7.69E-01,1.91
+CHARLS,Diabetes,M1,Natural cubic spline,Instantaneous slope,"16,253","1,668",Quadrature review,OK,"-83,512.62","-84,194.30",No,,,,
+CHARLS,Diabetes,M1,Natural cubic spline,Current value,"16,253","1,668",Quadrature review,OK,"-83,512.62","-84,158.78",No,,,,
+CHARLS,Diabetes,M1,Quadratic,Instantaneous slope,"16,253","1,668",OK,OK,"-84,188.90","-84,213.16",Yes,48.5126,3.28E-12,7.11E-12,-46.51
+CHARLS,Diabetes,M1,Quadratic,Current value,"16,253","1,668",OK,OK,"-84,188.90","-84,191.75",Yes,5.7055,1.69E-02,3.82E-02,-3.71
+CHARLS,Diabetes,M2,Linear,Instantaneous slope,"15,062","1,591",OK,OK,"-78,229.92","-78,253.19",Yes,46.5397,8.98E-12,1.73E-11,-44.54
+CHARLS,Diabetes,M2,Linear,Current value,"15,062","1,591",OK,OK,"-78,229.92","-78,231.13",Yes,2.4307,1.19E-01,1.72E-01,-0.43
+CHARLS,Diabetes,M2,Natural cubic spline,Instantaneous slope,"15,062","1,591",Quadrature review,OK,"-77,689.12","-78,226.26",No,,,,
+CHARLS,Diabetes,M2,Natural cubic spline,Current value,"15,062","1,591",Quadrature review,OK,"-77,689.12","-78,187.99",No,,,,
+CHARLS,Diabetes,M2,Quadratic,Instantaneous slope,"15,062","1,591",OK,OK,"-78,214.63","-78,251.22",Yes,73.1914,1.18E-17,3.06E-17,-71.19
+CHARLS,Diabetes,M2,Quadratic,Current value,"15,062","1,591",OK,OK,"-78,214.63","-78,224.29",Yes,19.3308,1.10E-05,5.20E-05,-17.33
+CHARLS,Dyslipidemia,M0,Linear,Instantaneous slope,"14,861","2,741",OK,OK,"-76,416.85","-76,422.34",Yes,10.9788,9.22E-04,1.02E-03,-8.98
+CHARLS,Dyslipidemia,M0,Linear,Current value,"14,861","2,741",OK,OK,"-76,416.85","-76,417.78",Yes,1.8474,1.74E-01,2.32E-01,0.15
+CHARLS,Dyslipidemia,M0,Natural cubic spline,Instantaneous slope,"14,861","2,741",OK,OK,"-76,374.84","-76,381.05",Yes,12.4124,4.26E-04,5.99E-04,-10.41
+CHARLS,Dyslipidemia,M0,Natural cubic spline,Current value,"14,861","2,741",OK,OK,"-76,374.84","-76,375.13",Yes,0.5638,4.53E-01,5.35E-01,1.44
+CHARLS,Dyslipidemia,M0,Quadratic,Instantaneous slope,"14,861","2,741",OK,OK,"-76,405.80","-76,416.96",Yes,22.3154,2.31E-06,3.34E-06,-20.32
+CHARLS,Dyslipidemia,M0,Quadratic,Current value,"14,861","2,741",OK,OK,"-76,405.80","-76,406.45",Yes,1.2956,2.55E-01,3.32E-01,0.70
+CHARLS,Dyslipidemia,M1,Linear,Instantaneous slope,"14,861","2,741",OK,OK,"-76,383.29","-76,386.63",Yes,6.6823,9.74E-03,1.01E-02,-4.68
+CHARLS,Dyslipidemia,M1,Linear,Current value,"14,861","2,741",OK,OK,"-76,383.29","-76,386.60",Yes,6.6149,1.01E-02,2.29E-02,-4.61
+CHARLS,Dyslipidemia,M1,Natural cubic spline,Instantaneous slope,"14,861","2,741",OK,OK,"-76,342.82","-76,346.54",Yes,7.4367,6.39E-03,7.55E-03,-5.44
+CHARLS,Dyslipidemia,M1,Natural cubic spline,Current value,"14,861","2,741",OK,OK,"-76,342.82","-76,344.97",Yes,4.3059,3.80E-02,7.05E-02,-2.31
+CHARLS,Dyslipidemia,M1,Quadratic,Instantaneous slope,"14,861","2,741",OK,OK,"-76,376.24","-76,383.62",Yes,14.7635,1.22E-04,1.62E-04,-12.76
+CHARLS,Dyslipidemia,M1,Quadratic,Current value,"14,861","2,741",OK,OK,"-76,376.24","-76,376.26",Yes,0.0416,8.38E-01,9.91E-01,1.96
+CHARLS,Dyslipidemia,M2,Linear,Instantaneous slope,"13,807","2,589",OK,OK,"-70,658.65","-70,667.46",Yes,17.6112,2.71E-05,3.28E-05,-15.61
+CHARLS,Dyslipidemia,M2,Linear,Current value,"13,807","2,589",OK,OK,"-70,658.65","-70,659.22",Yes,1.1297,2.88E-01,3.33E-01,0.87
+CHARLS,Dyslipidemia,M2,Natural cubic spline,Instantaneous slope,"13,807","2,589",OK,OK,"-70,616.69","-70,626.33",Yes,19.2678,1.14E-05,1.85E-05,-17.27
+CHARLS,Dyslipidemia,M2,Natural cubic spline,Current value,"13,807","2,589",OK,OK,"-70,616.69","-70,616.83",Yes,0.2832,5.95E-01,7.36E-01,1.72
+CHARLS,Dyslipidemia,M2,Quadratic,Instantaneous slope,"13,807","2,589",OK,OK,"-70,650.74","-70,666.44",Yes,31.4003,2.10E-08,3.76E-08,-29.40
+CHARLS,Dyslipidemia,M2,Quadratic,Current value,"13,807","2,589",OK,OK,"-70,650.74","-70,652.02",Yes,2.5538,1.10E-01,1.63E-01,-0.55
+CHARLS,Gastric Disease,M0,Linear,Instantaneous slope,"12,820","2,179",OK,OK,"-64,109.47","-64,152.94",Yes,86.9519,1.11E-20,2.89E-20,-84.95
+CHARLS,Gastric Disease,M0,Linear,Current value,"12,820","2,179",OK,OK,"-64,109.47","-64,114.30",Yes,9.6698,1.87E-03,4.64E-03,-7.67
+CHARLS,Gastric Disease,M0,Natural cubic spline,Instantaneous slope,"12,820","2,179",OK,OK,"-64,027.02","-64,029.53",Yes,5.0255,2.50E-02,3.02E-02,-3.03
+CHARLS,Gastric Disease,M0,Natural cubic spline,Current value,"12,820","2,179",OK,OK,"-64,027.02","-64,084.40",Yes,114.7608,8.88E-27,2.31E-25,-112.76
+CHARLS,Gastric Disease,M0,Quadratic,Instantaneous slope,"12,820","2,179",OK,OK,"-64,106.26","-64,152.87",Yes,93.2120,4.70E-22,1.63E-21,-91.21
+CHARLS,Gastric Disease,M0,Quadratic,Current value,"12,820","2,179",OK,OK,"-64,106.26","-64,113.73",Yes,14.9327,1.11E-04,2.63E-04,-12.93
+CHARLS,Gastric Disease,M1,Linear,Instantaneous slope,"12,820","2,179",OK,OK,"-64,090.17","-64,126.02",Yes,71.7055,2.50E-17,5.20E-17,-69.71
+CHARLS,Gastric Disease,M1,Linear,Current value,"12,820","2,179",OK,OK,"-64,090.17","-64,093.73",Yes,7.1139,7.65E-03,1.89E-02,-5.11
+CHARLS,Gastric Disease,M1,Natural cubic spline,Instantaneous slope,"12,820","2,179",OK,OK,"-63,970.87","-63,984.77",Yes,27.7967,1.35E-07,2.42E-07,-25.80
+CHARLS,Gastric Disease,M1,Natural cubic spline,Current value,"12,820","2,179",OK,OK,"-63,970.87","-64,062.99",Yes,184.2506,5.72E-42,2.97E-40,-182.25
+CHARLS,Gastric Disease,M1,Quadratic,Instantaneous slope,"12,820","2,179",OK,OK,"-64,087.40","-64,125.68",Yes,76.5622,2.13E-18,5.55E-18,-74.56
+CHARLS,Gastric Disease,M1,Quadratic,Current value,"12,820","2,179",OK,OK,"-64,087.40","-64,093.33",Yes,11.8594,5.74E-04,2.13E-03,-9.86
+CHARLS,Gastric Disease,M2,Linear,Instantaneous slope,"11,874","2,064",OK,OK,"-60,004.48","-60,044.10",Yes,79.2488,5.48E-19,1.42E-18,-77.25
+CHARLS,Gastric Disease,M2,Linear,Current value,"11,874","2,064",OK,OK,"-60,004.48","-60,008.54",Yes,8.1270,4.36E-03,8.72E-03,-6.13
+CHARLS,Gastric Disease,M2,Natural cubic spline,Instantaneous slope,"11,874","2,064",OK,OK,"-59,971.67","-59,977.95",Yes,12.5422,3.98E-04,5.44E-04,-10.54
+CHARLS,Gastric Disease,M2,Natural cubic spline,Current value,"11,874","2,064",OK,OK,"-59,971.67","-59,980.15",Yes,16.9530,3.83E-05,1.25E-04,-14.95
+CHARLS,Gastric Disease,M2,Quadratic,Instantaneous slope,"11,874","2,064",OK,OK,"-60,000.78","-60,041.01",Yes,80.4582,2.97E-19,8.13E-19,-78.46
+CHARLS,Gastric Disease,M2,Quadratic,Current value,"11,874","2,064",OK,OK,"-60,000.78","-60,008.52",Yes,15.4849,8.32E-05,2.52E-04,-13.48
+CHARLS,Heart Disease,M0,Linear,Instantaneous slope,"15,123","2,079",OK,OK,"-76,768.11","-76,865.56",Yes,194.9016,2.71E-44,2.35E-43,-192.90
+CHARLS,Heart Disease,M0,Linear,Current value,"15,123","2,079",OK,OK,"-76,768.11","-76,773.21",Yes,10.1895,1.41E-03,3.87E-03,-8.19
+CHARLS,Heart Disease,M0,Natural cubic spline,Instantaneous slope,"15,123","2,079",OK,OK,"-76,743.16","-76,846.79",Yes,207.2781,5.39E-47,4.67E-46,-205.28
+CHARLS,Heart Disease,M0,Natural cubic spline,Current value,"15,123","2,079",OK,OK,"-76,743.16","-76,752.04",Yes,17.7679,2.50E-05,5.41E-05,-15.77
+CHARLS,Heart Disease,M0,Quadratic,Instantaneous slope,"15,123","2,079",OK,OK,"-76,752.84","-76,860.06",Yes,214.4229,1.49E-48,2.58E-47,-212.42
+CHARLS,Heart Disease,M0,Quadratic,Current value,"15,123","2,079",OK,OK,"-76,752.84","-76,771.76",Yes,37.8304,7.72E-10,3.34E-09,-35.83
+CHARLS,Heart Disease,M1,Linear,Instantaneous slope,"15,123","2,079",OK,OK,"-76,747.23","-76,789.59",Yes,84.7112,3.45E-20,8.16E-20,-82.71
+CHARLS,Heart Disease,M1,Linear,Current value,"15,123","2,079",OK,OK,"-76,747.23","-76,748.44",Yes,2.4010,1.21E-01,1.91E-01,-0.40
+CHARLS,Heart Disease,M1,Natural cubic spline,Instantaneous slope,"15,123","2,079",OK,OK,"-76,722.40","-76,768.22",Yes,91.6426,1.04E-21,2.84E-21,-89.64
+CHARLS,Heart Disease,M1,Natural cubic spline,Current value,"15,123","2,079",OK,OK,"-76,722.40","-76,725.76",Yes,6.7297,9.48E-03,2.05E-02,-4.73
+CHARLS,Heart Disease,M1,Quadratic,Instantaneous slope,"15,123","2,079",Optimization review,OK,"-76,249.10","-76,787.39",No,,,,
+CHARLS,Heart Disease,M1,Quadratic,Current value,"15,123","2,079",Optimization review,OK,"-76,249.10","-76,746.54",No,,,,
+CHARLS,Heart Disease,M2,Linear,Instantaneous slope,"14,038","1,968",OK,OK,"-71,941.20","-71,995.95",Yes,109.4964,1.26E-25,5.05E-25,-107.50
+CHARLS,Heart Disease,M2,Linear,Current value,"14,038","1,968",OK,OK,"-71,941.20","-71,946.44",Yes,10.4882,1.20E-03,2.84E-03,-8.49
+CHARLS,Heart Disease,M2,Natural cubic spline,Instantaneous slope,"14,038","1,968",OK,OK,"-71,912.33","-71,974.07",Yes,123.4801,1.09E-28,4.89E-28,-121.48
+CHARLS,Heart Disease,M2,Natural cubic spline,Current value,"14,038","1,968",OK,OK,"-71,912.33","-71,922.94",Yes,21.2157,4.10E-06,1.64E-05,-19.22
+CHARLS,Heart Disease,M2,Quadratic,Instantaneous slope,"14,038","1,968",OK,OK,"-71,362.52","-71,993.17",Yes,1261.2857,2.93E-276,1.52E-274,"-1,259.29"
+CHARLS,Heart Disease,M2,Quadratic,Current value,"14,038","1,968",OK,OK,"-71,362.52","-71,945.20",Yes,1165.3607,2.06E-255,1.07E-253,"-1,163.36"
+CHARLS,Hypertension,M0,Linear,Instantaneous slope,"12,358","2,905",OK,OK,"-61,571.23","-61,597.55",Yes,52.6514,3.98E-13,6.90E-13,-50.65
+CHARLS,Hypertension,M0,Linear,Current value,"12,358","2,905",OK,OK,"-61,571.23","-61,573.15",Yes,3.8472,4.98E-02,7.63E-02,-1.85
+CHARLS,Hypertension,M0,Natural cubic spline,Instantaneous slope,"12,358","2,905",Optimization review,Optimization review,"-61,146.51","-61,328.00",No,,,,
+CHARLS,Hypertension,M0,Natural cubic spline,Current value,"12,358","2,905",Optimization review,OK,"-61,146.51","-61,562.10",No,,,,
+CHARLS,Hypertension,M0,Quadratic,Instantaneous slope,"12,358","2,905",Optimization review,Optimization review,"-59,809.41","-60,011.53",No,,,,
+CHARLS,Hypertension,M0,Quadratic,Current value,"12,358","2,905",Optimization review,OK,"-59,809.41","-61,570.80",No,,,,
+CHARLS,Hypertension,M1,Linear,Instantaneous slope,"12,358","2,905",OK,OK,"-61,551.92","-61,561.65",Yes,19.4510,1.03E-05,1.22E-05,-17.45
+CHARLS,Hypertension,M1,Linear,Current value,"12,358","2,905",OK,OK,"-61,551.92","-61,552.29",Yes,0.7316,3.92E-01,4.86E-01,1.27
+CHARLS,Hypertension,M1,Natural cubic spline,Instantaneous slope,"12,358","2,905",Optimization review,Optimization review,"-61,028.10","-61,234.99",No,,,,
+CHARLS,Hypertension,M1,Natural cubic spline,Current value,"12,358","2,905",Optimization review,OK,"-61,028.10","-61,537.91",No,,,,
+CHARLS,Hypertension,M1,Quadratic,Instantaneous slope,"12,358","2,905",Optimization review,Optimization review,"-59,670.53","-59,871.89",No,,,,
+CHARLS,Hypertension,M1,Quadratic,Current value,"12,358","2,905",Optimization review,OK,"-59,670.53","-61,548.37",No,,,,
+CHARLS,Hypertension,M2,Linear,Instantaneous slope,"11,482","2,747",OK,OK,"-57,684.82","-57,703.33",Yes,37.0335,1.16E-09,1.89E-09,-35.03
+CHARLS,Hypertension,M2,Linear,Current value,"11,482","2,747",OK,OK,"-57,684.82","-57,685.09",Yes,0.5477,4.59E-01,5.19E-01,1.45
+CHARLS,Hypertension,M2,Natural cubic spline,Instantaneous slope,"11,482","2,747",Optimization review,Optimization review,"-57,251.01","-57,455.58",No,,,,
+CHARLS,Hypertension,M2,Natural cubic spline,Current value,"11,482","2,747",Optimization review,OK,"-57,251.01","-57,670.92",No,,,,
+CHARLS,Hypertension,M2,Quadratic,Instantaneous slope,"11,482","2,747",Optimization review,Optimization review,"-55,870.50","-56,137.41",No,,,,
+CHARLS,Hypertension,M2,Quadratic,Current value,"11,482","2,747",Optimization review,OK,"-55,870.50","-57,683.27",No,,,,
+CHARLS,Renal Disease,M0,Linear,Instantaneous slope,"16,385","1,345",OK,OK,"-84,056.57","-84,071.93",Yes,30.7366,2.96E-08,4.27E-08,-28.74
+CHARLS,Renal Disease,M0,Linear,Current value,"16,385","1,345",OK,OK,"-84,056.57","-84,060.39",Yes,7.6401,5.71E-03,1.24E-02,-5.64
+CHARLS,Renal Disease,M0,Natural cubic spline,Instantaneous slope,"16,385","1,345",OK,OK,"-84,015.92","-84,019.02",Yes,6.2040,1.27E-02,1.62E-02,-4.20
+CHARLS,Renal Disease,M0,Natural cubic spline,Current value,"16,385","1,345",OK,OK,"-84,015.92","-84,031.81",Yes,31.7728,1.73E-08,5.63E-08,-29.77
+CHARLS,Renal Disease,M0,Quadratic,Instantaneous slope,"16,385","1,345",OK,OK,"-84,054.78","-84,071.89",Yes,34.2171,4.93E-09,8.84E-09,-32.22
+CHARLS,Renal Disease,M0,Quadratic,Current value,"16,385","1,345",OK,OK,"-84,054.78","-84,056.55",Yes,3.5412,5.99E-02,8.89E-02,-1.54
+CHARLS,Renal Disease,M1,Linear,Instantaneous slope,"16,385","1,345",OK,OK,"-84,011.48","-84,057.25",Yes,91.5340,1.10E-21,2.85E-21,-89.53
+CHARLS,Renal Disease,M1,Linear,Current value,"16,385","1,345",OK,OK,"-84,011.48","-84,014.06",Yes,5.1565,2.32E-02,4.63E-02,-3.16
+CHARLS,Renal Disease,M1,Natural cubic spline,Instantaneous slope,"16,385","1,345",OK,OK,"-83,986.61","-84,005.70",Yes,38.1919,6.41E-10,1.28E-09,-36.19
+CHARLS,Renal Disease,M1,Natural cubic spline,Current value,"16,385","1,345",OK,OK,"-83,986.61","-83,986.83",Yes,0.4460,5.04E-01,6.29E-01,1.55
+CHARLS,Renal Disease,M1,Quadratic,Instantaneous slope,"16,385","1,345",OK,OK,"-84,004.43","-84,057.10",Yes,105.3558,1.02E-24,4.08E-24,-103.36
+CHARLS,Renal Disease,M1,Quadratic,Current value,"16,385","1,345",OK,OK,"-84,004.43","-84,010.97",Yes,13.0839,2.98E-04,1.29E-03,-11.08
+CHARLS,Renal Disease,M2,Linear,Instantaneous slope,"15,180","1,261",OK,OK,"-78,585.81","-78,633.22",Yes,94.8241,2.08E-22,7.21E-22,-92.82
+CHARLS,Renal Disease,M2,Linear,Current value,"15,180","1,261",OK,OK,"-78,585.81","-78,589.90",Yes,8.1690,4.26E-03,8.72E-03,-6.17
+CHARLS,Renal Disease,M2,Natural cubic spline,Instantaneous slope,"15,180","1,261",OK,OK,"-78,561.09","-78,582.77",Yes,43.3696,4.53E-11,1.02E-10,-41.37
+CHARLS,Renal Disease,M2,Natural cubic spline,Current value,"15,180","1,261",OK,OK,"-78,561.09","-78,561.09",Yes,0.0085,9.27E-01,1.00E+00,1.99
+CHARLS,Renal Disease,M2,Quadratic,Instantaneous slope,"15,180","1,261",OK,OK,"-78,579.04","-78,633.22",Yes,108.3612,2.24E-25,8.96E-25,-106.36
+CHARLS,Renal Disease,M2,Quadratic,Current value,"15,180","1,261",OK,OK,"-78,579.04","-78,587.80",Yes,17.5164,2.85E-05,1.06E-04,-15.52
+CHARLS,Liver Disease,M0,Linear,Instantaneous slope,"16,877",966,OK,OK,"-87,030.21","-87,036.27",Yes,12.1148,5.00E-04,5.65E-04,-10.11
+CHARLS,Liver Disease,M0,Linear,Current value,"16,877",966,OK,OK,"-87,030.21","-87,030.56",Yes,0.6927,4.05E-01,4.76E-01,1.31
+CHARLS,Liver Disease,M0,Natural cubic spline,Instantaneous slope,"16,877",966,OK,OK,"-86,990.52","-86,991.91",Yes,2.7858,9.51E-02,1.08E-01,-0.79
+CHARLS,Liver Disease,M0,Natural cubic spline,Current value,"16,877",966,OK,OK,"-86,990.52","-86,994.35",Yes,7.6646,5.63E-03,9.15E-03,-5.66
+CHARLS,Liver Disease,M0,Quadratic,Instantaneous slope,"16,877",966,OK,OK,"-87,022.94","-87,031.68",Yes,17.4848,2.90E-05,3.86E-05,-15.48
+CHARLS,Liver Disease,M0,Quadratic,Current value,"16,877",966,OK,OK,"-87,022.94","-87,023.01",Yes,0.1418,7.06E-01,7.82E-01,1.86
+CHARLS,Liver Disease,M1,Linear,Instantaneous slope,"16,877",966,OK,OK,"-87,015.62","-87,034.02",Yes,36.7884,1.32E-09,2.28E-09,-34.79
+CHARLS,Liver Disease,M1,Linear,Current value,"16,877",966,OK,OK,"-87,015.62","-87,017.05",Yes,2.8473,9.15E-02,1.54E-01,-0.85
+CHARLS,Liver Disease,M1,Natural cubic spline,Instantaneous slope,"16,877",966,OK,OK,"-86,981.81","-86,989.12",Yes,14.6318,1.31E-04,1.66E-04,-12.63
+CHARLS,Liver Disease,M1,Natural cubic spline,Current value,"16,877",966,OK,OK,"-86,981.81","-86,981.98",Yes,0.3445,5.57E-01,6.59E-01,1.66
+CHARLS,Liver Disease,M1,Quadratic,Instantaneous slope,"16,877",966,OK,OK,"-87,005.35","-87,029.76",Yes,48.8226,2.80E-12,6.33E-12,-46.82
+CHARLS,Liver Disease,M1,Quadratic,Current value,"16,877",966,OK,OK,"-87,005.35","-87,010.30",Yes,9.9134,1.64E-03,5.02E-03,-7.91
+CHARLS,Liver Disease,M2,Linear,Instantaneous slope,"15,642",914,OK,OK,"-81,300.01","-81,320.69",Yes,41.3731,1.26E-10,2.26E-10,-39.37
+CHARLS,Liver Disease,M2,Linear,Current value,"15,642",914,OK,OK,"-81,300.01","-81,302.95",Yes,5.8910,1.52E-02,2.55E-02,-3.89
+CHARLS,Liver Disease,M2,Natural cubic spline,Instantaneous slope,"15,642",914,OK,OK,"-81,266.07","-81,274.05",Yes,15.9562,6.48E-05,9.63E-05,-13.96
+CHARLS,Liver Disease,M2,Natural cubic spline,Current value,"15,642",914,OK,OK,"-81,266.07","-81,266.07",Yes,0.0038,9.51E-01,1.00E+00,2.00
+CHARLS,Liver Disease,M2,Quadratic,Instantaneous slope,"15,642",914,OK,OK,"-81,289.77","-81,317.26",Yes,54.9709,1.22E-13,2.45E-13,-52.97
+CHARLS,Liver Disease,M2,Quadratic,Current value,"15,642",914,OK,OK,"-81,289.77","-81,297.47",Yes,15.3922,8.73E-05,2.52E-04,-13.39
+CHARLS,Lung Disease,M0,Linear,Instantaneous slope,"15,695","1,766",OK,OK,"-80,338.27","-80,391.46",Yes,106.3802,6.09E-25,1.98E-24,-104.38
+CHARLS,Lung Disease,M0,Linear,Current value,"15,695","1,766",OK,OK,"-80,338.27","-80,338.63",Yes,0.7199,3.96E-01,4.76E-01,1.28
+CHARLS,Lung Disease,M0,Natural cubic spline,Instantaneous slope,"15,695","1,766",OK,OK,"-80,313.63","-80,389.91",Yes,152.5507,4.80E-35,2.08E-34,-150.55
+CHARLS,Lung Disease,M0,Natural cubic spline,Current value,"15,695","1,766",OK,OK,"-80,313.63","-80,320.14",Yes,13.0257,3.07E-04,6.39E-04,-11.03
+CHARLS,Lung Disease,M0,Quadratic,Instantaneous slope,"15,695","1,766",OK,OK,"-80,337.59","-80,377.41",Yes,79.6265,4.52E-19,1.38E-18,-77.63
+CHARLS,Lung Disease,M0,Quadratic,Current value,"15,695","1,766",OK,OK,"-80,337.59","-80,337.61",Yes,0.0320,8.58E-01,9.30E-01,1.97
+CHARLS,Lung Disease,M1,Linear,Instantaneous slope,"15,695","1,766",OK,OK,"-80,297.78","-80,377.01",Yes,158.4535,2.46E-36,1.42E-35,-156.45
+CHARLS,Lung Disease,M1,Linear,Current value,"15,695","1,766",OK,OK,"-80,297.78","-80,304.38",Yes,13.1915,2.81E-04,9.99E-04,-11.19
+CHARLS,Lung Disease,M1,Natural cubic spline,Instantaneous slope,"15,695","1,766",OK,OK,"-80,235.49","-80,373.94",Yes,276.8928,3.57E-62,4.64E-61,-274.89
+CHARLS,Lung Disease,M1,Natural cubic spline,Current value,"15,695","1,766",OK,OK,"-80,235.49","-80,286.99",Yes,103.0039,3.34E-24,5.80E-23,-101.00
+CHARLS,Lung Disease,M1,Quadratic,Instantaneous slope,"15,695","1,766",Optimization review,OK,"-79,574.12","-80,369.93",No,,,,
+CHARLS,Lung Disease,M1,Quadratic,Current value,"15,695","1,766",Optimization review,OK,"-79,574.12","-80,303.68",No,,,,
+CHARLS,Lung Disease,M2,Linear,Instantaneous slope,"14,559","1,673",OK,OK,"-75,071.02","-75,137.63",Yes,133.2269,8.06E-31,5.24E-30,-131.23
+CHARLS,Lung Disease,M2,Linear,Current value,"14,559","1,673",OK,OK,"-75,071.02","-75,078.01",Yes,13.9787,1.85E-04,4.58E-04,-11.98
+CHARLS,Lung Disease,M2,Natural cubic spline,Instantaneous slope,"14,559","1,673",OK,OK,"-75,045.60","-75,123.14",Yes,155.0813,1.34E-35,6.99E-35,-153.08
+CHARLS,Lung Disease,M2,Natural cubic spline,Current value,"14,559","1,673",OK,OK,"-75,045.60","-75,059.34",Yes,27.4904,1.58E-07,1.03E-06,-25.49
+CHARLS,Lung Disease,M2,Quadratic,Instantaneous slope,"14,559","1,673",OK,OK,"-74,699.33","-75,134.43",Yes,870.1958,2.96E-191,7.69E-190,-868.20
+CHARLS,Lung Disease,M2,Quadratic,Current value,"14,559","1,673",OK,OK,"-74,699.33","-75,077.37",Yes,756.0797,1.91E-166,4.97E-165,-754.08
+CHARLS,Memory Disease,M0,Linear,Instantaneous slope,"17,471",999,OK,OK,"-88,894.36","-88,979.60",Yes,170.4692,5.84E-39,3.38E-38,-168.47
+CHARLS,Memory Disease,M0,Linear,Current value,"17,471",999,OK,OK,"-88,894.36","-88,894.55",Yes,0.3822,5.36E-01,5.81E-01,1.62
+CHARLS,Memory Disease,M0,Natural cubic spline,Instantaneous slope,"17,471",999,OK,OK,"-88,861.48","-88,971.42",Yes,219.8790,9.61E-50,1.00E-48,-217.88
+CHARLS,Memory Disease,M0,Natural cubic spline,Current value,"17,471",999,OK,OK,"-88,861.48","-88,862.33",Yes,1.7006,1.92E-01,2.56E-01,0.30
+CHARLS,Memory Disease,M0,Quadratic,Instantaneous slope,"17,471",999,OK,OK,"-88,886.42","-88,979.58",Yes,186.3182,2.02E-42,1.75E-41,-184.32
+CHARLS,Memory Disease,M0,Quadratic,Current value,"17,471",999,OK,OK,"-88,886.42","-88,886.69",Yes,0.5382,4.63E-01,5.60E-01,1.46
+CHARLS,Memory Disease,M1,Linear,Instantaneous slope,"17,471",999,OK,OK,"-88,846.96","-88,911.80",Yes,129.6956,4.78E-30,1.77E-29,-127.70
+CHARLS,Memory Disease,M1,Linear,Current value,"17,471",999,OK,OK,"-88,846.96","-88,847.88",Yes,1.8437,1.75E-01,2.67E-01,0.16
+CHARLS,Memory Disease,M1,Natural cubic spline,Instantaneous slope,"17,471",999,OK,OK,"-88,809.59","-88,897.49",Yes,175.7899,4.02E-40,2.09E-39,-173.79
+CHARLS,Memory Disease,M1,Natural cubic spline,Current value,"17,471",999,OK,OK,"-88,809.59","-88,815.02",Yes,10.8630,9.81E-04,2.68E-03,-8.86
+CHARLS,Memory Disease,M1,Quadratic,Instantaneous slope,"17,471",999,OK,OK,"-88,835.18","-88,911.17",Yes,151.9920,6.36E-35,3.68E-34,-149.99
+CHARLS,Memory Disease,M1,Quadratic,Current value,"17,471",999,OK,OK,"-88,835.18","-88,839.68",Yes,9.0089,2.69E-03,6.99E-03,-7.01
+CHARLS,Memory Disease,M2,Linear,Instantaneous slope,"16,188",933,OK,OK,"-83,088.90","-83,152.30",Yes,126.7886,2.07E-29,1.19E-28,-124.79
+CHARLS,Memory Disease,M2,Linear,Current value,"16,188",933,OK,OK,"-83,088.90","-83,090.87",Yes,3.9257,4.76E-02,7.49E-02,-1.93
+CHARLS,Memory Disease,M2,Natural cubic spline,Instantaneous slope,"16,188",933,OK,OK,"-83,049.77","-83,134.98",Yes,170.4364,5.94E-39,4.41E-38,-168.44
+CHARLS,Memory Disease,M2,Natural cubic spline,Current value,"16,188",933,OK,OK,"-83,049.77","-83,056.32",Yes,13.1163,2.93E-04,8.01E-04,-11.12
+CHARLS,Memory Disease,M2,Quadratic,Instantaneous slope,"16,188",933,OK,OK,"-83,077.63","-83,151.93",Yes,148.6168,3.48E-34,2.01E-33,-146.62
+CHARLS,Memory Disease,M2,Quadratic,Current value,"16,188",933,OK,OK,"-83,077.63","-83,084.11",Yes,12.9682,3.17E-04,7.85E-04,-10.97
+CHARLS,Psychiatric,M0,Linear,Instantaneous slope,"17,544",511,OK,OK,"-90,215.08","-90,281.83",Yes,133.4975,7.04E-31,3.05E-30,-131.50
+CHARLS,Psychiatric,M0,Linear,Current value,"17,544",511,OK,OK,"-90,215.08","-90,218.00",Yes,5.8493,1.56E-02,2.79E-02,-3.85
+CHARLS,Psychiatric,M0,Natural cubic spline,Instantaneous slope,"17,544",511,OK,OK,"-90,170.44","-90,265.58",Yes,190.2955,2.74E-43,2.04E-42,-188.30
+CHARLS,Psychiatric,M0,Natural cubic spline,Current value,"17,544",511,OK,OK,"-90,170.44","-90,187.02",Yes,33.1636,8.47E-09,2.94E-08,-31.16
+CHARLS,Psychiatric,M0,Quadratic,Instantaneous slope,"17,544",511,OK,OK,"-90,205.52","-90,280.94",Yes,150.8381,1.14E-34,6.57E-34,-148.84
+CHARLS,Psychiatric,M0,Quadratic,Current value,"17,544",511,OK,OK,"-90,205.52","-90,212.67",Yes,14.3063,1.55E-04,3.51E-04,-12.31
+CHARLS,Psychiatric,M1,Linear,Instantaneous slope,"17,544",511,OK,OK,"-90,191.51","-90,261.11",Yes,139.1999,3.98E-32,1.73E-31,-137.20
+CHARLS,Psychiatric,M1,Linear,Current value,"17,544",511,OK,OK,"-90,191.51","-90,195.17",Yes,7.3129,6.85E-03,1.78E-02,-5.31
+CHARLS,Psychiatric,M1,Natural cubic spline,Instantaneous slope,"17,544",511,OK,OK,"-90,146.07","-90,247.16",Yes,202.1937,6.94E-46,5.15E-45,-200.19
+CHARLS,Psychiatric,M1,Natural cubic spline,Current value,"17,544",511,OK,OK,"-90,146.07","-90,165.74",Yes,39.3389,3.56E-10,2.32E-09,-37.34
+CHARLS,Psychiatric,M1,Quadratic,Instantaneous slope,"17,544",511,OK,OK,"-90,182.10","-90,260.67",Yes,157.1437,4.76E-36,3.54E-35,-155.14
+CHARLS,Psychiatric,M1,Quadratic,Current value,"17,544",511,OK,OK,"-90,182.10","-90,190.51",Yes,16.8248,4.10E-05,2.13E-04,-14.82
+CHARLS,Psychiatric,M2,Linear,Instantaneous slope,"16,241",475,OK,OK,"-84,161.65","-84,218.12",Yes,112.9356,2.23E-26,9.66E-26,-110.94
+CHARLS,Psychiatric,M2,Linear,Current value,"16,241",475,OK,OK,"-84,161.65","-84,166.00",Yes,8.6907,3.20E-03,7.08E-03,-6.69
+CHARLS,Psychiatric,M2,Natural cubic spline,Instantaneous slope,"16,241",475,OK,OK,"-84,126.80","-84,188.51",Yes,123.4220,1.13E-28,4.89E-28,-121.42
+CHARLS,Psychiatric,M2,Natural cubic spline,Current value,"16,241",475,OK,OK,"-84,126.80","-84,133.06",Yes,12.5223,4.02E-04,9.96E-04,-10.52
+CHARLS,Psychiatric,M2,Quadratic,Instantaneous slope,"16,241",475,OK,OK,"-84,154.13","-84,217.11",Yes,125.9524,3.15E-29,1.36E-28,-123.95
+CHARLS,Psychiatric,M2,Quadratic,Current value,"16,241",475,OK,OK,"-84,154.13","-84,161.88",Yes,15.4994,8.25E-05,2.52E-04,-13.50
+CHARLS,Stroke,M0,Linear,Instantaneous slope,"17,261","1,153",OK,OK,"-86,848.98","-86,891.43",Yes,84.9066,3.13E-20,7.75E-20,-82.91
+CHARLS,Stroke,M0,Linear,Current value,"17,261","1,153",OK,OK,"-86,848.98","-86,853.87",Yes,9.7785,1.77E-03,4.59E-03,-7.78
+CHARLS,Stroke,M0,Natural cubic spline,Instantaneous slope,"17,261","1,153",OK,OK,"-86,807.93","-86,853.93",Yes,91.9947,8.69E-22,2.66E-21,-89.99
+CHARLS,Stroke,M0,Natural cubic spline,Current value,"17,261","1,153",OK,OK,"-86,807.93","-86,814.31",Yes,12.7534,3.55E-04,7.01E-04,-10.75
+CHARLS,Stroke,M0,Quadratic,Instantaneous slope,"17,261","1,153",OK,OK,"-86,841.62","-86,890.43",Yes,97.6214,5.07E-23,2.03E-22,-95.62
+CHARLS,Stroke,M0,Quadratic,Current value,"17,261","1,153",OK,OK,"-86,841.62","-86,843.46",Yes,3.6870,5.48E-02,8.64E-02,-1.69
+CHARLS,Stroke,M1,Linear,Instantaneous slope,"17,261","1,153",OK,OK,"-86,833.37","-86,866.94",Yes,67.1375,2.53E-16,5.06E-16,-65.14
+CHARLS,Stroke,M1,Linear,Current value,"17,261","1,153",OK,OK,"-86,833.37","-86,833.83",Yes,0.9150,3.39E-01,4.30E-01,1.09
+CHARLS,Stroke,M1,Natural cubic spline,Instantaneous slope,"17,261","1,153",OK,OK,"-86,792.72","-86,827.03",Yes,68.6197,1.19E-16,2.82E-16,-66.62
+CHARLS,Stroke,M1,Natural cubic spline,Current value,"17,261","1,153",OK,OK,"-86,792.72","-86,794.17",Yes,2.9023,8.85E-02,1.48E-01,-0.90
+CHARLS,Stroke,M1,Quadratic,Instantaneous slope,"17,261","1,153",OK,OK,"-86,823.26","-86,864.76",Yes,83.0069,8.18E-20,2.24E-19,-81.01
+CHARLS,Stroke,M1,Quadratic,Current value,"17,261","1,153",OK,OK,"-86,823.26","-86,823.38",Yes,0.2391,6.25E-01,7.56E-01,1.76
+CHARLS,Stroke,M2,Linear,Instantaneous slope,"16,005","1,088",OK,OK,"-81,424.91","-81,467.24",Yes,84.6495,3.56E-20,9.75E-20,-82.65
+CHARLS,Stroke,M2,Linear,Current value,"16,005","1,088",OK,OK,"-81,424.91","-81,424.98",Yes,0.1275,7.21E-01,7.35E-01,1.87
+CHARLS,Stroke,M2,Natural cubic spline,Instantaneous slope,"16,005","1,088",OK,OK,"-81,377.84","-81,461.35",Yes,167.0321,3.29E-38,2.14E-37,-165.03
+CHARLS,Stroke,M2,Natural cubic spline,Current value,"16,005","1,088",OK,OK,"-81,377.84","-81,387.79",Yes,19.9068,8.13E-06,3.02E-05,-17.91
+CHARLS,Stroke,M2,Quadratic,Instantaneous slope,"16,005","1,088",OK,OK,"-81,416.30","-81,467.12",Yes,101.6439,6.65E-24,2.47E-23,-99.64
+CHARLS,Stroke,M2,Quadratic,Current value,"16,005","1,088",OK,OK,"-81,416.30","-81,418.02",Yes,3.4383,6.37E-02,1.00E-01,-1.44
+ELSA,Angina Pectoris,M0,Linear,Instantaneous slope,"8,428",187,OK,OK,"-50,817.67","-50,827.18",Yes,19.0246,1.29E-05,1.56E-05,-17.02
+ELSA,Angina Pectoris,M0,Linear,Current value,"8,428",187,OK,OK,"-50,817.67","-50,817.73",Yes,0.1292,7.19E-01,7.48E-01,1.87
+ELSA,Angina Pectoris,M0,Natural cubic spline,Instantaneous slope,"8,428",187,OK,OK,"-50,635.52","-50,641.58",Yes,12.1260,4.97E-04,6.80E-04,-10.13
+ELSA,Angina Pectoris,M0,Natural cubic spline,Current value,"8,428",187,OK,OK,"-50,635.52","-50,637.61",Yes,4.1936,4.06E-02,5.86E-02,-2.19
+ELSA,Angina Pectoris,M0,Quadratic,Instantaneous slope,"8,428",187,OK,OK,"-50,642.86","-50,649.36",Yes,13.0047,3.11E-04,3.85E-04,-11.00
+ELSA,Angina Pectoris,M0,Quadratic,Current value,"8,428",187,OK,OK,"-50,642.86","-50,644.66",Yes,3.6079,5.75E-02,8.79E-02,-1.61
+ELSA,Angina Pectoris,M1,Linear,Instantaneous slope,"7,698",174,OK,OK,"-46,525.82","-46,537.98",Yes,24.3243,8.14E-07,1.03E-06,-22.32
+ELSA,Angina Pectoris,M1,Linear,Current value,"7,698",174,OK,OK,"-46,525.82","-46,526.03",Yes,0.4301,5.12E-01,5.79E-01,1.57
+ELSA,Angina Pectoris,M1,Natural cubic spline,Instantaneous slope,"7,698",174,OK,OK,"-46,359.74","-46,367.49",Yes,15.5145,8.19E-05,1.12E-04,-13.51
+ELSA,Angina Pectoris,M1,Natural cubic spline,Current value,"7,698",174,OK,OK,"-46,359.74","-46,360.79",Yes,2.1097,1.46E-01,2.24E-01,-0.11
+ELSA,Angina Pectoris,M1,Quadratic,Instantaneous slope,"7,698",174,OK,OK,"-46,366.04","-46,374.01",Yes,15.9328,6.56E-05,9.22E-05,-13.93
+ELSA,Angina Pectoris,M1,Quadratic,Current value,"7,698",174,OK,OK,"-46,366.04","-46,367.05",Yes,2.0265,1.55E-01,2.36E-01,-0.03
+ELSA,Angina Pectoris,M2,Linear,Instantaneous slope,"6,262",146,OK,OK,"-38,619.42","-38,629.08",Yes,19.3124,1.11E-05,1.44E-05,-17.31
+ELSA,Angina Pectoris,M2,Linear,Current value,"6,262",146,OK,OK,"-38,619.42","-38,620.71",Yes,2.5625,1.09E-01,1.63E-01,-0.56
+ELSA,Angina Pectoris,M2,Natural cubic spline,Instantaneous slope,"6,262",146,OK,OK,"-38,447.95","-38,454.23",Yes,12.5687,3.92E-04,5.44E-04,-10.57
+ELSA,Angina Pectoris,M2,Natural cubic spline,Current value,"6,262",146,OK,OK,"-38,447.95","-38,448.14",Yes,0.3734,5.41E-01,6.86E-01,1.63
+ELSA,Angina Pectoris,M2,Quadratic,Instantaneous slope,"6,262",146,OK,OK,"-38,450.17","-38,456.58",Yes,12.8180,3.43E-04,4.58E-04,-10.82
+ELSA,Angina Pectoris,M2,Quadratic,Current value,"6,262",146,OK,OK,"-38,450.17","-38,450.34",Yes,0.3400,5.60E-01,6.47E-01,1.66
+ELSA,Arrhythmia,M0,Linear,Instantaneous slope,"8,734",681,OK,OK,"-52,620.46","-52,629.35",Yes,17.7746,2.49E-05,2.94E-05,-15.77
+ELSA,Arrhythmia,M0,Linear,Current value,"8,734",681,OK,OK,"-52,620.46","-52,621.95",Yes,2.9728,8.47E-02,1.26E-01,-0.97
+ELSA,Arrhythmia,M0,Natural cubic spline,Instantaneous slope,"8,734",681,OK,OK,"-52,454.24","-52,458.37",Yes,8.2584,4.06E-03,5.27E-03,-6.26
+ELSA,Arrhythmia,M0,Natural cubic spline,Current value,"8,734",681,OK,OK,"-52,454.24","-52,463.22",Yes,17.9551,2.26E-05,5.11E-05,-15.96
+ELSA,Arrhythmia,M0,Quadratic,Instantaneous slope,"8,734",681,OK,OK,"-52,457.31","-52,461.08",Yes,7.5540,5.99E-03,7.08E-03,-5.55
+ELSA,Arrhythmia,M0,Quadratic,Current value,"8,734",681,OK,OK,"-52,457.31","-52,467.68",Yes,20.7411,5.26E-06,1.71E-05,-18.74
+ELSA,Arrhythmia,M1,Linear,Instantaneous slope,"7,991",634,OK,OK,"-48,210.63","-48,222.84",Yes,24.4299,7.71E-07,1.00E-06,-22.43
+ELSA,Arrhythmia,M1,Linear,Current value,"7,991",634,OK,OK,"-48,210.63","-48,211.47",Yes,1.6807,1.95E-01,2.81E-01,0.32
+ELSA,Arrhythmia,M1,Natural cubic spline,Instantaneous slope,"7,991",634,OK,OK,"-48,062.55","-48,070.05",Yes,14.9884,1.08E-04,1.44E-04,-12.99
+ELSA,Arrhythmia,M1,Natural cubic spline,Current value,"7,991",634,OK,OK,"-48,062.55","-48,063.26",Yes,1.4120,2.35E-01,3.31E-01,0.59
+ELSA,Arrhythmia,M1,Quadratic,Instantaneous slope,"7,991",634,OK,OK,"-48,066.23","-48,073.03",Yes,13.5906,2.27E-04,2.96E-04,-11.59
+ELSA,Arrhythmia,M1,Quadratic,Current value,"7,991",634,OK,OK,"-48,066.23","-48,067.50",Yes,2.5218,1.12E-01,1.82E-01,-0.52
+ELSA,Arrhythmia,M2,Linear,Instantaneous slope,"6,516",543,OK,OK,"-39,900.46","-39,909.84",Yes,18.7578,1.48E-05,1.88E-05,-16.76
+ELSA,Arrhythmia,M2,Linear,Current value,"6,516",543,OK,OK,"-39,900.46","-39,903.61",Yes,6.2816,1.22E-02,2.19E-02,-4.28
+ELSA,Arrhythmia,M2,Natural cubic spline,Instantaneous slope,"6,516",543,OK,OK,"-39,747.06","-39,753.35",Yes,12.5790,3.90E-04,5.44E-04,-10.58
+ELSA,Arrhythmia,M2,Natural cubic spline,Current value,"6,516",543,OK,OK,"-39,747.06","-39,747.06",Yes,0.0002,9.89E-01,1.00E+00,2.00
+ELSA,Arrhythmia,M2,Quadratic,Instantaneous slope,"6,516",543,OK,OK,"-39,748.57","-39,754.58",Yes,12.0266,5.24E-04,6.82E-04,-10.03
+ELSA,Arrhythmia,M2,Quadratic,Current value,"6,516",543,OK,OK,"-39,748.57","-39,748.59",Yes,0.0485,8.26E-01,8.94E-01,1.95
+ELSA,Arthritis,M0,Linear,Instantaneous slope,"6,191","1,025",OK,OK,"-32,786.01","-32,820.89",Yes,69.7588,6.70E-17,1.34E-16,-67.76
+ELSA,Arthritis,M0,Linear,Current value,"6,191","1,025",OK,OK,"-32,786.01","-32,798.15",Yes,24.2783,8.34E-07,3.10E-06,-22.28
+ELSA,Arthritis,M0,Natural cubic spline,Instantaneous slope,"6,191","1,025",OK,OK,"-32,674.49","-32,691.57",Yes,34.1444,5.12E-09,9.50E-09,-32.14
+ELSA,Arthritis,M0,Natural cubic spline,Current value,"6,191","1,025",OK,OK,"-32,674.49","-32,674.59",Yes,0.2021,6.53E-01,7.38E-01,1.80
+ELSA,Arthritis,M0,Quadratic,Instantaneous slope,"6,191","1,025",OK,OK,"-32,683.19","-32,698.31",Yes,30.2385,3.82E-08,6.21E-08,-28.24
+ELSA,Arthritis,M0,Quadratic,Current value,"6,191","1,025",OK,OK,"-32,683.19","-32,683.19",Yes,0.0007,9.79E-01,1.00E+00,2.00
+ELSA,Arthritis,M1,Linear,Instantaneous slope,"5,672",929,OK,OK,"-30,096.10","-30,110.72",Yes,29.2320,6.42E-08,9.27E-08,-27.23
+ELSA,Arthritis,M1,Linear,Current value,"5,672",929,OK,OK,"-30,096.10","-30,097.76",Yes,3.3144,6.87E-02,1.23E-01,-1.31
+ELSA,Arthritis,M1,Natural cubic spline,Instantaneous slope,"5,672",929,OK,OK,"-29,980.95","-29,985.14",Yes,8.3855,3.78E-03,4.57E-03,-6.39
+ELSA,Arthritis,M1,Natural cubic spline,Current value,"5,672",929,OK,OK,"-29,980.95","-29,984.36",Yes,6.8260,8.98E-03,2.03E-02,-4.83
+ELSA,Arthritis,M1,Quadratic,Instantaneous slope,"5,672",929,OK,OK,"-29,985.57","-29,988.60",Yes,6.0721,1.37E-02,1.66E-02,-4.07
+ELSA,Arthritis,M1,Quadratic,Current value,"5,672",929,OK,OK,"-29,985.57","-29,990.35",Yes,9.5620,1.99E-03,5.74E-03,-7.56
+ELSA,Arthritis,M2,Linear,Instantaneous slope,"4,628",788,OK,OK,"-24,811.72","-24,824.96",Yes,26.4713,2.67E-07,3.86E-07,-24.47
+ELSA,Arthritis,M2,Linear,Current value,"4,628",788,OK,OK,"-24,811.72","-24,815.23",Yes,7.0202,8.06E-03,1.50E-02,-5.02
+ELSA,Arthritis,M2,Natural cubic spline,Instantaneous slope,"4,628",788,OK,OK,"-24,693.59","-24,696.12",Yes,5.0607,2.45E-02,3.03E-02,-3.06
+ELSA,Arthritis,M2,Natural cubic spline,Current value,"4,628",788,OK,OK,"-24,693.59","-24,697.28",Yes,7.3790,6.60E-03,1.49E-02,-5.38
+ELSA,Arthritis,M2,Quadratic,Instantaneous slope,"4,628",788,OK,OK,"-24,697.42","-24,699.32",Yes,3.7997,5.13E-02,5.92E-02,-1.80
+ELSA,Arthritis,M2,Quadratic,Current value,"4,628",788,OK,OK,"-24,697.42","-24,702.07",Yes,9.3006,2.29E-03,5.41E-03,-7.30
+ELSA,Malignancy,M0,Linear,Instantaneous slope,"8,768",715,OK,OK,"-53,207.04","-53,207.08",Yes,0.0909,7.63E-01,7.78E-01,1.91
+ELSA,Malignancy,M0,Linear,Current value,"8,768",715,OK,OK,"-53,207.04","-53,210.63",Yes,7.1882,7.34E-03,1.47E-02,-5.19
+ELSA,Malignancy,M0,Natural cubic spline,Instantaneous slope,"8,768",715,OK,OK,"-53,004.59","-53,006.97",Yes,4.7562,2.92E-02,3.45E-02,-2.76
+ELSA,Malignancy,M0,Natural cubic spline,Current value,"8,768",715,OK,OK,"-53,004.59","-53,026.25",Yes,43.3135,4.66E-11,2.02E-10,-41.31
+ELSA,Malignancy,M0,Quadratic,Instantaneous slope,"8,768",715,OK,OK,"-53,012.63","-53,015.29",Yes,5.3099,2.12E-02,2.40E-02,-3.31
+ELSA,Malignancy,M0,Quadratic,Current value,"8,768",715,OK,OK,"-53,012.63","-53,035.67",Yes,46.0745,1.14E-11,5.38E-11,-44.07
+ELSA,Malignancy,M1,Linear,Instantaneous slope,"8,014",661,OK,OK,"-48,729.26","-48,729.27",Yes,0.0188,8.91E-01,8.91E-01,1.98
+ELSA,Malignancy,M1,Linear,Current value,"8,014",661,OK,OK,"-48,729.26","-48,729.33",Yes,0.1243,7.24E-01,7.53E-01,1.88
+ELSA,Malignancy,M1,Natural cubic spline,Instantaneous slope,"8,014",661,OK,OK,"-48,551.50","-48,553.25",Yes,3.5007,6.13E-02,6.79E-02,-1.50
+ELSA,Malignancy,M1,Natural cubic spline,Current value,"8,014",661,OK,OK,"-48,551.50","-48,562.96",Yes,22.9170,1.69E-06,6.28E-06,-20.92
+ELSA,Malignancy,M1,Quadratic,Instantaneous slope,"8,014",661,OK,OK,"-48,557.07","-48,559.32",Yes,4.5018,3.39E-02,4.00E-02,-2.50
+ELSA,Malignancy,M1,Quadratic,Current value,"8,014",661,OK,OK,"-48,557.07","-48,570.58",Yes,27.0329,2.00E-07,2.39E-06,-25.03
+ELSA,Malignancy,M2,Linear,Instantaneous slope,"6,520",559,OK,OK,"-40,287.68","-40,287.75",Yes,0.1237,7.25E-01,7.25E-01,1.88
+ELSA,Malignancy,M2,Linear,Current value,"6,520",559,OK,OK,"-40,287.68","-40,287.79",Yes,0.2091,6.47E-01,6.73E-01,1.79
+ELSA,Malignancy,M2,Natural cubic spline,Instantaneous slope,"6,520",559,OK,OK,"-40,103.10","-40,104.18",Yes,2.1447,1.43E-01,1.65E-01,-0.14
+ELSA,Malignancy,M2,Natural cubic spline,Current value,"6,520",559,OK,OK,"-40,103.10","-40,112.60",Yes,18.9868,1.32E-05,4.56E-05,-16.99
+ELSA,Malignancy,M2,Quadratic,Instantaneous slope,"6,520",559,OK,OK,"-40,107.51","-40,108.53",Yes,2.0325,1.54E-01,1.70E-01,-0.03
+ELSA,Malignancy,M2,Quadratic,Current value,"6,520",559,OK,OK,"-40,107.51","-40,117.01",Yes,18.9915,1.31E-05,5.69E-05,-16.99
+ELSA,Cataracts,M0,Linear,Instantaneous slope,"7,875","2,292",OK,OK,"-44,981.49","-45,026.90",Yes,90.8117,1.58E-21,4.32E-21,-88.81
+ELSA,Cataracts,M0,Linear,Current value,"7,875","2,292",OK,OK,"-44,981.49","-44,984.43",Yes,5.8671,1.54E-02,2.79E-02,-3.87
+ELSA,Cataracts,M0,Natural cubic spline,Instantaneous slope,"7,875","2,292",OK,OK,"-44,865.19","-44,880.55",Yes,30.7135,2.99E-08,5.18E-08,-28.71
+ELSA,Cataracts,M0,Natural cubic spline,Current value,"7,875","2,292",OK,OK,"-44,865.19","-44,869.94",Yes,9.5050,2.05E-03,3.55E-03,-7.51
+ELSA,Cataracts,M0,Quadratic,Instantaneous slope,"7,875","2,292",OK,OK,"-44,866.42","-44,880.69",Yes,28.5464,9.15E-08,1.44E-07,-26.55
+ELSA,Cataracts,M0,Quadratic,Current value,"7,875","2,292",OK,OK,"-44,866.42","-44,876.41",Yes,19.9851,7.80E-06,2.39E-05,-17.99
+ELSA,Cataracts,M1,Linear,Instantaneous slope,"7,208","2,085",OK,OK,"-41,039.09","-41,046.33",Yes,14.4807,1.42E-04,1.60E-04,-12.48
+ELSA,Cataracts,M1,Linear,Current value,"7,208","2,085",OK,OK,"-41,039.09","-41,044.04",Yes,9.8949,1.66E-03,5.39E-03,-7.89
+ELSA,Cataracts,M1,Natural cubic spline,Instantaneous slope,"7,208","2,085",OK,OK,"-40,945.98","-40,947.88",Yes,3.7988,5.13E-02,5.80E-02,-1.80
+ELSA,Cataracts,M1,Natural cubic spline,Current value,"7,208","2,085",OK,OK,"-40,945.98","-40,946.77",Yes,1.5850,2.08E-01,3.09E-01,0.41
+ELSA,Cataracts,M1,Quadratic,Instantaneous slope,"7,208","2,085",OK,OK,"-40,948.80","-40,949.64",Yes,1.6852,1.94E-01,2.24E-01,0.31
+ELSA,Cataracts,M1,Quadratic,Current value,"7,208","2,085",OK,OK,"-40,948.80","-40,952.49",Yes,7.3748,6.61E-03,1.64E-02,-5.37
+ELSA,Cataracts,M2,Linear,Instantaneous slope,"5,903","1,785",OK,OK,"-33,863.74","-33,873.72",Yes,19.9609,7.90E-06,1.05E-05,-17.96
+ELSA,Cataracts,M2,Linear,Current value,"5,903","1,785",OK,OK,"-33,863.74","-33,872.31",Yes,17.1356,3.48E-05,1.13E-04,-15.14
+ELSA,Cataracts,M2,Natural cubic spline,Instantaneous slope,"5,903","1,785",OK,OK,"-33,762.37","-33,772.51",Yes,20.2884,6.66E-06,1.15E-05,-18.29
+ELSA,Cataracts,M2,Natural cubic spline,Current value,"5,903","1,785",OK,OK,"-33,762.37","-33,765.17",Yes,5.6170,1.78E-02,3.70E-02,-3.62
+ELSA,Cataracts,M2,Quadratic,Instantaneous slope,"5,903","1,785",OK,OK,"-33,768.27","-33,773.24",Yes,9.9476,1.61E-03,2.04E-03,-7.95
+ELSA,Cataracts,M2,Quadratic,Current value,"5,903","1,785",OK,OK,"-33,768.27","-33,768.30",Yes,0.0580,8.10E-01,8.94E-01,1.94
+ELSA,Lung Disease,M0,Linear,Instantaneous slope,"9,089",359,OK,OK,"-54,505.21","-54,540.20",Yes,69.9788,5.99E-17,1.25E-16,-67.98
+ELSA,Lung Disease,M0,Linear,Current value,"9,089",359,OK,OK,"-54,505.21","-54,506.40",Yes,2.3803,1.23E-01,1.68E-01,-0.38
+ELSA,Lung Disease,M0,Natural cubic spline,Instantaneous slope,"9,089",359,OK,OK,"-54,301.38","-54,330.02",Yes,57.2813,3.78E-14,7.86E-14,-55.28
+ELSA,Lung Disease,M0,Natural cubic spline,Current value,"9,089",359,OK,OK,"-54,301.38","-54,301.42",Yes,0.0812,7.76E-01,8.48E-01,1.92
+ELSA,Lung Disease,M0,Quadratic,Instantaneous slope,"9,089",359,OK,OK,"-54,310.32","-54,335.83",Yes,51.0313,9.09E-13,2.06E-12,-49.03
+ELSA,Lung Disease,M0,Quadratic,Current value,"9,089",359,OK,OK,"-54,310.32","-54,310.78",Yes,0.9171,3.38E-01,4.29E-01,1.08
+ELSA,Lung Disease,M1,Linear,Instantaneous slope,"8,298",340,OK,OK,"-49,813.61","-49,845.47",Yes,63.7286,1.43E-15,2.75E-15,-61.73
+ELSA,Lung Disease,M1,Linear,Current value,"8,298",340,OK,OK,"-49,813.61","-49,817.76",Yes,8.3046,3.95E-03,1.08E-02,-6.30
+ELSA,Lung Disease,M1,Natural cubic spline,Instantaneous slope,"8,298",340,OK,OK,"-49,631.30","-49,657.26",Yes,51.9215,5.78E-13,1.31E-12,-49.92
+ELSA,Lung Disease,M1,Natural cubic spline,Current value,"8,298",340,OK,OK,"-49,631.30","-49,631.61",Yes,0.6096,4.35E-01,5.65E-01,1.39
+ELSA,Lung Disease,M1,Quadratic,Instantaneous slope,"8,298",340,OK,OK,"-49,639.44","-49,662.86",Yes,46.8433,7.69E-12,1.60E-11,-44.84
+ELSA,Lung Disease,M1,Quadratic,Current value,"8,298",340,OK,OK,"-49,639.44","-49,639.44",Yes,0.0118,9.14E-01,1.00E+00,1.99
+ELSA,Lung Disease,M2,Linear,Instantaneous slope,"6,761",290,OK,OK,"-41,099.22","-41,120.23",Yes,42.0152,9.06E-11,1.68E-10,-40.02
+ELSA,Lung Disease,M2,Linear,Current value,"6,761",290,OK,OK,"-41,099.22","-41,106.92",Yes,15.4062,8.67E-05,2.50E-04,-13.41
+ELSA,Lung Disease,M2,Natural cubic spline,Instantaneous slope,"6,761",290,OK,OK,"-40,908.94","-40,925.68",Yes,33.4758,7.22E-09,1.56E-08,-31.48
+ELSA,Lung Disease,M2,Natural cubic spline,Current value,"6,761",290,OK,OK,"-40,908.94","-40,909.95",Yes,2.0171,1.56E-01,2.45E-01,-0.02
+ELSA,Lung Disease,M2,Quadratic,Instantaneous slope,"6,761",290,OK,OK,"-40,914.37","-40,929.65",Yes,30.5429,3.27E-08,5.66E-08,-28.54
+ELSA,Lung Disease,M2,Quadratic,Current value,"6,761",290,OK,OK,"-40,914.37","-40,914.72",Yes,0.6950,4.04E-01,4.89E-01,1.30
+ELSA,Heart Failure,M0,Linear,Instantaneous slope,"9,576",112,OK,OK,"-57,983.82","-57,998.16",Yes,28.6927,8.48E-08,1.16E-07,-26.69
+ELSA,Heart Failure,M0,Linear,Current value,"9,576",112,OK,OK,"-57,983.82","-57,984.15",Yes,0.6741,4.12E-01,4.76E-01,1.33
+ELSA,Heart Failure,M0,Natural cubic spline,Instantaneous slope,"9,576",112,OK,OK,"-57,772.72","-57,784.29",Yes,23.1303,1.51E-06,2.25E-06,-21.13
+ELSA,Heart Failure,M0,Natural cubic spline,Current value,"9,576",112,OK,OK,"-57,772.72","-57,775.08",Yes,4.7268,2.97E-02,4.54E-02,-2.73
+ELSA,Heart Failure,M0,Quadratic,Instantaneous slope,"9,576",112,OK,OK,"-57,779.53","-57,789.79",Yes,20.5296,5.87E-06,8.25E-06,-18.53
+ELSA,Heart Failure,M0,Quadratic,Current value,"9,576",112,OK,OK,"-57,779.53","-57,782.70",Yes,6.3516,1.17E-02,2.18E-02,-4.35
+ELSA,Heart Failure,M1,Linear,Instantaneous slope,"8,746",103,OK,OK,"-53,053.39","-53,067.22",Yes,27.6506,1.45E-07,1.99E-07,-25.65
+ELSA,Heart Failure,M1,Linear,Current value,"8,746",103,OK,OK,"-53,053.39","-53,053.70",Yes,0.6102,4.35E-01,5.26E-01,1.39
+ELSA,Heart Failure,M1,Natural cubic spline,Instantaneous slope,"8,746",103,OK,OK,"-52,863.86","-52,875.14",Yes,22.5540,2.04E-06,3.32E-06,-20.55
+ELSA,Heart Failure,M1,Natural cubic spline,Current value,"8,746",103,OK,OK,"-52,863.86","-52,864.07",Yes,0.4093,5.22E-01,6.32E-01,1.59
+ELSA,Heart Failure,M1,Quadratic,Instantaneous slope,"8,746",103,OK,OK,"-52,870.17","-52,880.51",Yes,20.6767,5.44E-06,9.12E-06,-18.68
+ELSA,Heart Failure,M1,Quadratic,Current value,"8,746",103,OK,OK,"-52,870.17","-52,870.60",Yes,0.8677,3.52E-01,4.37E-01,1.13
+ELSA,Heart Failure,M2,Linear,Instantaneous slope,"7,122",88,OK,OK,"-43,885.47","-43,894.20",Yes,17.4564,2.94E-05,3.47E-05,-15.46
+ELSA,Heart Failure,M2,Linear,Current value,"7,122",88,OK,OK,"-43,885.47","-43,886.27",Yes,1.6095,2.05E-01,2.66E-01,0.39
+ELSA,Heart Failure,M2,Natural cubic spline,Instantaneous slope,"7,122",88,OK,OK,"-43,684.68","-43,689.75",Yes,10.1401,1.45E-03,1.93E-03,-8.14
+ELSA,Heart Failure,M2,Natural cubic spline,Current value,"7,122",88,OK,OK,"-43,684.68","-43,687.37",Yes,5.3698,2.05E-02,4.10E-02,-3.37
+ELSA,Heart Failure,M2,Quadratic,Instantaneous slope,"7,122",88,OK,OK,"-43,687.55","-43,692.22",Yes,9.3410,2.24E-03,2.77E-03,-7.34
+ELSA,Heart Failure,M2,Quadratic,Current value,"7,122",88,OK,OK,"-43,687.55","-43,690.76",Yes,6.4207,1.13E-02,2.26E-02,-4.42
+ELSA,Diabetes,M0,Linear,Instantaneous slope,"8,672",508,OK,OK,"-52,282.54","-52,293.52",Yes,21.9612,2.78E-06,3.53E-06,-19.96
+ELSA,Diabetes,M0,Linear,Current value,"8,672",508,OK,OK,"-52,282.54","-52,282.63",Yes,0.1934,6.60E-01,7.01E-01,1.81
+ELSA,Diabetes,M0,Natural cubic spline,Instantaneous slope,"8,672",508,OK,OK,"-52,090.49","-52,095.69",Yes,10.4079,1.25E-03,1.67E-03,-8.41
+ELSA,Diabetes,M0,Natural cubic spline,Current value,"8,672",508,OK,OK,"-52,090.49","-52,096.84",Yes,12.7087,3.64E-04,7.01E-04,-10.71
+ELSA,Diabetes,M0,Quadratic,Instantaneous slope,"8,672",508,OK,OK,"-52,095.88","-52,099.95",Yes,8.1484,4.31E-03,5.21E-03,-6.15
+ELSA,Diabetes,M0,Quadratic,Current value,"8,672",508,OK,OK,"-52,095.88","-52,104.18",Yes,16.6173,4.57E-05,1.13E-04,-14.62
+ELSA,Diabetes,M1,Linear,Instantaneous slope,"7,918",466,OK,OK,"-47,821.88","-47,833.00",Yes,22.2430,2.40E-06,2.97E-06,-20.24
+ELSA,Diabetes,M1,Linear,Current value,"7,918",466,OK,OK,"-47,821.88","-47,821.93",Yes,0.1054,7.45E-01,7.60E-01,1.89
+ELSA,Diabetes,M1,Natural cubic spline,Instantaneous slope,"7,918",466,OK,OK,"-47,648.15","-47,653.59",Yes,10.8897,9.67E-04,1.20E-03,-8.89
+ELSA,Diabetes,M1,Natural cubic spline,Current value,"7,918",466,OK,OK,"-47,648.15","-47,652.48",Yes,8.6772,3.22E-03,8.38E-03,-6.68
+ELSA,Diabetes,M1,Quadratic,Instantaneous slope,"7,918",466,OK,OK,"-47,652.75","-47,657.21",Yes,8.9249,2.81E-03,3.48E-03,-6.92
+ELSA,Diabetes,M1,Quadratic,Current value,"7,918",466,OK,OK,"-47,652.75","-47,658.58",Yes,11.6566,6.40E-04,2.15E-03,-9.66
+ELSA,Diabetes,M2,Linear,Instantaneous slope,"6,473",373,OK,OK,"-39,585.00","-39,587.51",Yes,5.0159,2.51E-02,2.67E-02,-3.02
+ELSA,Diabetes,M2,Linear,Current value,"6,473",373,OK,OK,"-39,585.00","-39,593.05",Yes,16.0918,6.03E-05,1.85E-04,-14.09
+ELSA,Diabetes,M2,Natural cubic spline,Instantaneous slope,"6,473",373,OK,OK,"-39,418.43","-39,419.78",Yes,2.7135,9.95E-02,1.18E-01,-0.71
+ELSA,Diabetes,M2,Natural cubic spline,Current value,"6,473",373,OK,OK,"-39,418.43","-39,418.80",Yes,0.7368,3.91E-01,5.12E-01,1.26
+ELSA,Diabetes,M2,Quadratic,Instantaneous slope,"6,473",373,OK,OK,"-39,422.28","-39,423.04",Yes,1.5089,2.19E-01,2.38E-01,0.49
+ELSA,Diabetes,M2,Quadratic,Current value,"6,473",373,OK,OK,"-39,422.28","-39,422.29",Yes,0.0078,9.30E-01,9.61E-01,1.99
+ELSA,Psychiatric,M0,Linear,Instantaneous slope,"8,673",254,OK,OK,"-52,201.46","-52,217.09",Yes,31.2609,2.26E-08,3.35E-08,-29.26
+ELSA,Psychiatric,M0,Linear,Current value,"8,673",254,OK,OK,"-52,201.46","-52,205.55",Yes,8.1898,4.21E-03,9.52E-03,-6.19
+ELSA,Psychiatric,M0,Natural cubic spline,Instantaneous slope,"8,673",254,OK,OK,"-51,999.39","-52,011.76",Yes,24.7409,6.56E-07,1.03E-06,-22.74
+ELSA,Psychiatric,M0,Natural cubic spline,Current value,"8,673",254,OK,OK,"-51,999.39","-52,000.25",Yes,1.7170,1.90E-01,2.56E-01,0.28
+ELSA,Psychiatric,M0,Quadratic,Instantaneous slope,"8,673",254,OK,OK,"-52,009.36","-52,019.57",Yes,20.4317,6.18E-06,8.46E-06,-18.43
+ELSA,Psychiatric,M0,Quadratic,Current value,"8,673",254,OK,OK,"-52,009.36","-52,009.51",Yes,0.3133,5.76E-01,6.80E-01,1.69
+ELSA,Psychiatric,M1,Linear,Instantaneous slope,"7,926",229,OK,OK,"-47,730.04","-47,743.81",Yes,27.5521,1.53E-07,2.04E-07,-25.55
+ELSA,Psychiatric,M1,Linear,Current value,"7,926",229,OK,OK,"-47,730.04","-47,730.26",Yes,0.4419,5.06E-01,5.79E-01,1.56
+ELSA,Psychiatric,M1,Natural cubic spline,Instantaneous slope,"7,926",229,OK,OK,"-47,541.71","-47,553.30",Yes,23.1866,1.47E-06,2.55E-06,-21.19
+ELSA,Psychiatric,M1,Natural cubic spline,Current value,"7,926",229,OK,OK,"-47,541.71","-47,541.93",Yes,0.4375,5.08E-01,6.29E-01,1.56
+ELSA,Psychiatric,M1,Quadratic,Instantaneous slope,"7,926",229,OK,OK,"-47,548.75","-47,558.43",Yes,19.3634,1.08E-05,1.65E-05,-17.36
+ELSA,Psychiatric,M1,Quadratic,Current value,"7,926",229,OK,OK,"-47,548.75","-47,549.67",Yes,1.8422,1.75E-01,2.52E-01,0.16
+ELSA,Psychiatric,M2,Linear,Instantaneous slope,"6,484",187,OK,OK,"-39,652.27","-39,664.06",Yes,23.5873,1.19E-06,1.63E-06,-21.59
+ELSA,Psychiatric,M2,Linear,Current value,"6,484",187,OK,OK,"-39,652.27","-39,652.31",Yes,0.0923,7.61E-01,7.61E-01,1.91
+ELSA,Psychiatric,M2,Natural cubic spline,Instantaneous slope,"6,484",187,OK,OK,"-39,451.72","-39,460.99",Yes,18.5286,1.67E-05,2.64E-05,-16.53
+ELSA,Psychiatric,M2,Natural cubic spline,Current value,"6,484",187,OK,OK,"-39,451.72","-39,453.80",Yes,4.1635,4.13E-02,7.96E-02,-2.16
+ELSA,Psychiatric,M2,Quadratic,Instantaneous slope,"6,484",187,OK,OK,"-39,456.08","-39,464.23",Yes,16.2923,5.43E-05,8.07E-05,-14.29
+ELSA,Psychiatric,M2,Quadratic,Current value,"6,484",187,OK,OK,"-39,456.08","-39,459.12",Yes,6.0793,1.37E-02,2.63E-02,-4.08
+ELSA,Myocardial Infarction,M0,Linear,Instantaneous slope,"9,204",248,OK,OK,"-55,490.44","-55,501.96",Yes,23.0538,1.58E-06,2.10E-06,-21.05
+ELSA,Myocardial Infarction,M0,Linear,Current value,"9,204",248,OK,OK,"-55,490.44","-55,490.71",Yes,0.5470,4.60E-01,5.12E-01,1.45
+ELSA,Myocardial Infarction,M0,Natural cubic spline,Instantaneous slope,"9,204",248,OK,OK,"-55,290.15","-55,298.81",Yes,17.3256,3.15E-05,4.55E-05,-15.33
+ELSA,Myocardial Infarction,M0,Natural cubic spline,Current value,"9,204",248,OK,OK,"-55,290.15","-55,292.44",Yes,4.5918,3.21E-02,4.77E-02,-2.59
+ELSA,Myocardial Infarction,M0,Quadratic,Instantaneous slope,"9,204",248,OK,OK,"-55,296.75","-55,304.79",Yes,16.0717,6.10E-05,7.74E-05,-14.07
+ELSA,Myocardial Infarction,M0,Quadratic,Current value,"9,204",248,OK,OK,"-55,296.75","-55,299.64",Yes,5.7773,1.62E-02,2.81E-02,-3.78
+ELSA,Myocardial Infarction,M1,Linear,Instantaneous slope,"8,392",214,OK,OK,"-50,650.78","-50,668.76",Yes,35.9657,2.01E-09,3.28E-09,-33.97
+ELSA,Myocardial Infarction,M1,Linear,Current value,"8,392",214,OK,OK,"-50,650.78","-50,652.20",Yes,2.8441,9.17E-02,1.54E-01,-0.84
+ELSA,Myocardial Infarction,M1,Natural cubic spline,Instantaneous slope,"8,392",214,OK,OK,"-50,469.07","-50,484.09",Yes,30.0473,4.22E-08,7.83E-08,-28.05
+ELSA,Myocardial Infarction,M1,Natural cubic spline,Current value,"8,392",214,OK,OK,"-50,469.07","-50,469.09",Yes,0.0558,8.13E-01,9.16E-01,1.94
+ELSA,Myocardial Infarction,M1,Quadratic,Instantaneous slope,"8,392",214,OK,OK,"-50,475.84","-50,490.02",Yes,28.3572,1.01E-07,1.87E-07,-26.36
+ELSA,Myocardial Infarction,M1,Quadratic,Current value,"8,392",214,OK,OK,"-50,475.84","-50,475.85",Yes,0.0058,9.39E-01,1.00E+00,1.99
+ELSA,Myocardial Infarction,M2,Linear,Instantaneous slope,"6,827",173,OK,OK,"-41,884.16","-41,893.49",Yes,18.6667,1.56E-05,1.93E-05,-16.67
+ELSA,Myocardial Infarction,M2,Linear,Current value,"6,827",173,OK,OK,"-41,884.16","-41,887.76",Yes,7.1996,7.29E-03,1.40E-02,-5.20
+ELSA,Myocardial Infarction,M2,Natural cubic spline,Instantaneous slope,"6,827",173,OK,OK,"-41,700.70","-41,709.45",Yes,17.5040,2.87E-05,4.38E-05,-15.50
+ELSA,Myocardial Infarction,M2,Natural cubic spline,Current value,"6,827",173,OK,OK,"-41,700.70","-41,701.91",Yes,2.4120,1.20E-01,2.04E-01,-0.41
+ELSA,Myocardial Infarction,M2,Quadratic,Instantaneous slope,"6,827",173,OK,OK,"-41,704.45","-41,711.92",Yes,14.9536,1.10E-04,1.55E-04,-12.95
+ELSA,Myocardial Infarction,M2,Quadratic,Current value,"6,827",173,OK,OK,"-41,704.45","-41,704.84",Yes,0.7802,3.77E-01,4.67E-01,1.22
+ELSA,Heart Murmur,M0,Linear,Instantaneous slope,"9,181",232,OK,OK,"-55,511.61","-55,533.92",Yes,44.6174,2.40E-11,3.89E-11,-42.62
+ELSA,Heart Murmur,M0,Linear,Current value,"9,181",232,OK,OK,"-55,511.61","-55,513.02",Yes,2.8212,9.30E-02,1.34E-01,-0.82
+ELSA,Heart Murmur,M0,Natural cubic spline,Instantaneous slope,"9,181",232,OK,OK,"-55,327.56","-55,343.95",Yes,32.7885,1.03E-08,1.84E-08,-30.79
+ELSA,Heart Murmur,M0,Natural cubic spline,Current value,"9,181",232,OK,OK,"-55,327.56","-55,327.60",Yes,0.0760,7.83E-01,8.48E-01,1.92
+ELSA,Heart Murmur,M0,Quadratic,Instantaneous slope,"9,181",232,OK,OK,"-55,335.28","-55,351.35",Yes,32.1340,1.44E-08,2.49E-08,-30.13
+ELSA,Heart Murmur,M0,Quadratic,Current value,"9,181",232,OK,OK,"-55,335.28","-55,335.36",Yes,0.1570,6.92E-01,7.82E-01,1.84
+ELSA,Heart Murmur,M1,Linear,Instantaneous slope,"8,387",209,OK,OK,"-50,800.45","-50,815.09",Yes,29.2875,6.24E-08,9.27E-08,-27.29
+ELSA,Heart Murmur,M1,Linear,Current value,"8,387",209,OK,OK,"-50,800.45","-50,807.02",Yes,13.1454,2.88E-04,9.99E-04,-11.15
+ELSA,Heart Murmur,M1,Natural cubic spline,Instantaneous slope,"8,387",209,OK,OK,"-50,635.99","-50,646.85",Yes,21.7149,3.16E-06,4.98E-06,-19.71
+ELSA,Heart Murmur,M1,Natural cubic spline,Current value,"8,387",209,OK,OK,"-50,635.99","-50,637.14",Yes,2.2806,1.31E-01,2.07E-01,-0.28
+ELSA,Heart Murmur,M1,Quadratic,Instantaneous slope,"8,387",209,OK,OK,"-50,643.08","-50,653.73",Yes,21.3126,3.90E-06,6.76E-06,-19.31
+ELSA,Heart Murmur,M1,Quadratic,Current value,"8,387",209,OK,OK,"-50,643.08","-50,644.02",Yes,1.8846,1.70E-01,2.52E-01,0.12
+ELSA,Heart Murmur,M2,Linear,Instantaneous slope,"6,849",182,OK,OK,"-42,153.72","-42,167.42",Yes,27.4034,1.65E-07,2.45E-07,-25.40
+ELSA,Heart Murmur,M2,Linear,Current value,"6,849",182,OK,OK,"-42,153.72","-42,161.31",Yes,15.1827,9.76E-05,2.67E-04,-13.18
+ELSA,Heart Murmur,M2,Natural cubic spline,Instantaneous slope,"6,849",182,OK,OK,"-41,977.04","-41,988.00",Yes,21.9234,2.84E-06,5.09E-06,-19.92
+ELSA,Heart Murmur,M2,Natural cubic spline,Current value,"6,849",182,OK,OK,"-41,977.04","-41,978.41",Yes,2.7514,9.72E-02,1.74E-01,-0.75
+ELSA,Heart Murmur,M2,Quadratic,Instantaneous slope,"6,849",182,OK,OK,"-41,980.74","-41,991.53",Yes,21.5719,3.41E-06,5.37E-06,-19.57
+ELSA,Heart Murmur,M2,Quadratic,Current value,"6,849",182,OK,OK,"-41,980.74","-41,981.87",Yes,2.2573,1.33E-01,1.87E-01,-0.26
+ELSA,Heart Disease,M0,Linear,Instantaneous slope,"7,980","1,160",OK,OK,"-47,254.08","-47,288.61",Yes,69.0431,9.63E-17,1.86E-16,-67.04
+ELSA,Heart Disease,M0,Linear,Current value,"7,980","1,160",OK,OK,"-47,254.08","-47,254.53",Yes,0.9003,3.43E-01,4.35E-01,1.10
+ELSA,Heart Disease,M0,Natural cubic spline,Instantaneous slope,"7,980","1,160",OK,OK,"-47,086.09","-47,104.88",Yes,37.5828,8.76E-10,1.69E-09,-35.58
+ELSA,Heart Disease,M0,Natural cubic spline,Current value,"7,980","1,160",OK,OK,"-47,086.09","-47,098.29",Yes,24.3993,7.83E-07,2.14E-06,-22.40
+ELSA,Heart Disease,M0,Quadratic,Instantaneous slope,"7,980","1,160",OK,OK,"-47,089.19","-47,106.72",Yes,35.0465,3.22E-09,5.98E-09,-33.05
+ELSA,Heart Disease,M0,Quadratic,Current value,"7,980","1,160",OK,OK,"-47,089.19","-47,103.42",Yes,28.4618,9.56E-08,3.55E-07,-26.46
+ELSA,Heart Disease,M1,Linear,Instantaneous slope,"7,301","1,068",OK,OK,"-43,271.19","-43,308.14",Yes,73.8931,8.25E-18,1.79E-17,-71.89
+ELSA,Heart Disease,M1,Linear,Current value,"7,301","1,068",OK,OK,"-43,271.19","-43,274.62",Yes,6.8622,8.80E-03,2.08E-02,-4.86
+ELSA,Heart Disease,M1,Natural cubic spline,Instantaneous slope,"7,301","1,068",OK,OK,"-43,128.20","-43,150.99",Yes,45.5693,1.47E-11,3.06E-11,-43.57
+ELSA,Heart Disease,M1,Natural cubic spline,Current value,"7,301","1,068",OK,OK,"-43,128.20","-43,129.91",Yes,3.4034,6.51E-02,1.13E-01,-1.40
+ELSA,Heart Disease,M1,Quadratic,Instantaneous slope,"7,301","1,068",OK,OK,"-43,132.30","-43,154.17",Yes,43.7328,3.76E-11,7.53E-11,-41.73
+ELSA,Heart Disease,M1,Quadratic,Current value,"7,301","1,068",OK,OK,"-43,132.30","-43,134.51",Yes,4.4111,3.57E-02,7.14E-02,-2.41
+ELSA,Heart Disease,M2,Linear,Instantaneous slope,"5,988",906,OK,OK,"-36,016.52","-36,041.15",Yes,49.2579,2.24E-12,4.49E-12,-47.26
+ELSA,Heart Disease,M2,Linear,Current value,"5,988",906,OK,OK,"-36,016.52","-36,023.70",Yes,14.3564,1.51E-04,3.93E-04,-12.36
+ELSA,Heart Disease,M2,Natural cubic spline,Instantaneous slope,"5,988",906,OK,OK,"-35,875.70","-35,892.24",Yes,33.0741,8.87E-09,1.85E-08,-31.07
+ELSA,Heart Disease,M2,Natural cubic spline,Current value,"5,988",906,OK,OK,"-35,875.70","-35,875.71",Yes,0.0122,9.12E-01,1.00E+00,1.99
+ELSA,Heart Disease,M2,Quadratic,Instantaneous slope,"5,988",906,OK,OK,"-35,877.00","-35,893.82",Yes,33.6408,6.63E-09,1.23E-08,-31.64
+ELSA,Heart Disease,M2,Quadratic,Current value,"5,988",906,OK,OK,"-35,877.00","-35,877.00",Yes,0.0052,9.42E-01,9.61E-01,1.99
+ELSA,Hyperlipidemia,M0,Linear,Instantaneous slope,"6,295","1,107",OK,OK,"-36,637.19","-36,639.86",Yes,5.3332,2.09E-02,2.27E-02,-3.33
+ELSA,Hyperlipidemia,M0,Linear,Current value,"6,295","1,107",OK,OK,"-36,637.19","-36,640.49",Yes,6.6039,1.02E-02,1.96E-02,-4.60
+ELSA,Hyperlipidemia,M0,Natural cubic spline,Instantaneous slope,"6,295","1,107",OK,OK,"-36,516.56","-36,516.92",Yes,0.7226,3.95E-01,4.19E-01,1.28
+ELSA,Hyperlipidemia,M0,Natural cubic spline,Current value,"6,295","1,107",OK,OK,"-36,516.56","-36,516.69",Yes,0.2600,6.10E-01,7.05E-01,1.74
+ELSA,Hyperlipidemia,M0,Quadratic,Instantaneous slope,"6,295","1,107",OK,OK,"-36,519.89","-36,519.96",Yes,0.1296,7.19E-01,7.63E-01,1.87
+ELSA,Hyperlipidemia,M0,Quadratic,Current value,"6,295","1,107",OK,OK,"-36,519.89","-36,522.41",Yes,5.0335,2.49E-02,4.17E-02,-3.03
+ELSA,Hyperlipidemia,M1,Linear,Instantaneous slope,"5,765","1,025",OK,OK,"-33,519.82","-33,525.35",Yes,11.0525,8.86E-04,9.59E-04,-9.05
+ELSA,Hyperlipidemia,M1,Linear,Current value,"5,765","1,025",OK,OK,"-33,519.82","-33,524.28",Yes,8.9082,2.84E-03,8.20E-03,-6.91
+ELSA,Hyperlipidemia,M1,Natural cubic spline,Instantaneous slope,"5,765","1,025",OK,OK,"-33,413.16","-33,415.71",Yes,5.0883,2.41E-02,2.78E-02,-3.09
+ELSA,Hyperlipidemia,M1,Natural cubic spline,Current value,"5,765","1,025",OK,OK,"-33,413.16","-33,413.16",Yes,0.0049,9.44E-01,1.00E+00,2.00
+ELSA,Hyperlipidemia,M1,Quadratic,Instantaneous slope,"5,765","1,025",OK,OK,"-33,416.96","-33,417.76",Yes,1.5958,2.06E-01,2.33E-01,0.40
+ELSA,Hyperlipidemia,M1,Quadratic,Current value,"5,765","1,025",OK,OK,"-33,416.96","-33,418.44",Yes,2.9572,8.55E-02,1.59E-01,-0.96
+ELSA,Hyperlipidemia,M2,Linear,Instantaneous slope,"4,699",876,OK,OK,"-27,710.16","-27,714.20",Yes,8.0984,4.43E-03,5.01E-03,-6.10
+ELSA,Hyperlipidemia,M2,Linear,Current value,"4,699",876,OK,OK,"-27,710.16","-27,719.86",Yes,19.4035,1.06E-05,3.93E-05,-17.40
+ELSA,Hyperlipidemia,M2,Natural cubic spline,Instantaneous slope,"4,699",876,OK,OK,"-27,597.02","-27,597.76",Yes,1.4720,2.25E-01,2.54E-01,0.53
+ELSA,Hyperlipidemia,M2,Natural cubic spline,Current value,"4,699",876,OK,OK,"-27,597.02","-27,597.71",Yes,1.3790,2.40E-01,3.47E-01,0.62
+ELSA,Hyperlipidemia,M2,Quadratic,Instantaneous slope,"4,699",876,OK,OK,"-27,597.98","-27,598.18",Yes,0.4020,5.26E-01,5.58E-01,1.60
+ELSA,Hyperlipidemia,M2,Quadratic,Current value,"4,699",876,OK,OK,"-27,597.98","-27,600.86",Yes,5.7708,1.63E-02,2.92E-02,-3.77
+ELSA,Hypertension,M0,Linear,Instantaneous slope,"5,683",885,OK,OK,"-32,632.30","-32,641.15",Yes,17.7086,2.57E-05,2.98E-05,-15.71
+ELSA,Hypertension,M0,Linear,Current value,"5,683",885,OK,OK,"-32,632.30","-32,632.86",Yes,1.1139,2.91E-01,3.79E-01,0.89
+ELSA,Hypertension,M0,Natural cubic spline,Instantaneous slope,"5,683",885,OK,OK,"-32,514.97","-32,517.80",Yes,5.6710,1.72E-02,2.14E-02,-3.67
+ELSA,Hypertension,M0,Natural cubic spline,Current value,"5,683",885,OK,OK,"-32,514.97","-32,519.04",Yes,8.1385,4.33E-03,7.27E-03,-6.14
+ELSA,Hypertension,M0,Quadratic,Instantaneous slope,"5,683",885,OK,OK,"-32,518.03","-32,519.53",Yes,2.9955,8.35E-02,9.24E-02,-1.00
+ELSA,Hypertension,M0,Quadratic,Current value,"5,683",885,OK,OK,"-32,518.03","-32,525.03",Yes,13.9839,1.84E-04,3.99E-04,-11.98
+ELSA,Hypertension,M1,Linear,Instantaneous slope,"5,204",817,OK,OK,"-29,880.59","-29,885.06",Yes,8.9275,2.81E-03,2.98E-03,-6.93
+ELSA,Hypertension,M1,Linear,Current value,"5,204",817,OK,OK,"-29,880.59","-29,882.66",Yes,4.1275,4.22E-02,8.13E-02,-2.13
+ELSA,Hypertension,M1,Natural cubic spline,Instantaneous slope,"5,204",817,OK,OK,"-29,775.08","-29,776.18",Yes,2.2102,1.37E-01,1.49E-01,-0.21
+ELSA,Hypertension,M1,Natural cubic spline,Current value,"5,204",817,OK,OK,"-29,775.08","-29,777.48",Yes,4.8036,2.84E-02,5.47E-02,-2.80
+ELSA,Hypertension,M1,Quadratic,Instantaneous slope,"5,204",817,OK,OK,"-29,777.71","-29,778.16",Yes,0.9174,3.38E-01,3.74E-01,1.08
+ELSA,Hypertension,M1,Quadratic,Current value,"5,204",817,OK,OK,"-29,777.71","-29,782.23",Yes,9.0535,2.62E-03,6.99E-03,-7.05
+ELSA,Hypertension,M2,Linear,Instantaneous slope,"4,308",686,OK,OK,"-25,047.73","-25,048.87",Yes,2.2783,1.31E-01,1.34E-01,-0.28
+ELSA,Hypertension,M2,Linear,Current value,"4,308",686,OK,OK,"-25,047.73","-25,057.22",Yes,18.9691,1.33E-05,4.61E-05,-16.97
+ELSA,Hypertension,M2,Natural cubic spline,Instantaneous slope,"4,308",686,OK,OK,"-24,943.91","-24,944.02",Yes,0.2106,6.46E-01,7.15E-01,1.79
+ELSA,Hypertension,M2,Natural cubic spline,Current value,"4,308",686,OK,OK,"-24,943.91","-24,944.34",Yes,0.8559,3.55E-01,4.86E-01,1.14
+ELSA,Hypertension,M2,Quadratic,Instantaneous slope,"4,308",686,OK,OK,"-24,944.87","-24,944.87",Yes,0.0002,9.88E-01,1.00E+00,2.00
+ELSA,Hypertension,M2,Quadratic,Current value,"4,308",686,OK,OK,"-24,944.87","-24,946.42",Yes,3.0998,7.83E-02,1.20E-01,-1.10
+ELSA,Osteoporosis,M0,Linear,Instantaneous slope,"9,019",501,OK,OK,"-54,219.30","-54,283.80",Yes,129.0055,6.76E-30,2.71E-29,-127.01
+ELSA,Osteoporosis,M0,Linear,Current value,"9,019",501,OK,OK,"-54,219.30","-54,230.34",Yes,22.0986,2.59E-06,8.98E-06,-20.10
+ELSA,Osteoporosis,M0,Natural cubic spline,Instantaneous slope,"9,019",501,OK,OK,"-54,034.28","-54,080.47",Yes,92.3737,7.18E-22,2.33E-21,-90.37
+ELSA,Osteoporosis,M0,Natural cubic spline,Current value,"9,019",501,OK,OK,"-54,034.28","-54,035.22",Yes,1.8788,1.70E-01,2.40E-01,0.12
+ELSA,Osteoporosis,M0,Quadratic,Instantaneous slope,"9,019",501,OK,OK,"-54,043.10","-54,088.71",Yes,91.2301,1.28E-21,4.16E-21,-89.23
+ELSA,Osteoporosis,M0,Quadratic,Current value,"9,019",501,OK,OK,"-54,043.10","-54,043.84",Yes,1.4839,2.23E-01,2.98E-01,0.52
+ELSA,Osteoporosis,M1,Linear,Instantaneous slope,"8,250",456,OK,OK,"-49,617.26","-49,637.50",Yes,40.4825,1.98E-10,3.56E-10,-38.48
+ELSA,Osteoporosis,M1,Linear,Current value,"8,250",456,OK,OK,"-49,617.26","-49,620.39",Yes,6.2566,1.24E-02,2.68E-02,-4.26
+ELSA,Osteoporosis,M1,Natural cubic spline,Instantaneous slope,"8,250",456,OK,OK,"-49,442.51","-49,453.88",Yes,22.7553,1.84E-06,3.09E-06,-20.76
+ELSA,Osteoporosis,M1,Natural cubic spline,Current value,"8,250",456,OK,OK,"-49,442.51","-49,442.83",Yes,0.6570,4.18E-01,5.57E-01,1.34
+ELSA,Osteoporosis,M1,Quadratic,Instantaneous slope,"8,250",456,OK,OK,"-49,449.89","-49,460.77",Yes,21.7570,3.09E-06,5.55E-06,-19.76
+ELSA,Osteoporosis,M1,Quadratic,Current value,"8,250",456,OK,OK,"-49,449.89","-49,450.43",Yes,1.0828,2.98E-01,3.87E-01,0.92
+ELSA,Osteoporosis,M2,Linear,Instantaneous slope,"6,710",379,OK,OK,"-40,935.32","-40,955.22",Yes,39.7959,2.82E-10,4.89E-10,-37.80
+ELSA,Osteoporosis,M2,Linear,Current value,"6,710",379,OK,OK,"-40,935.32","-40,936.19",Yes,1.7351,1.88E-01,2.50E-01,0.26
+ELSA,Osteoporosis,M2,Natural cubic spline,Instantaneous slope,"6,710",379,OK,OK,"-40,749.43","-40,760.73",Yes,22.5946,2.00E-06,3.72E-06,-20.59
+ELSA,Osteoporosis,M2,Natural cubic spline,Current value,"6,710",379,OK,OK,"-40,749.43","-40,751.27",Yes,3.6826,5.50E-02,1.02E-01,-1.68
+ELSA,Osteoporosis,M2,Quadratic,Instantaneous slope,"6,710",379,OK,OK,"-40,753.00","-40,764.04",Yes,22.0783,2.62E-06,4.25E-06,-20.08
+ELSA,Osteoporosis,M2,Quadratic,Current value,"6,710",379,OK,OK,"-40,753.00","-40,755.03",Yes,4.0470,4.43E-02,7.19E-02,-2.05
+ELSA,Parkinson's,M0,Linear,Instantaneous slope,"9,569",82,OK,OK,"-57,611.90","-57,611.90",Yes,0.0021,9.64E-01,9.64E-01,2.00
+ELSA,Parkinson's,M0,Linear,Current value,"9,569",82,OK,OK,"-57,611.90","-57,616.48",Yes,9.1614,2.47E-03,5.84E-03,-7.16
+ELSA,Parkinson's,M0,Natural cubic spline,Instantaneous slope,"9,569",82,OK,OK,"-57,406.89","-57,408.04",Yes,2.3115,1.28E-01,1.42E-01,-0.31
+ELSA,Parkinson's,M0,Natural cubic spline,Current value,"9,569",82,OK,OK,"-57,406.89","-57,423.89",Yes,34.0150,5.47E-09,2.03E-08,-32.02
+ELSA,Parkinson's,M0,Quadratic,Instantaneous slope,"9,569",82,OK,OK,"-57,413.49","-57,414.64",Yes,2.2931,1.30E-01,1.41E-01,-0.29
+ELSA,Parkinson's,M0,Quadratic,Current value,"9,569",82,OK,OK,"-57,413.49","-57,429.99",Yes,32.9970,9.23E-09,3.69E-08,-31.00
+ELSA,Parkinson's,M1,Linear,Instantaneous slope,"8,733",75,OK,OK,"-52,684.21","-52,684.98",Yes,1.5465,2.14E-01,2.18E-01,0.45
+ELSA,Parkinson's,M1,Linear,Current value,"8,733",75,OK,OK,"-52,684.21","-52,685.08",Yes,1.7365,1.88E-01,2.79E-01,0.26
+ELSA,Parkinson's,M1,Natural cubic spline,Instantaneous slope,"8,733",75,OK,OK,"-52,499.86","-52,499.89",Yes,0.0728,7.87E-01,8.36E-01,1.93
+ELSA,Parkinson's,M1,Natural cubic spline,Current value,"8,733",75,OK,OK,"-52,499.86","-52,509.20",Yes,18.6800,1.55E-05,5.36E-05,-16.68
+ELSA,Parkinson's,M1,Quadratic,Instantaneous slope,"8,733",75,OK,OK,"-52,505.62","-52,505.63",Yes,0.0287,8.66E-01,9.38E-01,1.97
+ELSA,Parkinson's,M1,Quadratic,Current value,"8,733",75,OK,OK,"-52,505.62","-52,514.06",Yes,16.8879,3.97E-05,2.13E-04,-14.89
+ELSA,Parkinson's,M2,Linear,Instantaneous slope,"7,114",65,OK,OK,"-43,554.50","-43,555.87",Yes,2.7337,9.82E-02,1.02E-01,-0.73
+ELSA,Parkinson's,M2,Linear,Current value,"7,114",65,OK,OK,"-43,554.50","-43,555.23",Yes,1.4640,2.26E-01,2.80E-01,0.54
+ELSA,Parkinson's,M2,Natural cubic spline,Instantaneous slope,"7,114",65,OK,OK,"-43,366.97","-43,366.99",Yes,0.0310,8.60E-01,9.32E-01,1.97
+ELSA,Parkinson's,M2,Natural cubic spline,Current value,"7,114",65,OK,OK,"-43,366.97","-43,374.81",Yes,15.6759,7.52E-05,2.30E-04,-13.68
+ELSA,Parkinson's,M2,Quadratic,Instantaneous slope,"7,114",65,OK,OK,"-43,369.51","-43,369.52",Yes,0.0321,8.58E-01,8.92E-01,1.97
+ELSA,Parkinson's,M2,Quadratic,Current value,"7,114",65,OK,OK,"-43,369.51","-43,377.14",Yes,15.2631,9.35E-05,2.56E-04,-13.26
+ELSA,Stroke,M0,Linear,Instantaneous slope,"9,269",362,OK,OK,"-55,597.90","-55,616.77",Yes,37.7355,8.10E-10,1.28E-09,-35.74
+ELSA,Stroke,M0,Linear,Current value,"9,269",362,OK,OK,"-55,597.90","-55,600.55",Yes,5.3025,2.13E-02,3.69E-02,-3.30
+ELSA,Stroke,M0,Natural cubic spline,Instantaneous slope,"9,269",362,OK,OK,"-55,398.04","-55,410.48",Yes,24.8842,6.09E-07,9.89E-07,-22.88
+ELSA,Stroke,M0,Natural cubic spline,Current value,"9,269",362,OK,OK,"-55,398.04","-55,408.31",Yes,20.5412,5.84E-06,1.52E-05,-18.54
+ELSA,Stroke,M0,Quadratic,Instantaneous slope,"9,269",362,OK,OK,"-55,403.54","-55,416.62",Yes,26.1582,3.15E-07,4.81E-07,-24.16
+ELSA,Stroke,M0,Quadratic,Current value,"9,269",362,OK,OK,"-55,403.54","-55,413.06",Yes,19.0397,1.28E-05,3.33E-05,-17.04
+ELSA,Stroke,M1,Linear,Instantaneous slope,"8,460",333,OK,OK,"-50,809.88","-50,825.04",Yes,30.3160,3.67E-08,5.78E-08,-28.32
+ELSA,Stroke,M1,Linear,Current value,"8,460",333,OK,OK,"-50,809.88","-50,810.56",Yes,1.3552,2.44E-01,3.26E-01,0.64
+ELSA,Stroke,M1,Natural cubic spline,Instantaneous slope,"8,460",333,OK,OK,"-50,633.30","-50,643.21",Yes,19.8179,8.52E-06,1.30E-05,-17.82
+ELSA,Stroke,M1,Natural cubic spline,Current value,"8,460",333,OK,OK,"-50,633.30","-50,634.44",Yes,2.2743,1.32E-01,2.07E-01,-0.27
+ELSA,Stroke,M1,Quadratic,Instantaneous slope,"8,460",333,OK,OK,"-50,637.34","-50,647.04",Yes,19.3993,1.06E-05,1.65E-05,-17.40
+ELSA,Stroke,M1,Quadratic,Current value,"8,460",333,OK,OK,"-50,637.34","-50,638.63",Yes,2.5770,1.08E-01,1.82E-01,-0.58
+ELSA,Stroke,M2,Linear,Instantaneous slope,"6,914",280,OK,OK,"-42,210.45","-42,225.23",Yes,29.5751,5.38E-08,8.48E-08,-27.58
+ELSA,Stroke,M2,Linear,Current value,"6,914",280,OK,OK,"-42,210.45","-42,211.50",Yes,2.1121,1.46E-01,2.04E-01,-0.11
+ELSA,Stroke,M2,Natural cubic spline,Instantaneous slope,"6,914",280,OK,OK,"-42,028.10","-42,037.88",Yes,19.5523,9.79E-06,1.64E-05,-17.55
+ELSA,Stroke,M2,Natural cubic spline,Current value,"6,914",280,OK,OK,"-42,028.10","-42,028.87",Yes,1.5347,2.15E-01,3.20E-01,0.47
+ELSA,Stroke,M2,Quadratic,Instantaneous slope,"6,914",280,OK,OK,"-42,030.30","-42,040.39",Yes,20.1824,7.04E-06,1.08E-05,-18.18
+ELSA,Stroke,M2,Quadratic,Current value,"6,914",280,OK,OK,"-42,030.30","-42,030.94",Yes,1.2925,2.56E-01,3.32E-01,0.71
+HRS,Alzheimer's,M0,Linear,Instantaneous slope,"15,365",368,OK,OK,"-72,159.79","-72,174.17",Yes,28.7742,8.13E-08,1.14E-07,-26.77
+HRS,Alzheimer's,M0,Linear,Current value,"15,365",368,OK,OK,"-72,159.79","-72,194.33",Yes,69.0756,9.48E-17,1.23E-15,-67.08
+HRS,Alzheimer's,M0,Natural cubic spline,Instantaneous slope,"15,365",368,OK,OK,"-72,149.92","-72,162.12",Yes,24.3904,7.87E-07,1.20E-06,-22.39
+HRS,Alzheimer's,M0,Natural cubic spline,Current value,"15,365",368,OK,OK,"-72,149.92","-72,185.34",Yes,70.8446,3.87E-17,2.87E-16,-68.84
+HRS,Alzheimer's,M0,Quadratic,Instantaneous slope,"15,365",368,OK,OK,"-72,150.55","-72,163.43",Yes,25.7723,3.84E-07,5.71E-07,-23.77
+HRS,Alzheimer's,M0,Quadratic,Current value,"15,365",368,OK,OK,"-72,150.55","-72,187.12",Yes,73.1360,1.21E-17,1.05E-16,-71.14
+HRS,Alzheimer's,M1,Linear,Instantaneous slope,"15,362",368,OK,OK,"-72,034.06","-72,052.04",Yes,35.9586,2.02E-09,3.28E-09,-33.96
+HRS,Alzheimer's,M1,Linear,Current value,"15,362",368,OK,OK,"-72,034.06","-72,035.88",Yes,3.6392,5.64E-02,1.05E-01,-1.64
+HRS,Alzheimer's,M1,Natural cubic spline,Instantaneous slope,"15,362",368,OK,OK,"-72,025.25","-72,043.88",Yes,37.2615,1.03E-09,1.99E-09,-35.26
+HRS,Alzheimer's,M1,Natural cubic spline,Current value,"15,362",368,OK,OK,"-72,025.25","-72,027.25",Yes,4.0134,4.51E-02,8.09E-02,-2.01
+HRS,Alzheimer's,M1,Quadratic,Instantaneous slope,"15,362",368,OK,OK,"-72,027.90","-72,045.37",Yes,34.9415,3.40E-09,6.54E-09,-32.94
+HRS,Alzheimer's,M1,Quadratic,Current value,"15,362",368,OK,OK,"-72,027.90","-72,029.13",Yes,2.4628,1.17E-01,1.84E-01,-0.46
+HRS,Alzheimer's,M2,Linear,Instantaneous slope,"13,320",298,OK,OK,"-60,703.89","-60,715.76",Yes,23.7552,1.09E-06,1.54E-06,-21.76
+HRS,Alzheimer's,M2,Linear,Current value,"13,320",298,OK,OK,"-60,703.89","-60,704.64",Yes,1.5003,2.21E-01,2.80E-01,0.50
+HRS,Alzheimer's,M2,Natural cubic spline,Instantaneous slope,"13,320",298,OK,OK,"-60,697.11","-60,708.56",Yes,22.8989,1.71E-06,3.29E-06,-20.90
+HRS,Alzheimer's,M2,Natural cubic spline,Current value,"13,320",298,OK,OK,"-60,697.11","-60,697.70",Yes,1.1758,2.78E-01,3.91E-01,0.82
+HRS,Alzheimer's,M2,Quadratic,Instantaneous slope,"13,320",298,OK,OK,"-60,697.41","-60,708.93",Yes,23.0413,1.59E-06,2.66E-06,-21.04
+HRS,Alzheimer's,M2,Quadratic,Current value,"13,320",298,OK,OK,"-60,697.41","-60,697.90",Yes,0.9893,3.20E-01,4.06E-01,1.01
+HRS,Arthritis,M0,Linear,Instantaneous slope,"6,571","1,703",OK,OK,"-27,490.58","-27,537.73",Yes,94.3160,2.69E-22,8.23E-22,-92.32
+HRS,Arthritis,M0,Linear,Current value,"6,571","1,703",OK,OK,"-27,490.58","-27,496.03",Yes,10.9137,9.55E-04,2.76E-03,-8.91
+HRS,Arthritis,M0,Natural cubic spline,Instantaneous slope,"6,571","1,703",OK,OK,"-27,476.26","-27,505.01",Yes,57.4928,3.39E-14,7.35E-14,-55.49
+HRS,Arthritis,M0,Natural cubic spline,Current value,"6,571","1,703",OK,OK,"-27,476.26","-27,476.57",Yes,0.6193,4.31E-01,5.22E-01,1.38
+HRS,Arthritis,M0,Quadratic,Instantaneous slope,"6,571","1,703",OK,OK,"-27,485.88","-27,517.41",Yes,63.0537,2.01E-15,4.98E-15,-61.05
+HRS,Arthritis,M0,Quadratic,Current value,"6,571","1,703",OK,OK,"-27,485.88","-27,486.80",Yes,1.8403,1.75E-01,2.46E-01,0.16
+HRS,Arthritis,M1,Linear,Instantaneous slope,"6,570","1,703",OK,OK,"-27,479.06","-27,507.74",Yes,57.3512,3.65E-14,6.77E-14,-55.35
+HRS,Arthritis,M1,Linear,Current value,"6,570","1,703",OK,OK,"-27,479.06","-27,479.66",Yes,1.2051,2.72E-01,3.54E-01,0.79
+HRS,Arthritis,M1,Natural cubic spline,Instantaneous slope,"6,570","1,703",OK,OK,"-27,455.79","-27,463.63",Yes,15.6871,7.47E-05,1.05E-04,-13.69
+HRS,Arthritis,M1,Natural cubic spline,Current value,"6,570","1,703",OK,OK,"-27,455.79","-27,459.27",Yes,6.9681,8.30E-03,1.96E-02,-4.97
+HRS,Arthritis,M1,Quadratic,Instantaneous slope,"6,570","1,703",OK,OK,"-27,467.71","-27,476.11",Yes,16.7950,4.16E-05,6.02E-05,-14.80
+HRS,Arthritis,M1,Quadratic,Current value,"6,570","1,703",OK,OK,"-27,467.71","-27,469.83",Yes,4.2411,3.95E-02,7.60E-02,-2.24
+HRS,Arthritis,M2,Linear,Instantaneous slope,"5,737","1,406",OK,OK,"-23,263.31","-23,282.12",Yes,37.6103,8.64E-10,1.45E-09,-35.61
+HRS,Arthritis,M2,Linear,Current value,"5,737","1,406",OK,OK,"-23,263.31","-23,263.51",Yes,0.3995,5.27E-01,5.71E-01,1.60
+HRS,Arthritis,M2,Natural cubic spline,Instantaneous slope,"5,737","1,406",OK,OK,"-23,245.24","-23,247.83",Yes,5.1778,2.29E-02,2.90E-02,-3.18
+HRS,Arthritis,M2,Natural cubic spline,Current value,"5,737","1,406",OK,OK,"-23,245.24","-23,249.29",Yes,8.1063,4.41E-03,1.04E-02,-6.11
+HRS,Arthritis,M2,Quadratic,Instantaneous slope,"5,737","1,406",OK,OK,"-23,250.49","-23,252.80",Yes,4.6308,3.14E-02,3.71E-02,-2.63
+HRS,Arthritis,M2,Quadratic,Current value,"5,737","1,406",OK,OK,"-23,250.49","-23,254.18",Yes,7.3841,6.58E-03,1.43E-02,-5.38
+HRS,Malignancy,M0,Linear,Instantaneous slope,"13,500","1,114",OK,OK,"-64,455.43","-64,455.64",Yes,0.4300,5.12E-01,5.32E-01,1.57
+HRS,Malignancy,M0,Linear,Current value,"13,500","1,114",OK,OK,"-64,455.43","-64,462.86",Yes,14.8709,1.15E-04,3.74E-04,-12.87
+HRS,Malignancy,M0,Natural cubic spline,Instantaneous slope,"13,500","1,114",OK,OK,"-64,449.99","-64,450.04",Yes,0.0858,7.70E-01,8.00E-01,1.91
+HRS,Malignancy,M0,Natural cubic spline,Current value,"13,500","1,114",OK,OK,"-64,449.99","-64,459.74",Yes,19.4916,1.01E-05,2.39E-05,-17.49
+HRS,Malignancy,M0,Quadratic,Instantaneous slope,"13,500","1,114",OK,OK,"-64,451.35","-64,451.41",Yes,0.1135,7.36E-01,7.66E-01,1.89
+HRS,Malignancy,M0,Quadratic,Current value,"13,500","1,114",OK,OK,"-64,451.35","-64,461.16",Yes,19.6240,9.43E-06,2.58E-05,-17.62
+HRS,Malignancy,M1,Linear,Instantaneous slope,"13,497","1,114",OK,OK,"-64,405.41","-64,413.85",Yes,16.8766,3.99E-05,4.61E-05,-14.88
+HRS,Malignancy,M1,Linear,Current value,"13,497","1,114",OK,OK,"-64,405.41","-64,405.54",Yes,0.2481,6.18E-01,6.56E-01,1.75
+HRS,Malignancy,M1,Natural cubic spline,Instantaneous slope,"13,497","1,114",OK,OK,"-64,402.20","-64,409.67",Yes,14.9456,1.11E-04,1.44E-04,-12.95
+HRS,Malignancy,M1,Natural cubic spline,Current value,"13,497","1,114",OK,OK,"-64,402.20","-64,402.20",Yes,0.0033,9.54E-01,1.00E+00,2.00
+HRS,Malignancy,M1,Quadratic,Instantaneous slope,"13,497","1,114",OK,OK,"-64,403.62","-64,411.08",Yes,14.9210,1.12E-04,1.53E-04,-12.92
+HRS,Malignancy,M1,Quadratic,Current value,"13,497","1,114",OK,OK,"-64,403.62","-64,403.63",Yes,0.0246,8.75E-01,1.00E+00,1.98
+HRS,Malignancy,M2,Linear,Instantaneous slope,"11,570",926,OK,OK,"-53,827.47","-53,830.98",Yes,7.0309,8.01E-03,8.86E-03,-5.03
+HRS,Malignancy,M2,Linear,Current value,"11,570",926,OK,OK,"-53,827.47","-53,827.72",Yes,0.5188,4.71E-01,5.22E-01,1.48
+HRS,Malignancy,M2,Natural cubic spline,Instantaneous slope,"11,570",926,OK,OK,"-53,824.42","-53,827.07",Yes,5.3066,2.12E-02,2.76E-02,-3.31
+HRS,Malignancy,M2,Natural cubic spline,Current value,"11,570",926,OK,OK,"-53,824.42","-53,824.46",Yes,0.0784,7.79E-01,9.21E-01,1.92
+HRS,Malignancy,M2,Quadratic,Instantaneous slope,"11,570",926,OK,OK,"-53,824.61","-53,827.39",Yes,5.5608,1.84E-02,2.22E-02,-3.56
+HRS,Malignancy,M2,Quadratic,Current value,"11,570",926,OK,OK,"-53,824.61","-53,824.63",Yes,0.0391,8.43E-01,8.95E-01,1.96
+HRS,Lung Disease,M0,Linear,Instantaneous slope,"14,224",838,OK,OK,"-66,341.05","-66,420.02",Yes,157.9348,3.20E-36,1.51E-35,-155.93
+HRS,Lung Disease,M0,Linear,Current value,"14,224",838,OK,OK,"-66,341.05","-66,341.32",Yes,0.5392,4.63E-01,5.12E-01,1.46
+HRS,Lung Disease,M0,Natural cubic spline,Instantaneous slope,"14,224",838,OK,OK,"-66,332.50","-66,406.11",Yes,147.2213,7.02E-34,2.81E-33,-145.22
+HRS,Lung Disease,M0,Natural cubic spline,Current value,"14,224",838,OK,OK,"-66,332.50","-66,333.20",Yes,1.4105,2.35E-01,2.98E-01,0.59
+HRS,Lung Disease,M0,Quadratic,Instantaneous slope,"14,224",838,OK,OK,"-66,334.60","-66,408.05",Yes,146.9040,8.24E-34,4.28E-33,-144.90
+HRS,Lung Disease,M0,Quadratic,Current value,"14,224",838,OK,OK,"-66,334.60","-66,335.47",Yes,1.7369,1.88E-01,2.57E-01,0.26
+HRS,Lung Disease,M1,Linear,Instantaneous slope,"14,222",837,OK,OK,"-66,310.05","-66,388.70",Yes,157.2883,4.43E-36,2.30E-35,-155.29
+HRS,Lung Disease,M1,Linear,Current value,"14,222",837,OK,OK,"-66,310.05","-66,311.42",Yes,2.7405,9.78E-02,1.59E-01,-0.74
+HRS,Lung Disease,M1,Natural cubic spline,Instantaneous slope,"14,222",837,OK,OK,"-66,302.58","-66,376.74",Yes,148.3213,4.04E-34,1.91E-33,-146.32
+HRS,Lung Disease,M1,Natural cubic spline,Current value,"14,222",837,OK,OK,"-66,302.58","-66,303.24",Yes,1.3238,2.50E-01,3.42E-01,0.68
+HRS,Lung Disease,M1,Quadratic,Instantaneous slope,"14,222",837,OK,OK,"-66,305.15","-66,378.64",Yes,146.9884,7.89E-34,4.10E-33,-144.99
+HRS,Lung Disease,M1,Quadratic,Current value,"14,222",837,OK,OK,"-66,305.15","-66,305.58",Yes,0.8637,3.53E-01,4.37E-01,1.14
+HRS,Lung Disease,M2,Linear,Instantaneous slope,"12,165",690,OK,OK,"-55,169.52","-55,216.46",Yes,93.8853,3.34E-22,1.09E-21,-91.89
+HRS,Lung Disease,M2,Linear,Current value,"12,165",690,OK,OK,"-55,169.52","-55,172.37",Yes,5.7059,1.69E-02,2.75E-02,-3.71
+HRS,Lung Disease,M2,Natural cubic spline,Instantaneous slope,"12,165",690,OK,OK,"-55,162.40","-55,204.48",Yes,84.1789,4.52E-20,1.47E-19,-82.18
+HRS,Lung Disease,M2,Natural cubic spline,Current value,"12,165",690,OK,OK,"-55,162.40","-55,163.23",Yes,1.6673,1.97E-01,3.01E-01,0.33
+HRS,Lung Disease,M2,Quadratic,Instantaneous slope,"12,165",690,OK,OK,"-55,162.77","-55,205.16",Yes,84.7718,3.35E-20,1.09E-19,-82.77
+HRS,Lung Disease,M2,Quadratic,Current value,"12,165",690,OK,OK,"-55,162.77","-55,163.63",Yes,1.7156,1.90E-01,2.54E-01,0.28
+HRS,Dementia,M0,Linear,Instantaneous slope,"15,198",899,OK,OK,"-71,751.31","-71,761.68",Yes,20.7382,5.27E-06,6.52E-06,-18.74
+HRS,Dementia,M0,Linear,Current value,"15,198",899,OK,OK,"-71,751.31","-71,892.17",Yes,281.7165,3.17E-63,1.65E-61,-279.72
+HRS,Dementia,M0,Natural cubic spline,Instantaneous slope,"15,198",899,OK,OK,"-71,712.87","-71,713.34",Yes,0.9484,3.30E-01,3.58E-01,1.05
+HRS,Dementia,M0,Natural cubic spline,Current value,"15,198",899,OK,OK,"-71,712.87","-71,882.52",Yes,339.2962,9.08E-76,4.72E-74,-337.30
+HRS,Dementia,M0,Quadratic,Instantaneous slope,"15,198",899,OK,OK,"-71,739.47","-71,747.76",Yes,16.5683,4.69E-05,6.10E-05,-14.57
+HRS,Dementia,M0,Quadratic,Current value,"15,198",899,OK,OK,"-71,739.47","-71,885.03",Yes,291.1167,2.84E-65,1.48E-63,-289.12
+HRS,Dementia,M1,Linear,Instantaneous slope,"15,195",899,OK,OK,"-71,579.00","-71,622.97",Yes,87.9368,6.76E-21,1.67E-20,-85.94
+HRS,Dementia,M1,Linear,Current value,"15,195",899,OK,OK,"-71,579.00","-71,579.28",Yes,0.5628,4.53E-01,5.36E-01,1.44
+HRS,Dementia,M1,Natural cubic spline,Instantaneous slope,"15,195",899,OK,OK,"-71,570.17","-71,613.96",Yes,87.5873,8.06E-21,2.00E-20,-85.59
+HRS,Dementia,M1,Natural cubic spline,Current value,"15,195",899,OK,OK,"-71,570.17","-71,570.19",Yes,0.0474,8.28E-01,9.16E-01,1.95
+HRS,Dementia,M1,Quadratic,Instantaneous slope,"15,195",899,OK,OK,"-71,572.25","-71,614.92",Yes,85.3237,2.53E-20,7.32E-20,-83.32
+HRS,Dementia,M1,Quadratic,Current value,"15,195",899,OK,OK,"-71,572.25","-71,572.87",Yes,1.2362,2.66E-01,3.55E-01,0.76
+HRS,Dementia,M2,Linear,Instantaneous slope,"13,173",739,OK,OK,"-60,295.40","-60,326.80",Yes,62.7949,2.29E-15,5.19E-15,-60.79
+HRS,Dementia,M2,Linear,Current value,"13,173",739,OK,OK,"-60,295.40","-60,295.97",Yes,1.1355,2.87E-01,3.33E-01,0.86
+HRS,Dementia,M2,Natural cubic spline,Instantaneous slope,"13,173",739,OK,OK,"-60,288.09","-60,316.78",Yes,57.3788,3.59E-14,8.90E-14,-55.38
+HRS,Dementia,M2,Natural cubic spline,Current value,"13,173",739,OK,OK,"-60,288.09","-60,289.18",Yes,2.1702,1.41E-01,2.29E-01,-0.17
+HRS,Dementia,M2,Quadratic,Instantaneous slope,"13,173",739,OK,OK,"-60,288.32","-60,317.85",Yes,59.0769,1.52E-14,3.43E-14,-57.08
+HRS,Dementia,M2,Quadratic,Current value,"13,173",739,OK,OK,"-60,288.32","-60,289.49",Yes,2.3565,1.25E-01,1.80E-01,-0.36
+HRS,Diabetes,M0,Linear,Instantaneous slope,"12,046","1,292",OK,OK,"-56,669.74","-56,693.50",Yes,47.5313,5.41E-12,9.08E-12,-45.53
+HRS,Diabetes,M0,Linear,Current value,"12,046","1,292",OK,OK,"-56,669.74","-56,685.02",Yes,30.5637,3.23E-08,1.53E-07,-28.56
+HRS,Diabetes,M0,Natural cubic spline,Instantaneous slope,"12,046","1,292",OK,OK,"-56,665.62","-56,686.64",Yes,42.0493,8.90E-11,1.78E-10,-40.05
+HRS,Diabetes,M0,Natural cubic spline,Current value,"12,046","1,292",OK,OK,"-56,665.62","-56,675.81",Yes,20.3839,6.34E-06,1.57E-05,-18.38
+HRS,Diabetes,M0,Quadratic,Instantaneous slope,"12,046","1,292",OK,OK,"-56,668.30","-56,690.07",Yes,43.5391,4.16E-11,8.31E-11,-41.54
+HRS,Diabetes,M0,Quadratic,Current value,"12,046","1,292",OK,OK,"-56,668.30","-56,679.25",Yes,21.9058,2.86E-06,9.93E-06,-19.91
+HRS,Diabetes,M1,Linear,Instantaneous slope,"12,043","1,292",OK,OK,"-56,597.55","-56,611.68",Yes,28.2627,1.06E-07,1.49E-07,-26.26
+HRS,Diabetes,M1,Linear,Current value,"12,043","1,292",OK,OK,"-56,597.55","-56,597.73",Yes,0.3574,5.50E-01,5.96E-01,1.64
+HRS,Diabetes,M1,Natural cubic spline,Instantaneous slope,"12,043","1,292",OK,OK,"-56,584.94","-56,594.70",Yes,19.5090,1.00E-05,1.49E-05,-17.51
+HRS,Diabetes,M1,Natural cubic spline,Current value,"12,043","1,292",OK,OK,"-56,584.94","-56,587.76",Yes,5.6381,1.76E-02,3.51E-02,-3.64
+HRS,Diabetes,M1,Quadratic,Instantaneous slope,"12,043","1,292",OK,OK,"-56,588.81","-56,599.11",Yes,20.6059,5.64E-06,9.17E-06,-18.61
+HRS,Diabetes,M1,Quadratic,Current value,"12,043","1,292",OK,OK,"-56,588.81","-56,591.27",Yes,4.9318,2.64E-02,5.48E-02,-2.93
+HRS,Diabetes,M2,Linear,Instantaneous slope,"10,306","1,072",OK,OK,"-47,097.00","-47,100.03",Yes,6.0612,1.38E-02,1.50E-02,-4.06
+HRS,Diabetes,M2,Linear,Current value,"10,306","1,072",OK,OK,"-47,097.00","-47,097.62",Yes,1.2388,2.66E-01,3.21E-01,0.76
+HRS,Diabetes,M2,Natural cubic spline,Instantaneous slope,"10,306","1,072",OK,OK,"-47,087.91","-47,089.61",Yes,3.3851,6.58E-02,7.96E-02,-1.39
+HRS,Diabetes,M2,Natural cubic spline,Current value,"10,306","1,072",OK,OK,"-47,087.91","-47,088.03",Yes,0.2395,6.25E-01,7.55E-01,1.76
+HRS,Diabetes,M2,Quadratic,Instantaneous slope,"10,306","1,072",OK,OK,"-47,088.60","-47,090.29",Yes,3.3712,6.63E-02,7.50E-02,-1.37
+HRS,Diabetes,M2,Quadratic,Current value,"10,306","1,072",OK,OK,"-47,088.60","-47,088.79",Yes,0.3654,5.46E-01,6.45E-01,1.63
+HRS,Psychiatric,M0,Linear,Instantaneous slope,"12,870",803,OK,OK,"-58,729.98","-58,816.69",Yes,173.4309,1.32E-39,8.57E-39,-171.43
+HRS,Psychiatric,M0,Linear,Current value,"12,870",803,OK,OK,"-58,729.98","-58,730.40",Yes,0.8399,3.59E-01,4.45E-01,1.16
+HRS,Psychiatric,M0,Natural cubic spline,Instantaneous slope,"12,870",803,OK,OK,"-58,717.56","-58,794.20",Yes,153.2803,3.33E-35,1.57E-34,-151.28
+HRS,Psychiatric,M0,Natural cubic spline,Current value,"12,870",803,OK,OK,"-58,717.56","-58,717.58",Yes,0.0373,8.47E-01,8.99E-01,1.96
+HRS,Psychiatric,M0,Quadratic,Instantaneous slope,"12,870",803,OK,OK,"-58,723.17","-58,802.34",Yes,158.3287,2.62E-36,1.71E-35,-156.33
+HRS,Psychiatric,M0,Quadratic,Current value,"12,870",803,OK,OK,"-58,723.17","-58,723.18",Yes,0.0076,9.30E-01,9.87E-01,1.99
+HRS,Psychiatric,M1,Linear,Instantaneous slope,"12,867",802,OK,OK,"-58,699.01","-58,764.65",Yes,131.2804,2.15E-30,8.60E-30,-129.28
+HRS,Psychiatric,M1,Linear,Current value,"12,867",802,OK,OK,"-58,699.01","-58,701.64",Yes,5.2634,2.18E-02,4.53E-02,-3.26
+HRS,Psychiatric,M1,Natural cubic spline,Instantaneous slope,"12,867",802,OK,OK,"-58,681.33","-58,735.92",Yes,109.1682,1.49E-25,5.17E-25,-107.17
+HRS,Psychiatric,M1,Natural cubic spline,Current value,"12,867",802,OK,OK,"-58,681.33","-58,688.30",Yes,13.9365,1.89E-04,5.78E-04,-11.94
+HRS,Psychiatric,M1,Quadratic,Instantaneous slope,"12,867",802,OK,OK,"-58,688.25","-58,744.75",Yes,112.9898,2.17E-26,9.40E-26,-110.99
+HRS,Psychiatric,M1,Quadratic,Current value,"12,867",802,OK,OK,"-58,688.25","-58,694.05",Yes,11.5962,6.61E-04,2.15E-03,-9.60
+HRS,Psychiatric,M2,Linear,Instantaneous slope,"10,948",644,OK,OK,"-48,358.59","-48,410.18",Yes,103.1827,3.06E-24,1.14E-23,-101.18
+HRS,Psychiatric,M2,Linear,Current value,"10,948",644,OK,OK,"-48,358.59","-48,361.64",Yes,6.1023,1.35E-02,2.34E-02,-4.10
+HRS,Psychiatric,M2,Natural cubic spline,Instantaneous slope,"10,948",644,OK,OK,"-48,342.78","-48,383.41",Yes,81.2662,1.97E-19,6.03E-19,-79.27
+HRS,Psychiatric,M2,Natural cubic spline,Current value,"10,948",644,OK,OK,"-48,342.78","-48,350.11",Yes,14.6740,1.28E-04,3.69E-04,-12.67
+HRS,Psychiatric,M2,Quadratic,Instantaneous slope,"10,948",644,OK,OK,"-48,343.88","-48,384.93",Yes,82.1022,1.29E-19,3.73E-19,-80.10
+HRS,Psychiatric,M2,Quadratic,Current value,"10,948",644,OK,OK,"-48,343.88","-48,350.87",Yes,13.9825,1.85E-04,4.80E-04,-11.98
+HRS,Heart Disease,M0,Linear,Instantaneous slope,"12,148","1,779",OK,OK,"-56,945.49","-56,972.78",Yes,54.5832,1.49E-13,2.67E-13,-52.58
+HRS,Heart Disease,M0,Linear,Current value,"12,148","1,779",OK,OK,"-56,945.49","-56,980.31",Yes,69.6477,7.09E-17,1.23E-15,-67.65
+HRS,Heart Disease,M0,Natural cubic spline,Instantaneous slope,"12,148","1,779",OK,OK,"-56,920.11","-56,933.13",Yes,26.0522,3.32E-07,5.57E-07,-24.05
+HRS,Heart Disease,M0,Natural cubic spline,Current value,"12,148","1,779",OK,OK,"-56,920.11","-56,968.37",Yes,96.5173,8.85E-23,9.20E-22,-94.52
+HRS,Heart Disease,M0,Quadratic,Instantaneous slope,"12,148","1,779",OK,OK,"-56,925.20","-56,943.08",Yes,35.7651,2.23E-09,4.29E-09,-33.77
+HRS,Heart Disease,M0,Quadratic,Current value,"12,148","1,779",OK,OK,"-56,925.20","-56,972.00",Yes,93.6124,3.84E-22,9.98E-21,-91.61
+HRS,Heart Disease,M1,Linear,Instantaneous slope,"12,145","1,779",OK,OK,"-56,841.90","-56,922.37",Yes,160.9324,7.08E-37,4.60E-36,-158.93
+HRS,Heart Disease,M1,Linear,Current value,"12,145","1,779",OK,OK,"-56,841.90","-56,842.67",Yes,1.5376,2.15E-01,2.94E-01,0.46
+HRS,Heart Disease,M1,Natural cubic spline,Instantaneous slope,"12,145","1,779",OK,OK,"-56,830.61","-56,896.92",Yes,132.6214,1.09E-30,4.74E-30,-130.62
+HRS,Heart Disease,M1,Natural cubic spline,Current value,"12,145","1,779",OK,OK,"-56,830.61","-56,830.66",Yes,0.0928,7.61E-01,8.79E-01,1.91
+HRS,Heart Disease,M1,Quadratic,Instantaneous slope,"12,145","1,779",OK,OK,"-56,834.41","-56,902.57",Yes,136.3140,1.70E-31,8.05E-31,-134.31
+HRS,Heart Disease,M1,Quadratic,Current value,"12,145","1,779",OK,OK,"-56,834.41","-56,834.42",Yes,0.0086,9.26E-01,1.00E+00,1.99
+HRS,Heart Disease,M2,Linear,Instantaneous slope,"10,495","1,428",OK,OK,"-48,013.73","-48,070.55",Yes,113.6532,1.55E-26,7.34E-26,-111.65
+HRS,Heart Disease,M2,Linear,Current value,"10,495","1,428",OK,OK,"-48,013.73","-48,015.52",Yes,3.5898,5.81E-02,8.89E-02,-1.59
+HRS,Heart Disease,M2,Natural cubic spline,Instantaneous slope,"10,495","1,428",OK,OK,"-48,000.53","-48,039.61",Yes,78.1496,9.55E-19,2.76E-18,-76.15
+HRS,Heart Disease,M2,Natural cubic spline,Current value,"10,495","1,428",OK,OK,"-48,000.53","-48,000.89",Yes,0.7277,3.94E-01,5.12E-01,1.27
+HRS,Heart Disease,M2,Quadratic,Instantaneous slope,"10,495","1,428",OK,OK,"-48,002.86","-48,046.17",Yes,86.6123,1.32E-20,4.58E-20,-84.61
+HRS,Heart Disease,M2,Quadratic,Current value,"10,495","1,428",OK,OK,"-48,002.86","-48,002.93",Yes,0.1382,7.10E-01,8.03E-01,1.86
+HRS,Stroke,M0,Linear,Instantaneous slope,"14,529",854,OK,OK,"-67,766.15","-67,805.32",Yes,78.3297,8.72E-19,2.06E-18,-76.33
+HRS,Stroke,M0,Linear,Current value,"14,529",854,OK,OK,"-67,766.15","-67,799.04",Yes,65.7746,5.06E-16,5.26E-15,-63.77
+HRS,Stroke,M0,Natural cubic spline,Instantaneous slope,"14,529",854,OK,OK,"-67,752.88","-67,786.35",Yes,66.9383,2.80E-16,6.94E-16,-64.94
+HRS,Stroke,M0,Natural cubic spline,Current value,"14,529",854,OK,OK,"-67,752.88","-67,790.66",Yes,75.5692,3.53E-18,3.06E-17,-73.57
+HRS,Stroke,M0,Quadratic,Instantaneous slope,"14,529",854,OK,OK,"-67,754.94","-67,789.32",Yes,68.7515,1.12E-16,3.06E-16,-66.75
+HRS,Stroke,M0,Quadratic,Current value,"14,529",854,OK,OK,"-67,754.94","-67,792.91",Yes,75.9427,2.92E-18,3.19E-17,-73.94
+HRS,Stroke,M1,Linear,Instantaneous slope,"14,526",853,OK,OK,"-67,709.67","-67,762.33",Yes,105.3035,1.05E-24,3.21E-24,-103.30
+HRS,Stroke,M1,Linear,Current value,"14,526",853,OK,OK,"-67,709.67","-67,709.87",Yes,0.3834,5.36E-01,5.93E-01,1.62
+HRS,Stroke,M1,Natural cubic spline,Instantaneous slope,"14,526",853,OK,OK,"-67,700.88","-67,749.66",Yes,97.5628,5.22E-23,1.51E-22,-95.56
+HRS,Stroke,M1,Natural cubic spline,Current value,"14,526",853,OK,OK,"-67,700.88","-67,701.59",Yes,1.4063,2.36E-01,3.31E-01,0.59
+HRS,Stroke,M1,Quadratic,Instantaneous slope,"14,526",853,OK,OK,"-67,703.08","-67,751.89",Yes,97.6105,5.09E-23,1.66E-22,-95.61
+HRS,Stroke,M1,Quadratic,Current value,"14,526",853,OK,OK,"-67,703.08","-67,703.96",Yes,1.7603,1.85E-01,2.59E-01,0.24
+HRS,Stroke,M2,Linear,Instantaneous slope,"12,437",662,OK,OK,"-56,422.91","-56,452.49",Yes,59.1553,1.46E-14,3.03E-14,-57.16
+HRS,Stroke,M2,Linear,Current value,"12,437",662,OK,OK,"-56,422.91","-56,423.06",Yes,0.2998,5.84E-01,6.20E-01,1.70
+HRS,Stroke,M2,Natural cubic spline,Instantaneous slope,"12,437",662,OK,OK,"-56,414.51","-56,440.01",Yes,51.0013,9.23E-13,2.18E-12,-49.00
+HRS,Stroke,M2,Natural cubic spline,Current value,"12,437",662,OK,OK,"-56,414.51","-56,415.70",Yes,2.3961,1.22E-01,2.04E-01,-0.40
+HRS,Stroke,M2,Quadratic,Instantaneous slope,"12,437",662,OK,OK,"-56,415.09","-56,441.63",Yes,53.0801,3.20E-13,6.17E-13,-51.08
+HRS,Stroke,M2,Quadratic,Current value,"12,437",662,OK,OK,"-56,415.09","-56,416.02",Yes,1.8450,1.74E-01,2.39E-01,0.16
+SHARE,Psychiatric,M0,Linear,Instantaneous slope,"45,732","3,466",OK,OK,"-272,804.04","-273,207.94",Yes,807.8003,1.09E-177,5.65E-176,-805.80
+SHARE,Psychiatric,M0,Linear,Current value,"45,732","3,466",OK,OK,"-272,804.04","-272,855.40",Yes,102.7251,3.85E-24,1.00E-22,-100.73
+SHARE,Psychiatric,M0,Natural cubic spline,Instantaneous slope,"45,732","3,466",OK,OK,"-272,718.67","-273,123.48",Yes,809.6329,4.34E-178,2.26E-176,-807.63
+SHARE,Psychiatric,M0,Natural cubic spline,Current value,"45,732","3,466",OK,OK,"-272,718.67","-272,770.29",Yes,103.2385,2.97E-24,4.86E-23,-101.24
+SHARE,Psychiatric,M0,Quadratic,Instantaneous slope,"45,732","3,466",OK,OK,"-272,752.36","-273,130.21",Yes,755.6934,2.32E-166,1.21E-164,-753.69
+SHARE,Psychiatric,M0,Quadratic,Current value,"45,732","3,466",OK,OK,"-272,752.36","-272,791.70",Yes,78.6733,7.33E-19,1.27E-17,-76.67
+SHARE,Psychiatric,M1,Linear,Instantaneous slope,"45,732","3,466",OK,OK,"-272,784.78","-273,061.45",Yes,553.3380,2.37E-122,1.23E-120,-551.34
+SHARE,Psychiatric,M1,Linear,Current value,"45,732","3,466",OK,OK,"-272,784.78","-272,807.66",Yes,45.7651,1.33E-11,1.73E-10,-43.77
+SHARE,Psychiatric,M1,Natural cubic spline,Instantaneous slope,"45,732","3,466",OK,OK,"-272,699.95","-272,977.45",Yes,555.0036,1.03E-122,5.34E-121,-553.00
+SHARE,Psychiatric,M1,Natural cubic spline,Current value,"45,732","3,466",OK,OK,"-272,699.95","-272,722.13",Yes,44.3507,2.75E-11,2.38E-10,-42.35
+SHARE,Psychiatric,M1,Quadratic,Instantaneous slope,"45,732","3,466",OK,OK,"-272,730.09","-272,984.29",Yes,508.4003,1.41E-112,7.35E-111,-506.40
+SHARE,Psychiatric,M1,Quadratic,Current value,"45,732","3,466",OK,OK,"-272,730.09","-272,743.48",Yes,26.7644,2.30E-07,2.39E-06,-24.76
+SHARE,Psychiatric,M2,Linear,Instantaneous slope,"44,345","3,359",OK,OK,"-263,434.97","-263,692.85",Yes,515.7566,3.55E-114,1.84E-112,-513.76
+SHARE,Psychiatric,M2,Linear,Current value,"44,345","3,359",OK,OK,"-263,434.97","-263,459.52",Yes,49.0842,2.45E-12,2.55E-11,-47.08
+SHARE,Psychiatric,M2,Natural cubic spline,Instantaneous slope,"44,345","3,359",OK,OK,"-263,353.29","-263,613.54",Yes,520.4886,3.31E-115,1.72E-113,-518.49
+SHARE,Psychiatric,M2,Natural cubic spline,Current value,"44,345","3,359",OK,OK,"-263,353.29","-263,377.55",Yes,48.5215,3.27E-12,4.25E-11,-46.52
+SHARE,Psychiatric,M2,Quadratic,Instantaneous slope,"44,345","3,359",OK,OK,"-263,381.54","-263,619.51",Yes,475.9474,1.63E-105,2.82E-104,-473.95
+SHARE,Psychiatric,M2,Quadratic,Current value,"44,345","3,359",OK,OK,"-263,381.54","-263,396.53",Yes,29.9756,4.38E-08,3.25E-07,-27.98
+SHARE,Arthritis,M0,Linear,Instantaneous slope,"35,500","8,615",OK,OK,"-192,588.15","-192,849.94",Yes,523.5718,7.07E-116,1.84E-114,-521.57
+SHARE,Arthritis,M0,Linear,Current value,"35,500","8,615",OK,OK,"-192,588.15","-192,613.86",Yes,51.4036,7.52E-13,6.52E-12,-49.40
+SHARE,Arthritis,M0,Natural cubic spline,Instantaneous slope,"35,500","8,615",OK,OK,"-192,545.73","-192,778.01",Yes,464.5511,4.91E-103,1.28E-101,-462.55
+SHARE,Arthritis,M0,Natural cubic spline,Current value,"35,500","8,615",OK,OK,"-192,545.73","-192,560.02",Yes,28.5799,8.99E-08,2.75E-07,-26.58
+SHARE,Arthritis,M0,Quadratic,Instantaneous slope,"35,500","8,615",OK,OK,"-192,556.63","-192,772.37",Yes,431.4895,7.70E-96,2.00E-94,-429.49
+SHARE,Arthritis,M0,Quadratic,Current value,"35,500","8,615",OK,OK,"-192,556.63","-192,566.54",Yes,19.8183,8.52E-06,2.46E-05,-17.82
+SHARE,Arthritis,M1,Linear,Instantaneous slope,"35,500","8,615",OK,OK,"-192,359.19","-192,492.99",Yes,267.5993,3.79E-60,4.92E-59,-265.60
+SHARE,Arthritis,M1,Linear,Current value,"35,500","8,615",OK,OK,"-192,359.19","-192,388.29",Yes,58.1983,2.37E-14,4.11E-13,-56.20
+SHARE,Arthritis,M1,Natural cubic spline,Instantaneous slope,"35,500","8,615",OK,OK,"-192,327.55","-192,446.23",Yes,237.3640,1.48E-53,1.28E-52,-235.36
+SHARE,Arthritis,M1,Natural cubic spline,Current value,"35,500","8,615",OK,OK,"-192,327.55","-192,344.64",Yes,34.1847,5.01E-09,2.37E-08,-32.18
+SHARE,Arthritis,M1,Quadratic,Instantaneous slope,"35,500","8,615",OK,OK,"-192,340.70","-192,448.14",Yes,214.8833,1.18E-48,1.23E-47,-212.88
+SHARE,Arthritis,M1,Quadratic,Current value,"35,500","8,615",OK,OK,"-192,340.70","-192,352.59",Yes,23.7782,1.08E-06,8.03E-06,-21.78
+SHARE,Arthritis,M2,Linear,Instantaneous slope,"34,465","8,359",OK,OK,"-185,805.18","-185,935.72",Yes,261.0921,9.92E-59,1.29E-57,-259.09
+SHARE,Arthritis,M2,Linear,Current value,"34,465","8,359",OK,OK,"-185,805.18","-185,836.70",Yes,63.0385,2.03E-15,3.51E-14,-61.04
+SHARE,Arthritis,M2,Natural cubic spline,Instantaneous slope,"34,465","8,359",OK,OK,"-185,772.28","-185,889.36",Yes,234.1536,7.41E-53,9.63E-52,-232.15
+SHARE,Arthritis,M2,Natural cubic spline,Current value,"34,465","8,359",OK,OK,"-185,772.28","-185,791.65",Yes,38.7296,4.87E-10,3.62E-09,-36.73
+SHARE,Arthritis,M2,Quadratic,Instantaneous slope,"34,465","8,359",OK,OK,"-185,785.02","-185,889.71",Yes,209.3836,1.87E-47,1.62E-46,-207.38
+SHARE,Arthritis,M2,Quadratic,Current value,"34,465","8,359",OK,OK,"-185,785.02","-185,798.14",Yes,26.2399,3.02E-07,1.74E-06,-24.24
+SHARE,Malignancy,M0,Linear,Instantaneous slope,"47,889","3,223",OK,OK,"-296,587.84","-296,588.80",Yes,1.9287,1.65E-01,1.75E-01,0.07
+SHARE,Malignancy,M0,Linear,Current value,"47,889","3,223",OK,OK,"-296,587.84","-296,610.36",Yes,45.0398,1.93E-11,1.25E-10,-43.04
+SHARE,Malignancy,M0,Natural cubic spline,Instantaneous slope,"47,889","3,223",OK,OK,"-296,510.08","-296,511.60",Yes,3.0452,8.10E-02,9.36E-02,-1.05
+SHARE,Malignancy,M0,Natural cubic spline,Current value,"47,889","3,223",OK,OK,"-296,510.08","-296,539.14",Yes,58.1181,2.47E-14,1.60E-13,-56.12
+SHARE,Malignancy,M0,Quadratic,Instantaneous slope,"47,889","3,223",OK,OK,"-296,518.75","-296,522.11",Yes,6.7268,9.50E-03,1.10E-02,-4.73
+SHARE,Malignancy,M0,Quadratic,Current value,"47,889","3,223",OK,OK,"-296,518.75","-296,556.67",Yes,75.8477,3.06E-18,3.19E-17,-73.85
+SHARE,Malignancy,M1,Linear,Instantaneous slope,"47,889","3,223",OK,OK,"-296,411.28","-296,422.08",Yes,21.6048,3.35E-06,4.05E-06,-19.60
+SHARE,Malignancy,M1,Linear,Current value,"47,889","3,223",OK,OK,"-296,411.28","-296,419.41",Yes,16.2689,5.50E-05,2.38E-04,-14.27
+SHARE,Malignancy,M1,Natural cubic spline,Instantaneous slope,"47,889","3,223",OK,OK,"-296,346.70","-296,356.17",Yes,18.9378,1.35E-05,1.95E-05,-16.94
+SHARE,Malignancy,M1,Natural cubic spline,Current value,"47,889","3,223",OK,OK,"-296,346.70","-296,350.70",Yes,8.0053,4.66E-03,1.15E-02,-6.01
+SHARE,Malignancy,M1,Quadratic,Instantaneous slope,"47,889","3,223",OK,OK,"-296,367.45","-296,372.70",Yes,10.5042,1.19E-03,1.51E-03,-8.50
+SHARE,Malignancy,M1,Quadratic,Current value,"47,889","3,223",OK,OK,"-296,367.45","-296,368.28",Yes,1.6722,1.96E-01,2.68E-01,0.33
+SHARE,Malignancy,M2,Linear,Instantaneous slope,"46,364","3,138",OK,OK,"-285,777.64","-285,791.39",Yes,27.5140,1.56E-07,2.39E-07,-25.51
+SHARE,Malignancy,M2,Linear,Current value,"46,364","3,138",OK,OK,"-285,777.64","-285,789.51",Yes,23.7419,1.10E-06,4.77E-06,-21.74
+SHARE,Malignancy,M2,Natural cubic spline,Instantaneous slope,"46,364","3,138",OK,OK,"-285,715.82","-285,727.83",Yes,24.0207,9.53E-07,1.91E-06,-22.02
+SHARE,Malignancy,M2,Natural cubic spline,Current value,"46,364","3,138",OK,OK,"-285,715.82","-285,722.08",Yes,12.5221,4.02E-04,9.96E-04,-10.52
+SHARE,Malignancy,M2,Quadratic,Instantaneous slope,"46,364","3,138",OK,OK,"-285,734.62","-285,742.03",Yes,14.8205,1.18E-04,1.62E-04,-12.82
+SHARE,Malignancy,M2,Quadratic,Current value,"46,364","3,138",OK,OK,"-285,734.62","-285,736.72",Yes,4.1910,4.06E-02,6.82E-02,-2.19
+SHARE,Cataracts,M0,Linear,Instantaneous slope,"45,676","5,681",OK,OK,"-271,803.47","-271,930.00",Yes,253.0639,5.58E-57,9.67E-56,-251.06
+SHARE,Cataracts,M0,Linear,Current value,"45,676","5,681",OK,OK,"-271,803.47","-271,818.46",Yes,29.9866,4.35E-08,1.89E-07,-27.99
+SHARE,Cataracts,M0,Natural cubic spline,Instantaneous slope,"45,676","5,681",OK,OK,"-271,731.63","-271,842.79",Yes,222.3199,2.82E-50,3.67E-49,-220.32
+SHARE,Cataracts,M0,Natural cubic spline,Current value,"45,676","5,681",OK,OK,"-271,731.63","-271,754.51",Yes,45.7781,1.32E-11,6.26E-11,-43.78
+SHARE,Cataracts,M0,Quadratic,Instantaneous slope,"45,676","5,681",OK,OK,"-271,735.72","-271,835.41",Yes,199.3737,2.86E-45,2.98E-44,-197.37
+SHARE,Cataracts,M0,Quadratic,Current value,"45,676","5,681",OK,OK,"-271,735.72","-271,765.65",Yes,59.8486,1.02E-14,5.92E-14,-57.85
+SHARE,Cataracts,M1,Linear,Instantaneous slope,"45,676","5,681",OK,OK,"-270,945.78","-271,034.61",Yes,177.6416,1.59E-40,1.18E-39,-175.64
+SHARE,Cataracts,M1,Linear,Current value,"45,676","5,681",OK,OK,"-270,945.78","-271,002.57",Yes,113.5750,1.61E-26,8.40E-25,-111.58
+SHARE,Cataracts,M1,Natural cubic spline,Instantaneous slope,"45,676","5,681",OK,OK,"-270,908.05","-270,997.45",Yes,178.8029,8.85E-41,5.11E-40,-176.80
+SHARE,Cataracts,M1,Natural cubic spline,Current value,"45,676","5,681",OK,OK,"-270,908.05","-270,957.85",Yes,99.6066,1.86E-23,2.42E-22,-97.61
+SHARE,Cataracts,M1,Quadratic,Instantaneous slope,"45,676","5,681",OK,OK,"-270,931.01","-271,009.44",Yes,156.8608,5.49E-36,3.57E-35,-154.86
+SHARE,Cataracts,M1,Quadratic,Current value,"45,676","5,681",OK,OK,"-270,931.01","-270,969.83",Yes,77.6437,1.23E-18,5.49E-17,-75.64
+SHARE,Cataracts,M2,Linear,Instantaneous slope,"44,269","5,516",OK,OK,"-261,583.46","-261,671.17",Yes,175.4102,4.87E-40,4.22E-39,-173.41
+SHARE,Cataracts,M2,Linear,Current value,"44,269","5,516",OK,OK,"-261,583.46","-261,641.46",Yes,115.9989,4.76E-27,2.47E-25,-114.00
+SHARE,Cataracts,M2,Natural cubic spline,Instantaneous slope,"44,269","5,516",OK,OK,"-261,548.55","-261,635.61",Yes,174.1345,9.25E-40,8.02E-39,-172.13
+SHARE,Cataracts,M2,Natural cubic spline,Current value,"44,269","5,516",OK,OK,"-261,548.55","-261,597.45",Yes,97.8000,4.63E-23,1.20E-21,-95.80
+SHARE,Cataracts,M2,Quadratic,Instantaneous slope,"44,269","5,516",OK,OK,"-261,568.46","-261,645.62",Yes,154.3249,1.97E-35,1.28E-34,-152.32
+SHARE,Cataracts,M2,Quadratic,Current value,"44,269","5,516",OK,OK,"-261,568.46","-261,607.15",Yes,77.3843,1.41E-18,2.44E-17,-75.38
+SHARE,Lung Disease,M0,Linear,Instantaneous slope,"47,712","2,832",OK,OK,"-291,357.46","-291,474.27",Yes,233.6177,9.69E-53,1.26E-51,-231.62
+SHARE,Lung Disease,M0,Linear,Current value,"47,712","2,832",OK,OK,"-291,357.46","-291,358.83",Yes,2.7423,9.77E-02,1.37E-01,-0.74
+SHARE,Lung Disease,M0,Natural cubic spline,Instantaneous slope,"47,712","2,832",OK,OK,"-291,280.29","-291,393.71",Yes,226.8429,2.91E-51,5.04E-50,-224.84
+SHARE,Lung Disease,M0,Natural cubic spline,Current value,"47,712","2,832",OK,OK,"-291,280.29","-291,281.03",Yes,1.4938,2.22E-01,2.88E-01,0.51
+SHARE,Lung Disease,M0,Quadratic,Instantaneous slope,"47,712","2,832",OK,OK,"-291,301.93","-291,406.00",Yes,208.1384,3.50E-47,4.55E-46,-206.14
+SHARE,Lung Disease,M0,Quadratic,Current value,"47,712","2,832",OK,OK,"-291,301.93","-291,302.02",Yes,0.1708,6.79E-01,7.82E-01,1.83
+SHARE,Lung Disease,M1,Linear,Instantaneous slope,"47,712","2,832",OK,OK,"-291,295.46","-291,452.52",Yes,314.1148,2.77E-70,4.81E-69,-312.11
+SHARE,Lung Disease,M1,Linear,Current value,"47,712","2,832",OK,OK,"-291,295.46","-291,316.86",Yes,42.7968,6.07E-11,6.17E-10,-40.80
+SHARE,Lung Disease,M1,Natural cubic spline,Instantaneous slope,"47,712","2,832",OK,OK,"-291,221.22","-291,375.08",Yes,307.7128,6.88E-69,1.19E-67,-305.71
+SHARE,Lung Disease,M1,Natural cubic spline,Current value,"47,712","2,832",OK,OK,"-291,221.22","-291,239.12",Yes,35.7982,2.19E-09,1.14E-08,-33.80
+SHARE,Lung Disease,M1,Quadratic,Instantaneous slope,"47,712","2,832",OK,OK,"-291,247.56","-291,389.49",Yes,283.8587,1.08E-63,1.88E-62,-281.86
+SHARE,Lung Disease,M1,Quadratic,Current value,"47,712","2,832",OK,OK,"-291,247.56","-291,260.08",Yes,25.0346,5.63E-07,4.88E-06,-23.03
+SHARE,Lung Disease,M2,Linear,Instantaneous slope,"46,211","2,728",OK,OK,"-280,821.66","-280,957.76",Yes,272.1975,3.77E-61,6.53E-60,-270.20
+SHARE,Lung Disease,M2,Linear,Current value,"46,211","2,728",OK,OK,"-280,821.66","-280,847.50",Yes,51.6814,6.53E-13,8.49E-12,-49.68
+SHARE,Lung Disease,M2,Natural cubic spline,Instantaneous slope,"46,211","2,728",OK,OK,"-280,749.63","-280,884.54",Yes,269.8246,1.24E-60,2.15E-59,-267.82
+SHARE,Lung Disease,M2,Natural cubic spline,Current value,"46,211","2,728",OK,OK,"-280,749.63","-280,772.29",Yes,45.3260,1.67E-11,1.45E-10,-43.33
+SHARE,Lung Disease,M2,Quadratic,Instantaneous slope,"46,211","2,728",OK,OK,"-280,774.40","-280,897.71",Yes,246.6172,1.42E-55,1.48E-54,-244.62
+SHARE,Lung Disease,M2,Quadratic,Current value,"46,211","2,728",OK,OK,"-280,774.40","-280,790.57",Yes,32.3404,1.29E-08,1.12E-07,-30.34
+SHARE,Diabetes,M0,Linear,Instantaneous slope,"44,735","3,396",OK,OK,"-268,441.97","-268,480.85",Yes,77.7657,1.16E-18,2.62E-18,-75.77
+SHARE,Diabetes,M0,Linear,Current value,"44,735","3,396",OK,OK,"-268,441.97","-268,444.23",Yes,4.5186,3.35E-02,5.45E-02,-2.52
+SHARE,Diabetes,M0,Natural cubic spline,Instantaneous slope,"44,735","3,396",OK,OK,"-268,369.97","-268,408.97",Yes,77.9961,1.03E-18,2.83E-18,-76.00
+SHARE,Diabetes,M0,Natural cubic spline,Current value,"44,735","3,396",OK,OK,"-268,369.97","-268,372.55",Yes,5.1609,2.31E-02,3.64E-02,-3.16
+SHARE,Diabetes,M0,Quadratic,Instantaneous slope,"44,735","3,396",OK,OK,"-268,388.42","-268,418.83",Yes,60.8181,6.26E-15,1.48E-14,-58.82
+SHARE,Diabetes,M0,Quadratic,Current value,"44,735","3,396",OK,OK,"-268,388.42","-268,395.28",Yes,13.7041,2.14E-04,4.45E-04,-11.70
+SHARE,Diabetes,M1,Linear,Instantaneous slope,"44,735","3,396",OK,OK,"-268,336.47","-268,399.21",Yes,125.4806,3.99E-29,1.38E-28,-123.48
+SHARE,Diabetes,M1,Linear,Current value,"44,735","3,396",OK,OK,"-268,336.47","-268,343.12",Yes,13.2912,2.67E-04,9.99E-04,-11.29
+SHARE,Diabetes,M1,Natural cubic spline,Instantaneous slope,"44,735","3,396",OK,OK,"-268,266.15","-268,331.59",Yes,130.8777,2.63E-30,1.05E-29,-128.88
+SHARE,Diabetes,M1,Natural cubic spline,Current value,"44,735","3,396",OK,OK,"-268,266.15","-268,272.43",Yes,12.5505,3.96E-04,1.14E-03,-10.55
+SHARE,Diabetes,M1,Quadratic,Instantaneous slope,"44,735","3,396",OK,OK,"-268,293.83","-268,345.96",Yes,104.2565,1.78E-24,6.60E-24,-102.26
+SHARE,Diabetes,M1,Quadratic,Current value,"44,735","3,396",OK,OK,"-268,293.83","-268,295.28",Yes,2.8921,8.90E-02,1.60E-01,-0.89
+SHARE,Diabetes,M2,Linear,Instantaneous slope,"43,365","3,269",OK,OK,"-258,640.25","-258,676.52",Yes,72.5493,1.63E-17,3.85E-17,-70.55
+SHARE,Diabetes,M2,Linear,Current value,"43,365","3,269",OK,OK,"-258,640.25","-258,653.30",Yes,26.0951,3.25E-07,1.69E-06,-24.10
+SHARE,Diabetes,M2,Natural cubic spline,Instantaneous slope,"43,365","3,269",OK,OK,"-258,575.30","-258,613.46",Yes,76.3228,2.41E-18,6.59E-18,-74.32
+SHARE,Diabetes,M2,Natural cubic spline,Current value,"43,365","3,269",OK,OK,"-258,575.30","-258,586.98",Yes,23.3721,1.33E-06,6.94E-06,-21.37
+SHARE,Diabetes,M2,Quadratic,Instantaneous slope,"43,365","3,269",OK,OK,"-258,604.47","-258,632.38",Yes,55.8199,7.94E-14,1.65E-13,-53.82
+SHARE,Diabetes,M2,Quadratic,Current value,"43,365","3,269",OK,OK,"-258,604.47","-258,608.78",Yes,8.6239,3.32E-03,7.50E-03,-6.62
+SHARE,Heart Disease,M0,Linear,Instantaneous slope,"43,447","5,097",OK,OK,"-254,902.46","-254,986.16",Yes,167.4040,2.73E-38,1.42E-37,-165.40
+SHARE,Heart Disease,M0,Linear,Current value,"43,447","5,097",OK,OK,"-254,902.46","-254,924.41",Yes,43.8901,3.47E-11,2.01E-10,-41.89
+SHARE,Heart Disease,M0,Natural cubic spline,Instantaneous slope,"43,447","5,097",OK,OK,"-254,845.98","-254,924.73",Yes,157.5038,3.97E-36,2.07E-35,-155.50
+SHARE,Heart Disease,M0,Natural cubic spline,Current value,"43,447","5,097",OK,OK,"-254,845.98","-254,869.64",Yes,47.3261,6.01E-12,3.13E-11,-45.33
+SHARE,Heart Disease,M0,Quadratic,Instantaneous slope,"43,447","5,097",OK,OK,"-254,852.27","-254,919.63",Yes,134.7196,3.80E-31,1.80E-30,-132.72
+SHARE,Heart Disease,M0,Quadratic,Current value,"43,447","5,097",OK,OK,"-254,852.27","-254,886.81",Yes,69.0666,9.52E-17,7.07E-16,-67.07
+SHARE,Heart Disease,M1,Linear,Instantaneous slope,"43,447","5,097",OK,OK,"-254,403.30","-254,579.36",Yes,352.1085,1.47E-78,3.83E-77,-350.11
+SHARE,Heart Disease,M1,Linear,Current value,"43,447","5,097",OK,OK,"-254,403.30","-254,456.50",Yes,106.3965,6.04E-25,1.57E-23,-104.40
+SHARE,Heart Disease,M1,Natural cubic spline,Instantaneous slope,"43,447","5,097",OK,OK,"-254,347.90","-254,537.19",Yes,378.5770,2.54E-84,6.60E-83,-376.58
+SHARE,Heart Disease,M1,Natural cubic spline,Current value,"43,447","5,097",OK,OK,"-254,347.90","-254,407.81",Yes,119.8255,6.91E-28,1.80E-26,-117.83
+SHARE,Heart Disease,M1,Quadratic,Instantaneous slope,"43,447","5,097",OK,OK,"-254,387.95","-254,548.78",Yes,321.6595,6.30E-72,1.64E-70,-319.66
+SHARE,Heart Disease,M1,Quadratic,Current value,"43,447","5,097",OK,OK,"-254,387.95","-254,426.24",Yes,76.5818,2.11E-18,5.49E-17,-74.58
+SHARE,Heart Disease,M2,Linear,Instantaneous slope,"42,092","4,935",OK,OK,"-245,171.01","-245,308.93",Yes,275.8424,6.05E-62,1.57E-60,-273.84
+SHARE,Heart Disease,M2,Linear,Current value,"42,092","4,935",OK,OK,"-245,171.01","-245,223.74",Yes,105.4556,9.70E-25,2.52E-23,-103.46
+SHARE,Heart Disease,M2,Natural cubic spline,Instantaneous slope,"42,092","4,935",OK,OK,"-245,119.22","-245,269.16",Yes,299.8923,3.48E-67,9.04E-66,-297.89
+SHARE,Heart Disease,M2,Natural cubic spline,Current value,"42,092","4,935",OK,OK,"-245,119.22","-245,177.88",Yes,117.3305,2.43E-27,1.26E-25,-115.33
+SHARE,Heart Disease,M2,Quadratic,Instantaneous slope,"42,092","4,935",OK,OK,"-245,156.30","-245,281.94",Yes,251.2709,1.37E-56,1.78E-55,-249.27
+SHARE,Heart Disease,M2,Quadratic,Current value,"42,092","4,935",OK,OK,"-245,156.30","-245,194.34",Yes,76.0663,2.74E-18,3.57E-17,-74.07
+SHARE,Hyperlipidemia,M0,Linear,Instantaneous slope,"35,547","6,487",OK,OK,"-206,095.07","-206,141.57",Yes,93.0094,5.20E-22,1.50E-21,-91.01
+SHARE,Hyperlipidemia,M0,Linear,Current value,"35,547","6,487",OK,OK,"-206,095.07","-206,095.08",Yes,0.0172,8.96E-01,8.96E-01,1.98
+SHARE,Hyperlipidemia,M0,Natural cubic spline,Instantaneous slope,"35,547","6,487",OK,OK,"-206,048.36","-206,093.49",Yes,90.2616,2.09E-21,6.03E-21,-88.26
+SHARE,Hyperlipidemia,M0,Natural cubic spline,Current value,"35,547","6,487",OK,OK,"-206,048.36","-206,048.37",Yes,0.0197,8.88E-01,9.24E-01,1.98
+SHARE,Hyperlipidemia,M0,Quadratic,Instantaneous slope,"35,547","6,487",OK,OK,"-206,058.44","-206,093.37",Yes,69.8730,6.32E-17,1.83E-16,-67.87
+SHARE,Hyperlipidemia,M0,Quadratic,Current value,"35,547","6,487",OK,OK,"-206,058.44","-206,060.13",Yes,3.3916,6.55E-02,9.47E-02,-1.39
+SHARE,Hyperlipidemia,M1,Linear,Instantaneous slope,"35,547","6,487",OK,OK,"-206,045.35","-206,094.57",Yes,98.4401,3.35E-23,9.68E-23,-96.44
+SHARE,Hyperlipidemia,M1,Linear,Current value,"35,547","6,487",OK,OK,"-206,045.35","-206,053.67",Yes,16.6353,4.53E-05,2.14E-04,-14.64
+SHARE,Hyperlipidemia,M1,Natural cubic spline,Instantaneous slope,"35,547","6,487",OK,OK,"-206,001.18","-206,052.98",Yes,103.5897,2.49E-24,7.61E-24,-101.59
+SHARE,Hyperlipidemia,M1,Natural cubic spline,Current value,"35,547","6,487",OK,OK,"-206,001.18","-206,009.28",Yes,16.1950,5.71E-05,1.86E-04,-14.20
+SHARE,Hyperlipidemia,M1,Quadratic,Instantaneous slope,"35,547","6,487",OK,OK,"-206,020.09","-206,056.84",Yes,73.4963,1.01E-17,2.50E-17,-71.50
+SHARE,Hyperlipidemia,M1,Quadratic,Current value,"35,547","6,487",OK,OK,"-206,020.09","-206,021.37",Yes,2.5584,1.10E-01,1.82E-01,-0.56
+SHARE,Hyperlipidemia,M2,Linear,Instantaneous slope,"34,452","6,295",OK,OK,"-198,716.54","-198,759.21",Yes,85.3436,2.51E-20,7.24E-20,-83.34
+SHARE,Hyperlipidemia,M2,Linear,Current value,"34,452","6,295",OK,OK,"-198,716.54","-198,729.03",Yes,24.9807,5.79E-07,2.74E-06,-22.98
+SHARE,Hyperlipidemia,M2,Natural cubic spline,Instantaneous slope,"34,452","6,295",OK,OK,"-198,674.05","-198,719.31",Yes,90.5179,1.83E-21,6.81E-21,-88.52
+SHARE,Hyperlipidemia,M2,Natural cubic spline,Current value,"34,452","6,295",OK,OK,"-198,674.05","-198,685.56",Yes,23.0204,1.60E-06,7.58E-06,-21.02
+SHARE,Hyperlipidemia,M2,Quadratic,Instantaneous slope,"34,452","6,295",OK,OK,"-198,693.64","-198,724.98",Yes,62.6883,2.42E-15,5.72E-15,-60.69
+SHARE,Hyperlipidemia,M2,Quadratic,Current value,"34,452","6,295",OK,OK,"-198,693.64","-198,696.60",Yes,5.9370,1.48E-02,2.75E-02,-3.94
+SHARE,Hypertension,M0,Linear,Instantaneous slope,"28,348","7,325",OK,OK,"-152,178.54","-152,211.98",Yes,66.8826,2.88E-16,5.35E-16,-64.88
+SHARE,Hypertension,M0,Linear,Current value,"28,348","7,325",OK,OK,"-152,178.54","-152,194.26",Yes,31.4463,2.05E-08,1.07E-07,-29.45
+SHARE,Hypertension,M0,Natural cubic spline,Instantaneous slope,"28,348","7,325",OK,OK,"-152,160.28","-152,191.13",Yes,61.6974,4.01E-15,9.47E-15,-59.70
+SHARE,Hypertension,M0,Natural cubic spline,Current value,"28,348","7,325",OK,OK,"-152,160.28","-152,173.93",Yes,27.3090,1.73E-07,5.01E-07,-25.31
+SHARE,Hypertension,M0,Quadratic,Instantaneous slope,"28,348","7,325",OK,OK,"-152,160.85","-152,186.12",Yes,50.5458,1.16E-12,2.52E-12,-48.55
+SHARE,Hypertension,M0,Quadratic,Current value,"28,348","7,325",OK,OK,"-152,160.85","-152,185.34",Yes,48.9771,2.59E-12,1.35E-11,-46.98
+SHARE,Hypertension,M1,Linear,Instantaneous slope,"28,348","7,325",OK,OK,"-151,963.88","-152,003.45",Yes,79.1380,5.79E-19,1.31E-18,-77.14
+SHARE,Hypertension,M1,Linear,Current value,"28,348","7,325",OK,OK,"-151,963.88","-151,973.50",Yes,19.2431,1.15E-05,6.65E-05,-17.24
+SHARE,Hypertension,M1,Natural cubic spline,Instantaneous slope,"28,348","7,325",OK,OK,"-151,930.70","-151,990.65",Yes,119.8908,6.68E-28,2.48E-27,-117.89
+SHARE,Hypertension,M1,Natural cubic spline,Current value,"28,348","7,325",OK,OK,"-151,930.70","-151,956.43",Yes,51.4575,7.32E-13,7.61E-12,-49.46
+SHARE,Hypertension,M1,Quadratic,Instantaneous slope,"28,348","7,325",OK,OK,"-151,962.86","-151,998.82",Yes,71.9173,2.24E-17,5.30E-17,-69.92
+SHARE,Hypertension,M1,Quadratic,Current value,"28,348","7,325",OK,OK,"-151,962.86","-151,969.08",Yes,12.4459,4.19E-04,1.68E-03,-10.45
+SHARE,Hypertension,M2,Linear,Instantaneous slope,"27,556","7,109",OK,OK,"-146,636.42","-146,667.07",Yes,61.3161,4.86E-15,1.05E-14,-59.32
+SHARE,Hypertension,M2,Linear,Current value,"27,556","7,109",OK,OK,"-146,636.42","-146,652.04",Yes,31.2485,2.27E-08,1.48E-07,-29.25
+SHARE,Hypertension,M2,Natural cubic spline,Instantaneous slope,"27,556","7,109",OK,OK,"-146,599.12","-146,651.36",Yes,104.4750,1.59E-24,6.37E-24,-102.48
+SHARE,Hypertension,M2,Natural cubic spline,Current value,"27,556","7,109",OK,OK,"-146,599.12","-146,635.95",Yes,73.6481,9.34E-18,1.62E-16,-71.65
+SHARE,Hypertension,M2,Quadratic,Instantaneous slope,"27,556","7,109",OK,OK,"-146,636.16","-146,664.90",Yes,57.4829,3.41E-14,7.39E-14,-55.48
+SHARE,Hypertension,M2,Quadratic,Current value,"27,556","7,109",OK,OK,"-146,636.16","-146,648.14",Yes,23.9646,9.81E-07,5.10E-06,-21.96
+SHARE,Renal Disease,M0,Linear,Instantaneous slope,"31,531",592,OK,OK,"-205,526.29","-205,583.73",Yes,114.8799,8.36E-27,2.90E-26,-112.88
+SHARE,Renal Disease,M0,Linear,Current value,"31,531",592,OK,OK,"-205,526.29","-205,528.22",Yes,3.8454,4.99E-02,7.63E-02,-1.85
+SHARE,Renal Disease,M0,Natural cubic spline,Instantaneous slope,"31,531",592,OK,OK,"-205,415.51","-205,468.14",Yes,105.2598,1.07E-24,3.71E-24,-103.26
+SHARE,Renal Disease,M0,Natural cubic spline,Current value,"31,531",592,OK,OK,"-205,415.51","-205,416.19",Yes,1.3738,2.41E-01,2.99E-01,0.63
+SHARE,Renal Disease,M0,Quadratic,Instantaneous slope,"31,531",592,OK,OK,"-205,429.56","-205,478.78",Yes,98.4302,3.37E-23,1.46E-22,-96.43
+SHARE,Renal Disease,M0,Quadratic,Current value,"31,531",592,OK,OK,"-205,429.56","-205,429.84",Yes,0.5423,4.61E-01,5.60E-01,1.46
+SHARE,Renal Disease,M1,Linear,Instantaneous slope,"31,531",592,OK,OK,"-205,469.80","-205,527.22",Yes,114.8531,8.47E-27,2.75E-26,-112.85
+SHARE,Renal Disease,M1,Linear,Current value,"31,531",592,OK,OK,"-205,469.80","-205,488.61",Yes,37.6173,8.61E-10,6.39E-09,-35.62
+SHARE,Renal Disease,M1,Natural cubic spline,Instantaneous slope,"31,531",592,OK,OK,"-205,364.44","-205,418.64",Yes,108.3945,2.20E-25,7.16E-25,-106.39
+SHARE,Renal Disease,M1,Natural cubic spline,Current value,"31,531",592,OK,OK,"-205,364.44","-205,378.15",Yes,27.4277,1.63E-07,6.94E-07,-25.43
+SHARE,Renal Disease,M1,Quadratic,Instantaneous slope,"31,531",592,OK,OK,"-205,380.78","-205,431.34",Yes,101.1007,8.74E-24,3.03E-23,-99.10
+SHARE,Renal Disease,M1,Quadratic,Current value,"31,531",592,OK,OK,"-205,380.78","-205,391.88",Yes,22.1994,2.46E-06,1.60E-05,-20.20
+SHARE,Renal Disease,M2,Linear,Instantaneous slope,"30,506",566,OK,OK,"-197,950.86","-197,987.48",Yes,73.2421,1.15E-17,2.84E-17,-71.24
+SHARE,Renal Disease,M2,Linear,Current value,"30,506",566,OK,OK,"-197,950.86","-197,967.25",Yes,32.7773,1.03E-08,7.68E-08,-30.78
+SHARE,Renal Disease,M2,Natural cubic spline,Instantaneous slope,"30,506",566,OK,OK,"-197,847.95","-197,882.51",Yes,69.1248,9.24E-17,2.40E-16,-67.12
+SHARE,Renal Disease,M2,Natural cubic spline,Current value,"30,506",566,OK,OK,"-197,847.95","-197,859.33",Yes,22.7565,1.84E-06,7.97E-06,-20.76
+SHARE,Renal Disease,M2,Quadratic,Instantaneous slope,"30,506",566,OK,OK,"-197,862.87","-197,894.72",Yes,63.7049,1.45E-15,3.58E-15,-61.70
+SHARE,Renal Disease,M2,Quadratic,Current value,"30,506",566,OK,OK,"-197,862.87","-197,871.84",Yes,17.9468,2.27E-05,9.09E-05,-15.95
+SHARE,Parkinson's,M0,Linear,Instantaneous slope,"51,481",562,OK,OK,"-317,529.78","-317,566.13",Yes,72.7043,1.51E-17,3.26E-17,-70.70
+SHARE,Parkinson's,M0,Linear,Current value,"51,481",562,OK,OK,"-317,529.78","-317,533.53",Yes,7.5082,6.14E-03,1.28E-02,-5.51
+SHARE,Parkinson's,M0,Natural cubic spline,Instantaneous slope,"51,481",562,OK,OK,"-317,447.34","-317,481.53",Yes,68.3789,1.35E-16,3.51E-16,-66.38
+SHARE,Parkinson's,M0,Natural cubic spline,Current value,"51,481",562,OK,OK,"-317,447.34","-317,452.36",Yes,10.0497,1.52E-03,2.73E-03,-8.05
+SHARE,Parkinson's,M0,Quadratic,Instantaneous slope,"51,481",562,OK,OK,"-317,472.16","-317,504.53",Yes,64.7231,8.62E-16,2.24E-15,-62.72
+SHARE,Parkinson's,M0,Quadratic,Current value,"51,481",562,OK,OK,"-317,472.16","-317,477.95",Yes,11.5701,6.70E-04,1.29E-03,-9.57
+SHARE,Parkinson's,M1,Linear,Instantaneous slope,"51,481",562,OK,OK,"-317,458.20","-317,505.94",Yes,95.4896,1.49E-22,4.07E-22,-93.49
+SHARE,Parkinson's,M1,Linear,Current value,"51,481",562,OK,OK,"-317,458.20","-317,462.83",Yes,9.2561,2.35E-03,7.18E-03,-7.26
+SHARE,Parkinson's,M1,Natural cubic spline,Instantaneous slope,"51,481",562,OK,OK,"-317,379.62","-317,425.27",Yes,91.2891,1.24E-21,3.23E-21,-89.29
+SHARE,Parkinson's,M1,Natural cubic spline,Current value,"51,481",562,OK,OK,"-317,379.62","-317,382.81",Yes,6.3727,1.16E-02,2.41E-02,-4.37
+SHARE,Parkinson's,M1,Quadratic,Instantaneous slope,"51,481",562,OK,OK,"-317,405.90","-317,449.65",Yes,87.5168,8.36E-21,2.56E-20,-85.52
+SHARE,Parkinson's,M1,Quadratic,Current value,"51,481",562,OK,OK,"-317,405.90","-317,408.46",Yes,5.1290,2.35E-02,5.10E-02,-3.13
+SHARE,Parkinson's,M2,Linear,Instantaneous slope,"49,855",547,OK,OK,"-306,122.76","-306,168.37",Yes,91.2092,1.29E-21,3.95E-21,-89.21
+SHARE,Parkinson's,M2,Linear,Current value,"49,855",547,OK,OK,"-306,122.76","-306,127.09",Yes,8.6518,3.27E-03,7.08E-03,-6.65
+SHARE,Parkinson's,M2,Natural cubic spline,Instantaneous slope,"49,855",547,OK,OK,"-306,046.58","-306,090.16",Yes,87.1449,1.01E-20,3.50E-20,-85.14
+SHARE,Parkinson's,M2,Natural cubic spline,Current value,"49,855",547,OK,OK,"-306,046.58","-306,049.49",Yes,5.8113,1.59E-02,3.45E-02,-3.81
+SHARE,Parkinson's,M2,Quadratic,Instantaneous slope,"49,855",547,OK,OK,"-306,069.16","-306,110.99",Yes,83.6576,5.88E-20,1.80E-19,-81.66
+SHARE,Parkinson's,M2,Quadratic,Current value,"49,855",547,OK,OK,"-306,069.16","-306,071.50",Yes,4.6785,3.05E-02,5.29E-02,-2.68
+SHARE,Gastric Disease,M0,Linear,Instantaneous slope,"47,715","1,884",OK,OK,"-293,539.14","-293,632.56",Yes,186.8368,1.56E-42,1.16E-41,-184.84
+SHARE,Gastric Disease,M0,Linear,Current value,"47,715","1,884",OK,OK,"-293,539.14","-293,545.57",Yes,12.8698,3.34E-04,1.02E-03,-10.87
+SHARE,Gastric Disease,M0,Natural cubic spline,Instantaneous slope,"47,715","1,884",OK,OK,"-293,457.32","-293,550.20",Yes,185.7660,2.67E-42,1.74E-41,-183.77
+SHARE,Gastric Disease,M0,Natural cubic spline,Current value,"47,715","1,884",OK,OK,"-293,457.32","-293,463.09",Yes,11.5475,6.78E-04,1.26E-03,-9.55
+SHARE,Gastric Disease,M0,Quadratic,Instantaneous slope,"47,715","1,884",OK,OK,"-293,479.30","-293,562.41",Yes,166.2254,4.94E-38,3.67E-37,-164.23
+SHARE,Gastric Disease,M0,Quadratic,Current value,"47,715","1,884",OK,OK,"-293,479.30","-293,482.24",Yes,5.8789,1.53E-02,2.75E-02,-3.88
+SHARE,Gastric Disease,M1,Linear,Instantaneous slope,"47,715","1,884",OK,OK,"-293,519.60","-293,613.95",Yes,188.7059,6.09E-43,5.28E-42,-186.71
+SHARE,Gastric Disease,M1,Linear,Current value,"47,715","1,884",OK,OK,"-293,519.60","-293,534.76",Yes,30.3174,3.67E-08,2.38E-07,-28.32
+SHARE,Gastric Disease,M1,Natural cubic spline,Instantaneous slope,"47,715","1,884",OK,OK,"-293,438.75","-293,533.12",Yes,188.7552,5.94E-43,3.86E-42,-186.76
+SHARE,Gastric Disease,M1,Natural cubic spline,Current value,"47,715","1,884",OK,OK,"-293,438.75","-293,452.40",Yes,27.3072,1.74E-07,6.94E-07,-25.31
+SHARE,Gastric Disease,M1,Quadratic,Instantaneous slope,"47,715","1,884",OK,OK,"-293,463.54","-293,546.66",Yes,166.2431,4.90E-38,4.24E-37,-164.24
+SHARE,Gastric Disease,M1,Quadratic,Current value,"47,715","1,884",OK,OK,"-293,463.54","-293,471.55",Yes,16.0252,6.25E-05,2.95E-04,-14.03
+SHARE,Gastric Disease,M2,Linear,Instantaneous slope,"46,198","1,829",OK,OK,"-282,857.79","-282,936.84",Yes,158.1056,2.93E-36,2.18E-35,-156.11
+SHARE,Gastric Disease,M2,Linear,Current value,"46,198","1,829",OK,OK,"-282,857.79","-282,872.72",Yes,29.8473,4.67E-08,2.70E-07,-27.85
+SHARE,Gastric Disease,M2,Natural cubic spline,Instantaneous slope,"46,198","1,829",OK,OK,"-282,779.10","-282,858.24",Yes,158.2798,2.69E-36,1.55E-35,-156.28
+SHARE,Gastric Disease,M2,Natural cubic spline,Current value,"46,198","1,829",OK,OK,"-282,779.10","-282,792.34",Yes,26.4792,2.66E-07,1.54E-06,-24.48
+SHARE,Gastric Disease,M2,Quadratic,Instantaneous slope,"46,198","1,829",OK,OK,"-282,801.60","-282,871.07",Yes,138.9359,4.55E-32,2.37E-31,-136.94
+SHARE,Gastric Disease,M2,Quadratic,Current value,"46,198","1,829",OK,OK,"-282,801.60","-282,809.55",Yes,15.8812,6.74E-05,2.34E-04,-13.88
+SHARE,Stroke,M0,Linear,Instantaneous slope,"49,080","2,696",OK,OK,"-292,965.01","-293,022.46",Yes,114.8901,8.32E-27,2.90E-26,-112.89
+SHARE,Stroke,M0,Linear,Current value,"49,080","2,696",OK,OK,"-292,965.01","-292,989.75",Yes,49.4838,2.00E-12,1.49E-11,-47.48
+SHARE,Stroke,M0,Natural cubic spline,Instantaneous slope,"49,080","2,696",OK,OK,"-292,891.89","-292,949.24",Yes,114.6869,9.22E-27,3.42E-26,-112.69
+SHARE,Stroke,M0,Natural cubic spline,Current value,"49,080","2,696",OK,OK,"-292,891.89","-292,917.11",Yes,50.4424,1.23E-12,7.09E-12,-48.44
+SHARE,Stroke,M0,Quadratic,Instantaneous slope,"49,080","2,696",OK,OK,"-292,916.87","-292,964.69",Yes,95.6536,1.37E-22,5.08E-22,-93.65
+SHARE,Stroke,M0,Quadratic,Current value,"49,080","2,696",OK,OK,"-292,916.87","-292,950.46",Yes,67.1939,2.46E-16,1.60E-15,-65.19
+SHARE,Stroke,M1,Linear,Instantaneous slope,"49,080","2,696",OK,OK,"-292,671.68","-292,799.63",Yes,255.9006,1.34E-57,1.40E-56,-253.90
+SHARE,Stroke,M1,Linear,Current value,"49,080","2,696",OK,OK,"-292,671.68","-292,692.92",Yes,42.4846,7.12E-11,6.17E-10,-40.48
+SHARE,Stroke,M1,Natural cubic spline,Instantaneous slope,"49,080","2,696",OK,OK,"-292,601.54","-292,734.12",Yes,265.1529,1.29E-59,1.34E-58,-263.15
+SHARE,Stroke,M1,Natural cubic spline,Current value,"49,080","2,696",OK,OK,"-292,601.54","-292,623.45",Yes,43.8207,3.60E-11,2.67E-10,-41.82
+SHARE,Stroke,M1,Quadratic,Instantaneous slope,"49,080","2,696",OK,OK,"-292,643.47","-292,760.20",Yes,233.4634,1.05E-52,1.36E-51,-231.46
+SHARE,Stroke,M1,Quadratic,Current value,"49,080","2,696",OK,OK,"-292,643.47","-292,657.30",Yes,27.6634,1.44E-07,2.39E-06,-25.66
+SHARE,Stroke,M2,Linear,Instantaneous slope,"47,556","2,630",OK,OK,"-282,032.30","-282,141.28",Yes,217.9725,2.50E-49,2.60E-48,-215.97
+SHARE,Stroke,M2,Linear,Current value,"47,556","2,630",OK,OK,"-282,032.30","-282,054.88",Yes,45.1617,1.81E-11,1.57E-10,-43.16
+SHARE,Stroke,M2,Natural cubic spline,Instantaneous slope,"47,556","2,630",OK,OK,"-281,965.47","-282,078.43",Yes,225.9191,4.63E-51,4.81E-50,-223.92
+SHARE,Stroke,M2,Natural cubic spline,Current value,"47,556","2,630",OK,OK,"-281,965.47","-281,988.26",Yes,45.5887,1.46E-11,1.45E-10,-43.59
+SHARE,Stroke,M2,Quadratic,Instantaneous slope,"47,556","2,630",OK,OK,"-282,004.08","-282,103.23",Yes,198.3067,4.89E-45,3.63E-44,-196.31
+SHARE,Stroke,M2,Quadratic,Current value,"47,556","2,630",OK,OK,"-282,004.08","-282,018.88",Yes,29.5893,5.34E-08,3.47E-07,-27.59

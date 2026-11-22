@@ -1,0 +1,23 @@
+"Supplementary Table S10. Recorded mortality and repeat eligibility for bivariate mixed-effects models
+Follow-up is counted from the first visit with valid FFI, rFFI and CI. Each row groups people by death recorded within the stated supported window. Repeat eligibility refers to eligibility for the primary bivariate analysis.
+Retention is the proportion repeat-eligible within each supported mortality group. People with no death record within a window may have a later recorded death or an unrecorded death. Blank fractions have a zero denominator. The local ELSA death cutoff is December 2012, before eligible cognitive follow-up.",,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,
+Cohort,Death window (months or local cutoff),"First paired, total","Repeat eligible, total",First paired with support,Repeat eligible with support,Deaths recorded in window,Repeat-eligible with death record,Repeat-ineligible with death record,Retention with death record,No death recorded in window,Repeat-eligible without death record,Repeat-ineligible without death record,Retention without death record,First repeat-eligible anchor,Last repeat-eligible anchor,Earliest cutoff,Latest cutoff
+CHARLS,24,20725,16880,20721,16880,383,12,371,3.1%,20338,16868,3470,82.9%,2011-06,2018-08,2020-12,2020-12
+CHARLS,48,20725,16880,19385,16721,849,271,578,31.9%,18536,16450,2086,88.7%,2011-06,2018-08,2020-12,2020-12
+CHARLS,72,20725,16880,15319,13600,"1,258",677,581,53.8%,14061,12923,1138,91.9%,2011-06,2018-08,2020-12,2020-12
+CHARLS,Local cutoff,20725,16880,20721,16880,"1,744",996,748,57.1%,18977,15884,3093,83.7%,2011-06,2018-08,2020-12,2020-12
+ELSA,24,9020,7432,0,0,0,0,0,,0,0,0,,[withheld],[withheld],2012-12,2012-12
+ELSA,48,9020,7432,0,0,0,0,0,,0,0,0,,[withheld],[withheld],2012-12,2012-12
+ELSA,72,9020,7432,0,0,0,0,0,,0,0,0,,[withheld],[withheld],2012-12,2012-12
+ELSA,Local cutoff,9020,7432,0,0,0,0,0,,0,0,0,,[withheld],[withheld],2012-12,2012-12
+HRS,24,26083,17077,26076,17077,850,0,850,0.0%,25226,17077,8149,67.7%,2004-02,2016-08,2021-05,2021-05
+HRS,48,26083,17077,23589,17077,"1,867",65,1802,3.5%,21722,17012,4710,78.3%,2004-02,2016-08,2021-05,2021-05
+HRS,72,26083,17077,22172,17076,"2,866",664,2202,23.2%,19306,16412,2894,85.0%,2004-02,2016-08,2021-05,2021-05
+HRS,Local cutoff,26083,17077,26076,17077,"6,927",3971,2956,57.3%,19149,13106,6043,68.4%,2004-02,2016-08,2021-05,2021-05
+SHARE,24,104605,54397,86719,54396,"2,251",25,2226,1.1%,84468,54371,30097,64.4%,2010-05,2020-03,2015-11,2020-04
+SHARE,48,104605,54397,85466,53852,"4,725",697,4028,14.8%,80741,53155,27586,65.8%,2010-05,2020-03,2015-11,2020-04
+SHARE,72,104605,54397,54215,34493,"4,372",1167,3205,26.7%,49843,33326,16517,66.9%,2010-05,2020-03,2015-11,2020-04
+SHARE,Local cutoff,104605,54397,95270,54397,"8,371",2734,5637,32.7%,86899,51663,35236,59.5%,2010-05,2020-03,2015-11,2020-04

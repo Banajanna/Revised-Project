@@ -1,0 +1,479 @@
+"Supplementary Table S7. One minus Kaplan–Meier survival by baseline FFI group
+One minus Kaplan–Meier survival (1−KM) uses the baseline FFI disease risk set. Without a recorded disease event, follow-up ends at the last confirmed negative assessment on or before death, when a death date is known.
+The primary cutoffs are fit ≤0.10 and frail ≥0.25. The alternatives use fit ≤0.10 and frail >0.21, or fit ≤0.08 and frail ≥0.25. Intermediate scores are classified as pre-frail.
+Five-year estimates are reported for groups with at least 10 participants still at risk. The limits are pointwise 95% confidence intervals.
+Disease events and censoring counts cover the full follow-up. The overall log-rank test uses all observed follow-up times and is repeated on the three group rows. P values below 10⁻³⁰⁰ are shown as an upper bound.",,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+Cohort,Outcome,Cutoffs,FFI group,Participants,Disease events,Right-censored,At risk at 5 years,5-year 1−KM estimate (%),Lower 95% CI (%),Upper 95% CI (%),Support,Overall log-rank P value
+CHARLS,Arthritis,Primary 0.10/0.25,Fit,"3,709",639,"3,070","2,468",12.39%,11.26%,13.61%,Supported,1.71E-70
+CHARLS,Arthritis,Primary 0.10/0.25,Pre-frail,"6,064","1,676","4,388","4,307",17.80%,16.81%,18.84%,Supported,1.71E-70
+CHARLS,Arthritis,Primary 0.10/0.25,Frail,"3,317","1,234","2,083","1,956",27.74%,26.14%,29.42%,Supported,1.71E-70
+CHARLS,Arthritis,Alternative 0.10/0.21,Fit,"3,709",639,"3,070","2,468",12.39%,11.26%,13.61%,Supported,1.29E-69
+CHARLS,Arthritis,Alternative 0.10/0.21,Pre-frail,"4,979","1,302","3,677","3,535",17.02%,15.94%,18.15%,Supported,1.29E-69
+CHARLS,Arthritis,Alternative 0.10/0.21,Frail,"4,402","1,608","2,794","2,728",26.02%,24.67%,27.43%,Supported,1.29E-69
+CHARLS,Arthritis,Alternative 0.08/0.25,Fit,"3,352",609,"2,743","2,382",12.17%,11.03%,13.43%,Supported,1.03E-70
+CHARLS,Arthritis,Alternative 0.08/0.25,Pre-frail,"6,421","1,706","4,715","4,393",17.78%,16.80%,18.80%,Supported,1.03E-70
+CHARLS,Arthritis,Alternative 0.08/0.25,Frail,"3,317","1,234","2,083","1,956",27.74%,26.14%,29.42%,Supported,1.03E-70
+CHARLS,Malignancy,Primary 0.10/0.25,Fit,"4,505",84,"4,421","3,363",1.05%,0.77%,1.43%,Supported,1.22E-04
+CHARLS,Malignancy,Primary 0.10/0.25,Pre-frail,"8,381",241,"8,140","6,994",1.29%,1.05%,1.57%,Supported,1.22E-04
+CHARLS,Malignancy,Primary 0.10/0.25,Frail,"6,264",216,"6,048","4,915",1.80%,1.48%,2.19%,Supported,1.22E-04
+CHARLS,Malignancy,Alternative 0.10/0.21,Fit,"4,505",84,"4,421","3,363",1.05%,0.77%,1.43%,Supported,1.12E-04
+CHARLS,Malignancy,Alternative 0.10/0.21,Pre-frail,"6,778",186,"6,592","5,587",1.29%,1.03%,1.61%,Supported,1.12E-04
+CHARLS,Malignancy,Alternative 0.10/0.21,Frail,"7,867",271,"7,596","6,322",1.68%,1.41%,2.02%,Supported,1.12E-04
+CHARLS,Malignancy,Alternative 0.08/0.25,Fit,"4,080",78,"4,002","3,254",0.97%,0.70%,1.36%,Supported,5.00E-05
+CHARLS,Malignancy,Alternative 0.08/0.25,Pre-frail,"8,806",247,"8,559","7,103",1.32%,1.09%,1.60%,Supported,5.00E-05
+CHARLS,Malignancy,Alternative 0.08/0.25,Frail,"6,264",216,"6,048","4,915",1.80%,1.48%,2.19%,Supported,5.00E-05
+CHARLS,Diabetes,Primary 0.10/0.25,Fit,"4,286",450,"3,836","3,109",5.07%,4.39%,5.84%,Supported,2.09E-11
+CHARLS,Diabetes,Primary 0.10/0.25,Pre-frail,"7,938",858,"7,080","6,473",4.52%,4.07%,5.03%,Supported,2.09E-11
+CHARLS,Diabetes,Primary 0.10/0.25,Frail,"5,771",821,"4,950","4,386",6.91%,6.25%,7.64%,Supported,2.09E-11
+CHARLS,Diabetes,Alternative 0.10/0.21,Fit,"4,286",450,"3,836","3,109",5.07%,4.39%,5.84%,Supported,1.26E-09
+CHARLS,Diabetes,Alternative 0.10/0.21,Pre-frail,"6,431",666,"5,765","5,185",4.48%,3.97%,5.04%,Supported,1.26E-09
+CHARLS,Diabetes,Alternative 0.10/0.21,Frail,"7,278","1,013","6,265","5,674",6.43%,5.86%,7.06%,Supported,1.26E-09
+CHARLS,Diabetes,Alternative 0.08/0.25,Fit,"3,886",427,"3,459","3,008",4.86%,4.18%,5.64%,Supported,4.78E-11
+CHARLS,Diabetes,Alternative 0.08/0.25,Pre-frail,"8,338",881,"7,457","6,574",4.63%,4.18%,5.14%,Supported,4.78E-11
+CHARLS,Diabetes,Alternative 0.08/0.25,Frail,"5,771",821,"4,950","4,386",6.91%,6.25%,7.64%,Supported,4.78E-11
+CHARLS,Gastric Disease,Primary 0.10/0.25,Fit,"3,826",589,"3,237","2,613",11.10%,10.06%,12.24%,Supported,6.03E-31
+CHARLS,Gastric Disease,Primary 0.10/0.25,Pre-frail,"6,675","1,380","5,295","4,981",13.27%,12.44%,14.15%,Supported,6.03E-31
+CHARLS,Gastric Disease,Primary 0.10/0.25,Frail,"4,444","1,189","3,255","2,939",18.40%,17.22%,19.66%,Supported,6.03E-31
+CHARLS,Gastric Disease,Alternative 0.10/0.21,Fit,"3,826",589,"3,237","2,613",11.10%,10.06%,12.24%,Supported,1.26E-30
+CHARLS,Gastric Disease,Alternative 0.10/0.21,Pre-frail,"5,446","1,072","4,374","4,055",12.66%,11.76%,13.62%,Supported,1.26E-30
+CHARLS,Gastric Disease,Alternative 0.10/0.21,Frail,"5,673","1,497","4,176","3,865",17.83%,16.80%,18.91%,Supported,1.26E-30
+CHARLS,Gastric Disease,Alternative 0.08/0.25,Fit,"3,468",560,"2,908","2,529",10.94%,9.88%,12.10%,Supported,2.15E-31
+CHARLS,Gastric Disease,Alternative 0.08/0.25,Pre-frail,"7,033","1,409","5,624","5,065",13.32%,12.50%,14.20%,Supported,2.15E-31
+CHARLS,Gastric Disease,Alternative 0.08/0.25,Frail,"4,444","1,189","3,255","2,939",18.40%,17.22%,19.66%,Supported,2.15E-31
+CHARLS,Dyslipidemia,Primary 0.10/0.25,Fit,"4,020",800,"3,220","2,751",11.66%,10.63%,12.80%,Supported,4.32E-06
+CHARLS,Dyslipidemia,Primary 0.10/0.25,Pre-frail,"7,487","1,594","5,893","5,759",11.44%,10.70%,12.22%,Supported,4.32E-06
+CHARLS,Dyslipidemia,Primary 0.10/0.25,Frail,"5,330","1,288","4,042","3,770",13.66%,12.71%,14.67%,Supported,4.32E-06
+CHARLS,Dyslipidemia,Alternative 0.10/0.21,Fit,"4,020",800,"3,220","2,751",11.66%,10.63%,12.80%,Supported,1.27E-05
+CHARLS,Dyslipidemia,Alternative 0.10/0.21,Pre-frail,"6,070","1,255","4,815","4,633",11.35%,10.54%,12.22%,Supported,1.27E-05
+CHARLS,Dyslipidemia,Alternative 0.10/0.21,Frail,"6,747","1,627","5,120","4,896",13.24%,12.41%,14.12%,Supported,1.27E-05
+CHARLS,Dyslipidemia,Alternative 0.08/0.25,Fit,"3,648",758,"2,890","2,669",11.31%,10.26%,12.46%,Supported,8.47E-06
+CHARLS,Dyslipidemia,Alternative 0.08/0.25,Pre-frail,"7,859","1,636","6,223","5,841",11.62%,10.89%,12.40%,Supported,8.47E-06
+CHARLS,Dyslipidemia,Alternative 0.08/0.25,Frail,"5,330","1,288","4,042","3,770",13.66%,12.71%,14.67%,Supported,8.47E-06
+CHARLS,Heart Disease,Primary 0.10/0.25,Fit,"4,270",445,"3,825","3,088",5.70%,4.98%,6.52%,Supported,1.10E-60
+CHARLS,Heart Disease,Primary 0.10/0.25,Pre-frail,"7,586","1,156","6,430","5,994",7.97%,7.35%,8.63%,Supported,1.10E-60
+CHARLS,Heart Disease,Primary 0.10/0.25,Frail,"5,141","1,214","3,927","3,700",13.05%,12.11%,14.07%,Supported,1.10E-60
+CHARLS,Heart Disease,Alternative 0.10/0.21,Fit,"4,270",445,"3,825","3,088",5.70%,4.98%,6.52%,Supported,4.10E-53
+CHARLS,Heart Disease,Alternative 0.10/0.21,Pre-frail,"6,163",891,"5,272","4,823",7.58%,6.92%,8.31%,Supported,4.10E-53
+CHARLS,Heart Disease,Alternative 0.10/0.21,Frail,"6,564","1,479","5,085","4,871",12.25%,11.44%,13.11%,Supported,4.10E-53
+CHARLS,Heart Disease,Alternative 0.08/0.25,Fit,"3,871",426,"3,445","2,989",5.53%,4.81%,6.35%,Supported,5.62E-61
+CHARLS,Heart Disease,Alternative 0.08/0.25,Pre-frail,"7,985","1,175","6,810","6,093",7.99%,7.38%,8.65%,Supported,5.62E-61
+CHARLS,Heart Disease,Alternative 0.08/0.25,Frail,"5,141","1,214","3,927","3,700",13.05%,12.11%,14.07%,Supported,5.62E-61
+CHARLS,Hypertension,Primary 0.10/0.25,Fit,"3,672",884,"2,788","2,457",14.17%,12.98%,15.47%,Supported,6.71E-17
+CHARLS,Hypertension,Primary 0.10/0.25,Pre-frail,"6,500","1,725","4,775","4,954",12.88%,12.05%,13.76%,Supported,6.71E-17
+CHARLS,Hypertension,Primary 0.10/0.25,Frail,"4,231","1,398","2,833","2,946",17.70%,16.52%,18.95%,Supported,6.71E-17
+CHARLS,Hypertension,Alternative 0.10/0.21,Fit,"3,672",884,"2,788","2,457",14.17%,12.98%,15.47%,Supported,7.75E-12
+CHARLS,Hypertension,Alternative 0.10/0.21,Pre-frail,"5,292","1,378","3,914","3,995",12.94%,12.02%,13.92%,Supported,7.75E-12
+CHARLS,Hypertension,Alternative 0.10/0.21,Frail,"5,439","1,745","3,694","3,905",16.53%,15.52%,17.59%,Supported,7.75E-12
+CHARLS,Hypertension,Alternative 0.08/0.25,Fit,"3,322",836,"2,486","2,380",13.73%,12.53%,15.04%,Supported,1.06E-16
+CHARLS,Hypertension,Alternative 0.08/0.25,Pre-frail,"6,850","1,773","5,077","5,031",13.13%,12.31%,14.01%,Supported,1.06E-16
+CHARLS,Hypertension,Alternative 0.08/0.25,Frail,"4,231","1,398","2,833","2,946",17.70%,16.52%,18.95%,Supported,1.06E-16
+CHARLS,Renal Disease,Primary 0.10/0.25,Fit,"4,371",298,"4,073","3,181",4.26%,3.65%,4.97%,Supported,3.57E-24
+CHARLS,Renal Disease,Primary 0.10/0.25,Pre-frail,"8,010",742,"7,268","6,451",5.08%,4.60%,5.61%,Supported,3.57E-24
+CHARLS,Renal Disease,Primary 0.10/0.25,Frail,"5,802",772,"5,030","4,355",7.78%,7.08%,8.55%,Supported,3.57E-24
+CHARLS,Renal Disease,Alternative 0.10/0.21,Fit,"4,371",298,"4,073","3,181",4.26%,3.65%,4.97%,Supported,1.42E-19
+CHARLS,Renal Disease,Alternative 0.10/0.21,Pre-frail,"6,488",584,"5,904","5,169",5.00%,4.47%,5.59%,Supported,1.42E-19
+CHARLS,Renal Disease,Alternative 0.10/0.21,Frail,"7,324",930,"6,394","5,637",7.25%,6.65%,7.91%,Supported,1.42E-19
+CHARLS,Renal Disease,Alternative 0.08/0.25,Fit,"3,963",281,"3,682","3,082",3.99%,3.39%,4.70%,Supported,1.17E-24
+CHARLS,Renal Disease,Alternative 0.08/0.25,Pre-frail,"8,418",759,"7,659","6,550",5.18%,4.70%,5.71%,Supported,1.17E-24
+CHARLS,Renal Disease,Alternative 0.08/0.25,Frail,"5,802",772,"5,030","4,355",7.78%,7.08%,8.55%,Supported,1.17E-24
+CHARLS,Liver Disease,Primary 0.10/0.25,Fit,"4,402",234,"4,168","3,230",3.13%,2.62%,3.75%,Supported,7.37E-08
+CHARLS,Liver Disease,Primary 0.10/0.25,Pre-frail,"8,131",552,"7,579","6,663",3.34%,2.96%,3.78%,Supported,7.37E-08
+CHARLS,Liver Disease,Primary 0.10/0.25,Frail,"6,017",510,"5,507","4,595",4.77%,4.22%,5.38%,Supported,7.37E-08
+CHARLS,Liver Disease,Alternative 0.10/0.21,Fit,"4,402",234,"4,168","3,230",3.13%,2.62%,3.75%,Supported,1.13E-05
+CHARLS,Liver Disease,Alternative 0.10/0.21,Pre-frail,"6,569",443,"6,126","5,308",3.43%,3.00%,3.93%,Supported,1.13E-05
+CHARLS,Liver Disease,Alternative 0.10/0.21,Frail,"7,579",619,"6,960","5,950",4.38%,3.91%,4.89%,Supported,1.13E-05
+CHARLS,Liver Disease,Alternative 0.08/0.25,Fit,"3,987",227,"3,760","3,123",3.18%,2.64%,3.81%,Supported,8.61E-08
+CHARLS,Liver Disease,Alternative 0.08/0.25,Pre-frail,"8,546",559,"7,987","6,770",3.32%,2.94%,3.75%,Supported,8.61E-08
+CHARLS,Liver Disease,Alternative 0.08/0.25,Frail,"6,017",510,"5,507","4,595",4.77%,4.22%,5.38%,Supported,8.61E-08
+CHARLS,Lung Disease,Primary 0.10/0.25,Fit,"4,345",354,"3,991","3,159",4.44%,3.82%,5.17%,Supported,2.59E-47
+CHARLS,Lung Disease,Primary 0.10/0.25,Pre-frail,"7,767",992,"6,775","6,221",6.57%,6.01%,7.17%,Supported,2.59E-47
+CHARLS,Lung Disease,Primary 0.10/0.25,Frail,"5,365","1,022","4,343","3,987",10.48%,9.64%,11.39%,Supported,2.59E-47
+CHARLS,Lung Disease,Alternative 0.10/0.21,Fit,"4,345",354,"3,991","3,159",4.44%,3.82%,5.17%,Supported,5.40E-44
+CHARLS,Lung Disease,Alternative 0.10/0.21,Pre-frail,"6,320",761,"5,559","5,013",6.28%,5.68%,6.94%,Supported,5.40E-44
+CHARLS,Lung Disease,Alternative 0.10/0.21,Frail,"6,812","1,253","5,559","5,195",9.87%,9.15%,10.65%,Supported,5.40E-44
+CHARLS,Lung Disease,Alternative 0.08/0.25,Fit,"3,938",338,"3,600","3,057",4.33%,3.70%,5.07%,Supported,1.19E-47
+CHARLS,Lung Disease,Alternative 0.08/0.25,Pre-frail,"8,174","1,008","7,166","6,323",6.58%,6.03%,7.18%,Supported,1.19E-47
+CHARLS,Lung Disease,Alternative 0.08/0.25,Frail,"5,365","1,022","4,343","3,987",10.48%,9.64%,11.39%,Supported,1.19E-47
+CHARLS,Memory Disease,Primary 0.10/0.25,Fit,"4,517",117,"4,400","3,362",0.97%,0.70%,1.33%,Supported,1.14E-77
+CHARLS,Memory Disease,Primary 0.10/0.25,Pre-frail,"8,414",444,"7,970","7,006",1.61%,1.35%,1.92%,Supported,1.14E-77
+CHARLS,Memory Disease,Primary 0.10/0.25,Frail,"6,117",707,"5,410","4,785",4.72%,4.19%,5.32%,Supported,1.14E-77
+CHARLS,Memory Disease,Alternative 0.10/0.21,Fit,"4,517",117,"4,400","3,362",0.97%,0.70%,1.33%,Supported,4.13E-64
+CHARLS,Memory Disease,Alternative 0.10/0.21,Pre-frail,"6,791",333,"6,458","5,585",1.55%,1.27%,1.90%,Supported,4.13E-64
+CHARLS,Memory Disease,Alternative 0.10/0.21,Frail,"7,740",818,"6,922","6,206",4.09%,3.65%,4.58%,Supported,4.13E-64
+CHARLS,Memory Disease,Alternative 0.08/0.25,Fit,"4,089",112,"3,977","3,252",0.95%,0.68%,1.32%,Supported,8.18E-78
+CHARLS,Memory Disease,Alternative 0.08/0.25,Pre-frail,"8,842",449,"8,393","7,116",1.61%,1.36%,1.92%,Supported,8.18E-78
+CHARLS,Memory Disease,Alternative 0.08/0.25,Frail,"6,117",707,"5,410","4,785",4.72%,4.19%,5.32%,Supported,8.18E-78
+CHARLS,Psychiatric,Primary 0.10/0.25,Fit,"4,507",65,"4,442","3,355",0.71%,0.49%,1.05%,Supported,6.96E-32
+CHARLS,Psychiatric,Primary 0.10/0.25,Pre-frail,"8,393",241,"8,152","6,992",1.29%,1.06%,1.57%,Supported,6.96E-32
+CHARLS,Psychiatric,Primary 0.10/0.25,Frail,"6,186",348,"5,838","4,835",2.67%,2.27%,3.14%,Supported,6.96E-32
+CHARLS,Psychiatric,Alternative 0.10/0.21,Fit,"4,507",65,"4,442","3,355",0.71%,0.49%,1.05%,Supported,3.42E-29
+CHARLS,Psychiatric,Alternative 0.10/0.21,Pre-frail,"6,775",176,"6,599","5,581",1.20%,0.95%,1.51%,Supported,3.42E-29
+CHARLS,Psychiatric,Alternative 0.10/0.21,Frail,"7,804",413,"7,391","6,246",2.44%,2.10%,2.84%,Supported,3.42E-29
+CHARLS,Psychiatric,Alternative 0.08/0.25,Fit,"4,079",63,"4,016","3,246",0.72%,0.48%,1.06%,Supported,8.15E-32
+CHARLS,Psychiatric,Alternative 0.08/0.25,Pre-frail,"8,821",243,"8,578","7,101",1.27%,1.04%,1.55%,Supported,8.15E-32
+CHARLS,Psychiatric,Alternative 0.08/0.25,Frail,"6,186",348,"5,838","4,835",2.67%,2.27%,3.14%,Supported,8.15E-32
+CHARLS,Stroke,Primary 0.10/0.25,Fit,"4,494",211,"4,283","3,330",2.08%,1.66%,2.60%,Supported,4.30E-34
+CHARLS,Stroke,Primary 0.10/0.25,Pre-frail,"8,334",546,"7,788","6,917",2.10%,1.79%,2.45%,Supported,4.30E-34
+CHARLS,Stroke,Primary 0.10/0.25,Frail,"6,037",663,"5,374","4,706",4.41%,3.89%,5.00%,Supported,4.30E-34
+CHARLS,Stroke,Alternative 0.10/0.21,Fit,"4,494",211,"4,283","3,330",2.08%,1.66%,2.60%,Supported,5.86E-32
+CHARLS,Stroke,Alternative 0.10/0.21,Pre-frail,"6,727",403,"6,324","5,519",2.06%,1.72%,2.45%,Supported,5.86E-32
+CHARLS,Stroke,Alternative 0.10/0.21,Frail,"7,644",806,"6,838","6,104",3.94%,3.50%,4.43%,Supported,5.86E-32
+CHARLS,Stroke,Alternative 0.08/0.25,Fit,"4,073",206,"3,867","3,222",2.08%,1.66%,2.62%,Supported,5.01E-34
+CHARLS,Stroke,Alternative 0.08/0.25,Pre-frail,"8,755",551,"8,204","7,025",2.09%,1.79%,2.44%,Supported,5.01E-34
+CHARLS,Stroke,Alternative 0.08/0.25,Frail,"6,037",663,"5,374","4,706",4.41%,3.89%,5.00%,Supported,5.01E-34
+ELSA,Angina Pectoris,Primary 0.10/0.25,Fit,"4,577",85,"4,492","3,439",0.55%,0.36%,0.82%,Supported,4.62E-17
+ELSA,Angina Pectoris,Primary 0.10/0.25,Pre-frail,"3,935",127,"3,808","2,954",1.66%,1.29%,2.15%,Supported,4.62E-17
+ELSA,Angina Pectoris,Primary 0.10/0.25,Frail,"2,324",121,"2,203","1,492",3.45%,2.72%,4.36%,Supported,4.62E-17
+ELSA,Angina Pectoris,Alternative 0.10/0.21,Fit,"4,577",85,"4,492","3,439",0.55%,0.36%,0.82%,Supported,4.39E-16
+ELSA,Angina Pectoris,Alternative 0.10/0.21,Pre-frail,"3,357",104,"3,253","2,538",1.61%,1.21%,2.13%,Supported,4.39E-16
+ELSA,Angina Pectoris,Alternative 0.10/0.21,Frail,"2,902",144,"2,758","1,908",3.14%,2.52%,3.91%,Supported,4.39E-16
+ELSA,Angina Pectoris,Alternative 0.08/0.25,Fit,"3,129",45,"3,084","2,248",0.31%,0.16%,0.60%,Supported,1.57E-17
+ELSA,Angina Pectoris,Alternative 0.08/0.25,Pre-frail,"5,383",167,"5,216","4,145",1.49%,1.19%,1.88%,Supported,1.57E-17
+ELSA,Angina Pectoris,Alternative 0.08/0.25,Frail,"2,324",121,"2,203","1,492",3.45%,2.72%,4.36%,Supported,1.57E-17
+ELSA,Arrhythmia,Primary 0.10/0.25,Fit,"4,771",333,"4,438","3,547",2.43%,2.01%,2.94%,Supported,3.58E-27
+ELSA,Arrhythmia,Primary 0.10/0.25,Pre-frail,"4,150",373,"3,777","3,153",2.94%,2.45%,3.54%,Supported,3.58E-27
+ELSA,Arrhythmia,Primary 0.10/0.25,Frail,"2,628",349,"2,279","1,752",7.21%,6.21%,8.35%,Supported,3.58E-27
+ELSA,Arrhythmia,Alternative 0.10/0.21,Fit,"4,771",333,"4,438","3,547",2.43%,2.01%,2.94%,Supported,2.80E-27
+ELSA,Arrhythmia,Alternative 0.10/0.21,Pre-frail,"3,535",301,"3,234","2,705",2.70%,2.19%,3.32%,Supported,2.80E-27
+ELSA,Arrhythmia,Alternative 0.10/0.21,Frail,"3,243",421,"2,822","2,200",6.65%,5.79%,7.64%,Supported,2.80E-27
+ELSA,Arrhythmia,Alternative 0.08/0.25,Fit,"3,323",224,"3,099","2,353",2.62%,2.11%,3.26%,Supported,2.48E-26
+ELSA,Arrhythmia,Alternative 0.08/0.25,Pre-frail,"5,598",482,"5,116","4,347",2.70%,2.29%,3.18%,Supported,2.48E-26
+ELSA,Arrhythmia,Alternative 0.08/0.25,Frail,"2,628",349,"2,279","1,752",7.21%,6.21%,8.35%,Supported,2.48E-26
+ELSA,Arthritis,Primary 0.10/0.25,Fit,"4,328",724,"3,604","3,014",8.28%,7.46%,9.19%,Supported,3.38E-35
+ELSA,Arthritis,Primary 0.10/0.25,Pre-frail,"3,195",771,"2,424","2,199",12.75%,11.58%,14.02%,Supported,3.38E-35
+ELSA,Arthritis,Primary 0.10/0.25,Frail,"1,132",335,797,656,17.84%,15.55%,20.42%,Supported,3.38E-35
+ELSA,Arthritis,Alternative 0.10/0.21,Fit,"4,328",724,"3,604","3,014",8.28%,7.46%,9.19%,Supported,2.77E-32
+ELSA,Arthritis,Alternative 0.10/0.21,Pre-frail,"2,810",675,"2,135","1,954",12.43%,11.20%,13.78%,Supported,2.77E-32
+ELSA,Arthritis,Alternative 0.10/0.21,Frail,"1,517",431,"1,086",901,17.12%,15.17%,19.28%,Supported,2.77E-32
+ELSA,Arthritis,Alternative 0.08/0.25,Fit,"3,060",476,"2,584","2,044",8.07%,7.10%,9.15%,Supported,3.75E-32
+ELSA,Arthritis,Alternative 0.08/0.25,Pre-frail,"4,463","1,019","3,444","3,169",11.62%,10.67%,12.64%,Supported,3.75E-32
+ELSA,Arthritis,Alternative 0.08/0.25,Frail,"1,132",335,797,656,17.84%,15.55%,20.42%,Supported,3.75E-32
+ELSA,Malignancy,Primary 0.10/0.25,Fit,"4,760",437,"4,323","3,518",3.13%,2.65%,3.70%,Supported,0.0025
+ELSA,Malignancy,Primary 0.10/0.25,Pre-frail,"4,145",393,"3,752","3,154",3.53%,2.99%,4.17%,Supported,0.0025
+ELSA,Malignancy,Primary 0.10/0.25,Frail,"2,681",273,"2,408","1,820",4.93%,4.11%,5.89%,Supported,0.0025
+ELSA,Malignancy,Alternative 0.10/0.21,Fit,"4,760",437,"4,323","3,518",3.13%,2.65%,3.70%,Supported,0.0104
+ELSA,Malignancy,Alternative 0.10/0.21,Pre-frail,"3,536",335,"3,201","2,708",3.40%,2.83%,4.09%,Supported,0.0104
+ELSA,Malignancy,Alternative 0.10/0.21,Frail,"3,290",331,"2,959","2,266",4.81%,4.08%,5.67%,Supported,0.0104
+ELSA,Malignancy,Alternative 0.08/0.25,Fit,"3,335",290,"3,045","2,348",3.26%,2.69%,3.96%,Supported,0.0026
+ELSA,Malignancy,Alternative 0.08/0.25,Pre-frail,"5,570",540,"5,030","4,324",3.35%,2.89%,3.88%,Supported,0.0026
+ELSA,Malignancy,Alternative 0.08/0.25,Frail,"2,681",273,"2,408","1,820",4.93%,4.11%,5.89%,Supported,0.0026
+ELSA,Cataracts,Primary 0.10/0.25,Fit,"4,753","1,038","3,715","3,430",5.99%,5.32%,6.74%,Supported,1.48E-88
+ELSA,Cataracts,Primary 0.10/0.25,Pre-frail,"3,935","1,345","2,590","2,760",11.35%,10.35%,12.44%,Supported,1.48E-88
+ELSA,Cataracts,Primary 0.10/0.25,Frail,"2,212",891,"1,321","1,321",19.67%,17.95%,21.53%,Supported,1.48E-88
+ELSA,Cataracts,Alternative 0.10/0.21,Fit,"4,753","1,038","3,715","3,430",5.99%,5.32%,6.74%,Supported,1.02E-93
+ELSA,Cataracts,Alternative 0.10/0.21,Pre-frail,"3,381","1,110","2,271","2,393",10.70%,9.66%,11.85%,Supported,1.02E-93
+ELSA,Cataracts,Alternative 0.10/0.21,Frail,"2,766","1,126","1,640","1,688",18.78%,17.27%,20.40%,Supported,1.02E-93
+ELSA,Cataracts,Alternative 0.08/0.25,Fit,"3,326",643,"2,683","2,309",5.36%,4.61%,6.24%,Supported,7.96E-82
+ELSA,Cataracts,Alternative 0.08/0.25,Pre-frail,"5,362","1,740","3,622","3,881",10.28%,9.46%,11.17%,Supported,7.96E-82
+ELSA,Cataracts,Alternative 0.08/0.25,Frail,"2,212",891,"1,321","1,321",19.67%,17.95%,21.53%,Supported,7.96E-82
+ELSA,Diabetes,Primary 0.10/0.25,Fit,"4,777",288,"4,489","3,552",2.91%,2.45%,3.46%,Supported,7.24E-18
+ELSA,Diabetes,Primary 0.10/0.25,Pre-frail,"4,136",340,"3,796","3,125",3.70%,3.14%,4.36%,Supported,7.24E-18
+ELSA,Diabetes,Primary 0.10/0.25,Frail,"2,546",277,"2,269","1,713",6.27%,5.33%,7.38%,Supported,7.24E-18
+ELSA,Diabetes,Alternative 0.10/0.21,Fit,"4,777",288,"4,489","3,552",2.91%,2.45%,3.46%,Supported,2.52E-17
+ELSA,Diabetes,Alternative 0.10/0.21,Pre-frail,"3,532",282,"3,250","2,685",3.70%,3.09%,4.41%,Supported,2.52E-17
+ELSA,Diabetes,Alternative 0.10/0.21,Frail,"3,150",335,"2,815","2,153",5.76%,4.95%,6.71%,Supported,2.52E-17
+ELSA,Diabetes,Alternative 0.08/0.25,Fit,"3,321",191,"3,130","2,360",2.86%,2.32%,3.52%,Supported,1.00E-16
+ELSA,Diabetes,Alternative 0.08/0.25,Pre-frail,"5,592",437,"5,155","4,317",3.53%,3.05%,4.07%,Supported,1.00E-16
+ELSA,Diabetes,Alternative 0.08/0.25,Frail,"2,546",277,"2,269","1,713",6.27%,5.33%,7.38%,Supported,1.00E-16
+ELSA,Myocardial Infarction,Primary 0.10/0.25,Fit,"4,913",115,"4,798","3,720",0.95%,0.71%,1.29%,Supported,6.40E-18
+ELSA,Myocardial Infarction,Primary 0.10/0.25,Pre-frail,"4,260",125,"4,135","3,299",1.25%,0.95%,1.66%,Supported,6.40E-18
+ELSA,Myocardial Infarction,Primary 0.10/0.25,Frail,"2,690",149,"2,541","1,887",2.62%,2.04%,3.37%,Supported,6.40E-18
+ELSA,Myocardial Infarction,Alternative 0.10/0.21,Fit,"4,913",115,"4,798","3,720",0.95%,0.71%,1.29%,Supported,8.01E-14
+ELSA,Myocardial Infarction,Alternative 0.10/0.21,Pre-frail,"3,629",107,"3,522","2,819",1.20%,0.88%,1.63%,Supported,8.01E-14
+ELSA,Myocardial Infarction,Alternative 0.10/0.21,Frail,"3,321",167,"3,154","2,367",2.42%,1.91%,3.05%,Supported,8.01E-14
+ELSA,Myocardial Infarction,Alternative 0.08/0.25,Fit,"3,426",71,"3,355","2,479",0.89%,0.61%,1.30%,Supported,4.63E-18
+ELSA,Myocardial Infarction,Alternative 0.08/0.25,Pre-frail,"5,747",169,"5,578","4,540",1.21%,0.95%,1.55%,Supported,4.63E-18
+ELSA,Myocardial Infarction,Alternative 0.08/0.25,Frail,"2,690",149,"2,541","1,887",2.62%,2.04%,3.37%,Supported,4.63E-18
+ELSA,Heart Failure,Primary 0.10/0.25,Fit,"4,993",[withheld],[withheld],[withheld],[withheld],[withheld],[withheld],[withheld],5.08E-22
+ELSA,Heart Failure,Primary 0.10/0.25,Pre-frail,"4,428",46,"4,382","3,445",0.19%,0.09%,0.39%,Supported,5.08E-22
+ELSA,Heart Failure,Primary 0.10/0.25,Frail,"2,915",82,"2,833","2,040",1.20%,0.85%,1.71%,Supported,5.08E-22
+ELSA,Heart Failure,Alternative 0.10/0.21,Fit,"4,993",[withheld],[withheld],[withheld],[withheld],[withheld],[withheld],[withheld],4.94E-18
+ELSA,Heart Failure,Alternative 0.10/0.21,Pre-frail,"3,762",38,"3,724","2,940",0.19%,0.08%,0.41%,Supported,4.94E-18
+ELSA,Heart Failure,Alternative 0.10/0.21,Frail,"3,581",90,"3,491","2,545",1.01%,0.71%,1.43%,Supported,4.94E-18
+ELSA,Heart Failure,Alternative 0.08/0.25,Fit,"3,473",[withheld],[withheld],[withheld],[withheld],[withheld],[withheld],[withheld],8.85E-22
+ELSA,Heart Failure,Alternative 0.08/0.25,Pre-frail,"5,948",57,"5,891","4,725",0.16%,0.08%,0.31%,Supported,8.85E-22
+ELSA,Heart Failure,Alternative 0.08/0.25,Frail,"2,915",82,"2,833","2,040",1.20%,0.85%,1.71%,Supported,8.85E-22
+ELSA,Heart Murmur,Primary 0.10/0.25,Fit,"4,884",80,"4,804","3,697",0.63%,0.43%,0.91%,Supported,3.58E-26
+ELSA,Heart Murmur,Primary 0.10/0.25,Pre-frail,"4,262",130,"4,132","3,290",1.05%,0.77%,1.43%,Supported,3.58E-26
+ELSA,Heart Murmur,Primary 0.10/0.25,Frail,"2,760",153,"2,607","1,904",2.45%,1.90%,3.15%,Supported,3.58E-26
+ELSA,Heart Murmur,Alternative 0.10/0.21,Fit,"4,884",80,"4,804","3,697",0.63%,0.43%,0.91%,Supported,2.28E-24
+ELSA,Heart Murmur,Alternative 0.10/0.21,Pre-frail,"3,624",105,"3,519","2,817",0.90%,0.63%,1.29%,Supported,2.28E-24
+ELSA,Heart Murmur,Alternative 0.10/0.21,Frail,"3,398",178,"3,220","2,377",2.34%,1.85%,2.95%,Supported,2.28E-24
+ELSA,Heart Murmur,Alternative 0.08/0.25,Fit,"3,402",38,"3,364","2,457",0.58%,0.36%,0.92%,Supported,1.97E-27
+ELSA,Heart Murmur,Alternative 0.08/0.25,Pre-frail,"5,744",172,"5,572","4,530",0.96%,0.73%,1.27%,Supported,1.97E-27
+ELSA,Heart Murmur,Alternative 0.08/0.25,Frail,"2,760",153,"2,607","1,904",2.45%,1.90%,3.15%,Supported,1.97E-27
+ELSA,Heart Disease,Primary 0.10/0.25,Fit,"2,689",254,"2,435","1,728",5.10%,4.29%,6.07%,Supported,5.31E-20
+ELSA,Heart Disease,Primary 0.10/0.25,Pre-frail,"1,587",199,"1,388","1,062",6.82%,5.62%,8.26%,Supported,5.31E-20
+ELSA,Heart Disease,Primary 0.10/0.25,Frail,790,168,622,463,12.71%,10.40%,15.47%,Supported,5.31E-20
+ELSA,Heart Disease,Alternative 0.10/0.21,Fit,"2,689",254,"2,435","1,728",5.10%,4.29%,6.07%,Supported,8.67E-20
+ELSA,Heart Disease,Alternative 0.10/0.21,Pre-frail,"1,390",164,"1,226",930,6.41%,5.18%,7.93%,Supported,8.67E-20
+ELSA,Heart Disease,Alternative 0.10/0.21,Frail,987,203,784,595,12.09%,10.06%,14.48%,Supported,8.67E-20
+ELSA,Heart Disease,Alternative 0.08/0.25,Fit,"2,051",186,"1,865","1,218",5.77%,4.77%,6.97%,Supported,3.75E-19
+ELSA,Heart Disease,Alternative 0.08/0.25,Pre-frail,"2,225",267,"1,958","1,572",5.73%,4.80%,6.84%,Supported,3.75E-19
+ELSA,Heart Disease,Alternative 0.08/0.25,Frail,790,168,622,463,12.71%,10.40%,15.47%,Supported,3.75E-19
+ELSA,Hyperlipidemia,Primary 0.10/0.25,Fit,"4,185","1,041","3,144","2,708",15.29%,14.20%,16.47%,Supported,1.52E-17
+ELSA,Hyperlipidemia,Primary 0.10/0.25,Pre-frail,"3,476","1,056","2,420","2,190",19.74%,18.40%,21.16%,Supported,1.52E-17
+ELSA,Hyperlipidemia,Primary 0.10/0.25,Frail,"2,167",690,"1,477","1,137",25.59%,23.67%,27.62%,Supported,1.52E-17
+ELSA,Hyperlipidemia,Alternative 0.10/0.21,Fit,"4,185","1,041","3,144","2,708",15.29%,14.20%,16.47%,Supported,4.08E-16
+ELSA,Hyperlipidemia,Alternative 0.10/0.21,Pre-frail,"2,967",909,"2,058","1,893",19.44%,18.00%,20.97%,Supported,4.08E-16
+ELSA,Hyperlipidemia,Alternative 0.10/0.21,Frail,"2,676",837,"1,839","1,434",24.79%,23.09%,26.60%,Supported,4.08E-16
+ELSA,Hyperlipidemia,Alternative 0.08/0.25,Fit,"2,904",670,"2,234","1,802",14.64%,13.35%,16.04%,Supported,1.80E-17
+ELSA,Hyperlipidemia,Alternative 0.08/0.25,Pre-frail,"4,757","1,427","3,330","3,096",18.93%,17.80%,20.12%,Supported,1.80E-17
+ELSA,Hyperlipidemia,Alternative 0.08/0.25,Frail,"2,167",690,"1,477","1,137",25.59%,23.67%,27.62%,Supported,1.80E-17
+ELSA,Hypertension,Primary 0.10/0.25,Fit,"3,707",674,"3,033","2,534",10.05%,9.09%,11.11%,Supported,3.24E-13
+ELSA,Hypertension,Primary 0.10/0.25,Pre-frail,"2,801",656,"2,145","1,962",12.12%,10.92%,13.45%,Supported,3.24E-13
+ELSA,Hypertension,Primary 0.10/0.25,Frail,"1,465",379,"1,086",900,16.04%,14.14%,18.17%,Supported,3.24E-13
+ELSA,Hypertension,Alternative 0.10/0.21,Fit,"3,707",674,"3,033","2,534",10.05%,9.09%,11.11%,Supported,8.33E-15
+ELSA,Hypertension,Alternative 0.10/0.21,Pre-frail,"2,435",552,"1,883","1,723",11.51%,10.26%,12.91%,Supported,8.33E-15
+ELSA,Hypertension,Alternative 0.10/0.21,Frail,"1,831",483,"1,348","1,139",16.09%,14.38%,17.98%,Supported,8.33E-15
+ELSA,Hypertension,Alternative 0.08/0.25,Fit,"2,588",427,"2,161","1,683",9.53%,8.41%,10.79%,Supported,2.04E-13
+ELSA,Hypertension,Alternative 0.08/0.25,Pre-frail,"3,920",903,"3,017","2,813",11.87%,10.86%,12.97%,Supported,2.04E-13
+ELSA,Hypertension,Alternative 0.08/0.25,Frail,"1,465",379,"1,086",900,16.04%,14.14%,18.17%,Supported,2.04E-13
+ELSA,Lung Disease,Primary 0.10/0.25,Fit,"4,924",123,"4,801","3,733",0.87%,0.63%,1.19%,Supported,1.10E-39
+ELSA,Lung Disease,Primary 0.10/0.25,Pre-frail,"4,240",191,"4,049","3,263",1.68%,1.32%,2.15%,Supported,1.10E-39
+ELSA,Lung Disease,Primary 0.10/0.25,Frail,"2,629",223,"2,406","1,798",4.18%,3.42%,5.11%,Supported,1.10E-39
+ELSA,Lung Disease,Alternative 0.10/0.21,Fit,"4,924",123,"4,801","3,733",0.87%,0.63%,1.19%,Supported,3.65E-40
+ELSA,Lung Disease,Alternative 0.10/0.21,Pre-frail,"3,613",147,"3,466","2,797",1.38%,1.03%,1.84%,Supported,3.65E-40
+ELSA,Lung Disease,Alternative 0.10/0.21,Frail,"3,256",267,"2,989","2,264",4.04%,3.37%,4.85%,Supported,3.65E-40
+ELSA,Lung Disease,Alternative 0.08/0.25,Fit,"3,431",66,"3,365","2,489",0.63%,0.40%,0.98%,Supported,3.36E-40
+ELSA,Lung Disease,Alternative 0.08/0.25,Pre-frail,"5,733",248,"5,485","4,507",1.61%,1.30%,2.00%,Supported,3.36E-40
+ELSA,Lung Disease,Alternative 0.08/0.25,Frail,"2,629",223,"2,406","1,798",4.18%,3.42%,5.11%,Supported,3.36E-40
+ELSA,Osteoporosis,Primary 0.10/0.25,Fit,"4,939",161,"4,778","3,737",1.07%,0.81%,1.42%,Supported,2.05E-61
+ELSA,Osteoporosis,Primary 0.10/0.25,Pre-frail,"4,275",321,"3,954","3,243",2.96%,2.46%,3.54%,Supported,2.05E-61
+ELSA,Osteoporosis,Primary 0.10/0.25,Frail,"2,607",320,"2,287","1,744",5.83%,4.93%,6.89%,Supported,2.05E-61
+ELSA,Osteoporosis,Alternative 0.10/0.21,Fit,"4,939",161,"4,778","3,737",1.07%,0.81%,1.42%,Supported,3.39E-60
+ELSA,Osteoporosis,Alternative 0.10/0.21,Pre-frail,"3,634",257,"3,377","2,780",2.55%,2.06%,3.15%,Supported,3.39E-60
+ELSA,Osteoporosis,Alternative 0.10/0.21,Frail,"3,248",384,"2,864","2,207",5.73%,4.93%,6.66%,Supported,3.39E-60
+ELSA,Osteoporosis,Alternative 0.08/0.25,Fit,"3,446",85,"3,361","2,493",0.97%,0.68%,1.39%,Supported,6.47E-60
+ELSA,Osteoporosis,Alternative 0.08/0.25,Pre-frail,"5,768",397,"5,371","4,487",2.52%,2.13%,2.98%,Supported,6.47E-60
+ELSA,Osteoporosis,Alternative 0.08/0.25,Frail,"2,607",320,"2,287","1,744",5.83%,4.93%,6.89%,Supported,6.47E-60
+ELSA,Parkinson's,Primary 0.10/0.25,Fit,"4,992",43,"4,949","3,799",0.33%,0.20%,0.55%,Supported,0.5179
+ELSA,Parkinson's,Primary 0.10/0.25,Pre-frail,"4,424",47,"4,377","3,434",0.41%,0.25%,0.67%,Supported,0.5179
+ELSA,Parkinson's,Primary 0.10/0.25,Frail,"2,921",29,"2,892","2,046",0.50%,0.29%,0.86%,Supported,0.5179
+ELSA,Parkinson's,Alternative 0.10/0.21,Fit,"4,992",43,"4,949","3,799",0.33%,0.20%,0.55%,Supported,0.5703
+ELSA,Parkinson's,Alternative 0.10/0.21,Pre-frail,"3,760",43,"3,717","2,934",0.36%,0.20%,0.63%,Supported,0.5703
+ELSA,Parkinson's,Alternative 0.10/0.21,Frail,"3,585",33,"3,552","2,546",0.54%,0.34%,0.88%,Supported,0.5703
+ELSA,Parkinson's,Alternative 0.08/0.25,Fit,"3,472",33,"3,439","2,521",0.38%,0.22%,0.67%,Supported,0.5661
+ELSA,Parkinson's,Alternative 0.08/0.25,Pre-frail,"5,944",57,"5,887","4,712",0.36%,0.23%,0.57%,Supported,0.5661
+ELSA,Parkinson's,Alternative 0.08/0.25,Frail,"2,921",29,"2,892","2,046",0.50%,0.29%,0.86%,Supported,0.5661
+ELSA,Psychiatric,Primary 0.10/0.25,Fit,"4,685",143,"4,542","3,545",1.80%,1.44%,2.25%,Supported,4.98E-08
+ELSA,Psychiatric,Primary 0.10/0.25,Pre-frail,"4,067",189,"3,878","3,104",2.56%,2.10%,3.13%,Supported,4.98E-08
+ELSA,Psychiatric,Primary 0.10/0.25,Frail,"2,562",137,"2,425","1,767",2.87%,2.25%,3.67%,Supported,4.98E-08
+ELSA,Psychiatric,Alternative 0.10/0.21,Fit,"4,685",143,"4,542","3,545",1.80%,1.44%,2.25%,Supported,2.25E-07
+ELSA,Psychiatric,Alternative 0.10/0.21,Pre-frail,"3,453",162,"3,291","2,648",2.62%,2.11%,3.24%,Supported,2.25E-07
+ELSA,Psychiatric,Alternative 0.10/0.21,Frail,"3,176",164,"3,012","2,223",2.75%,2.20%,3.44%,Supported,2.25E-07
+ELSA,Psychiatric,Alternative 0.08/0.25,Fit,"3,265",89,"3,176","2,368",1.82%,1.39%,2.38%,Supported,1.26E-07
+ELSA,Psychiatric,Alternative 0.08/0.25,Pre-frail,"5,487",243,"5,244","4,281",2.35%,1.96%,2.81%,Supported,1.26E-07
+ELSA,Psychiatric,Alternative 0.08/0.25,Frail,"2,562",137,"2,425","1,767",2.87%,2.25%,3.67%,Supported,1.26E-07
+ELSA,Stroke,Primary 0.10/0.25,Fit,"4,958",122,"4,836","3,758",0.90%,0.66%,1.22%,Supported,2.06E-34
+ELSA,Stroke,Primary 0.10/0.25,Pre-frail,"4,336",212,"4,124","3,337",1.79%,1.41%,2.26%,Supported,2.06E-34
+ELSA,Stroke,Primary 0.10/0.25,Frail,"2,728",218,"2,510","1,868",4.12%,3.38%,5.02%,Supported,2.06E-34
+ELSA,Stroke,Alternative 0.10/0.21,Fit,"4,958",122,"4,836","3,758",0.90%,0.66%,1.22%,Supported,4.44E-33
+ELSA,Stroke,Alternative 0.10/0.21,Pre-frail,"3,693",172,"3,521","2,859",1.56%,1.19%,2.05%,Supported,4.44E-33
+ELSA,Stroke,Alternative 0.10/0.21,Frail,"3,371",258,"3,113","2,346",3.92%,3.27%,4.69%,Supported,4.44E-33
+ELSA,Stroke,Alternative 0.08/0.25,Fit,"3,452",71,"3,381","2,501",0.78%,0.52%,1.17%,Supported,2.80E-33
+ELSA,Stroke,Alternative 0.08/0.25,Pre-frail,"5,842",263,"5,579","4,594",1.62%,1.31%,2.00%,Supported,2.80E-33
+ELSA,Stroke,Alternative 0.08/0.25,Frail,"2,728",218,"2,510","1,868",4.12%,3.38%,5.02%,Supported,2.80E-33
+HRS,Alzheimer's,Primary 0.10/0.25,Fit,"3,074",[withheld],[withheld],[withheld],[withheld],[withheld],[withheld],[withheld],2.35E-12
+HRS,Alzheimer's,Primary 0.10/0.25,Pre-frail,"4,100",27,"4,073","2,485",0.45%,0.26%,0.76%,Supported,2.35E-12
+HRS,Alzheimer's,Primary 0.10/0.25,Frail,"3,079",51,"3,028","1,671",0.83%,0.53%,1.31%,Supported,2.35E-12
+HRS,Alzheimer's,Alternative 0.10/0.21,Fit,"3,074",[withheld],[withheld],[withheld],[withheld],[withheld],[withheld],[withheld],6.93E-12
+HRS,Alzheimer's,Alternative 0.10/0.21,Pre-frail,"3,593",22,"3,571","2,198",0.45%,0.25%,0.79%,Supported,6.93E-12
+HRS,Alzheimer's,Alternative 0.10/0.21,Frail,"3,586",56,"3,530","1,958",0.77%,0.50%,1.19%,Supported,6.93E-12
+HRS,Alzheimer's,Alternative 0.08/0.25,Fit,"2,673",[withheld],[withheld],[withheld],[withheld],[withheld],[withheld],[withheld],3.14E-12
+HRS,Alzheimer's,Alternative 0.08/0.25,Pre-frail,"4,501",27,"4,474","2,526",0.43%,0.25%,0.72%,Supported,3.14E-12
+HRS,Alzheimer's,Alternative 0.08/0.25,Frail,"3,079",51,"3,028","1,671",0.83%,0.53%,1.31%,Supported,3.14E-12
+HRS,Arthritis,Primary 0.10/0.25,Fit,"4,469","1,119","3,350","2,753",13.19%,12.13%,14.32%,Supported,4.72E-57
+HRS,Arthritis,Primary 0.10/0.25,Pre-frail,"5,683","1,813","3,870","3,550",18.16%,17.11%,19.26%,Supported,4.72E-57
+HRS,Arthritis,Primary 0.10/0.25,Frail,"2,136",843,"1,293","1,078",28.38%,26.34%,30.53%,Supported,4.72E-57
+HRS,Arthritis,Alternative 0.10/0.21,Fit,"4,469","1,119","3,350","2,753",13.19%,12.13%,14.32%,Supported,1.44E-66
+HRS,Arthritis,Alternative 0.10/0.21,Pre-frail,"5,048","1,552","3,496","3,193",17.40%,16.31%,18.56%,Supported,1.44E-66
+HRS,Arthritis,Alternative 0.10/0.21,Frail,"2,771","1,104","1,667","1,435",27.41%,25.64%,29.28%,Supported,1.44E-66
+HRS,Arthritis,Alternative 0.08/0.25,Fit,"4,040","1,052","2,988","2,636",12.93%,11.85%,14.10%,Supported,5.25E-57
+HRS,Arthritis,Alternative 0.08/0.25,Pre-frail,"6,112","1,880","4,232","3,667",18.09%,17.07%,19.17%,Supported,5.25E-57
+HRS,Arthritis,Alternative 0.08/0.25,Frail,"2,136",843,"1,293","1,078",28.38%,26.34%,30.53%,Supported,5.25E-57
+HRS,Malignancy,Primary 0.10/0.25,Fit,"5,394",506,"4,888","3,674",4.11%,3.57%,4.73%,Supported,0.0208
+HRS,Malignancy,Primary 0.10/0.25,Pre-frail,"9,068",945,"8,123","6,696",4.91%,4.45%,5.41%,Supported,0.0208
+HRS,Malignancy,Primary 0.10/0.25,Frail,"6,945",683,"6,262","4,633",5.52%,4.96%,6.14%,Supported,0.0208
+HRS,Malignancy,Alternative 0.10/0.21,Fit,"5,394",506,"4,888","3,674",4.11%,3.57%,4.73%,Supported,0.0051
+HRS,Malignancy,Alternative 0.10/0.21,Pre-frail,"7,710",786,"6,924","5,708",4.89%,4.40%,5.43%,Supported,0.0051
+HRS,Malignancy,Alternative 0.10/0.21,Frail,"8,303",842,"7,461","5,621",5.44%,4.93%,6.00%,Supported,0.0051
+HRS,Malignancy,Alternative 0.08/0.25,Fit,"4,833",452,"4,381","3,480",3.91%,3.36%,4.54%,Supported,0.0024
+HRS,Malignancy,Alternative 0.08/0.25,Pre-frail,"9,629",999,"8,630","6,890",4.98%,4.53%,5.47%,Supported,0.0024
+HRS,Malignancy,Alternative 0.08/0.25,Frail,"6,945",683,"6,262","4,633",5.52%,4.96%,6.14%,Supported,0.0024
+HRS,Dementia,Primary 0.10/0.25,Fit,"3,072",19,"3,053","1,607",0.38%,0.19%,0.76%,Supported,6.29E-32
+HRS,Dementia,Primary 0.10/0.25,Pre-frail,"4,089",65,"4,024","2,468",1.10%,0.79%,1.53%,Supported,6.29E-32
+HRS,Dementia,Primary 0.10/0.25,Frail,"2,999",142,"2,857","1,611",3.34%,2.66%,4.18%,Supported,6.29E-32
+HRS,Dementia,Alternative 0.10/0.21,Fit,"3,072",19,"3,053","1,607",0.38%,0.19%,0.76%,Supported,9.07E-31
+HRS,Dementia,Alternative 0.10/0.21,Pre-frail,"3,584",51,"3,533","2,185",1.05%,0.73%,1.52%,Supported,9.07E-31
+HRS,Dementia,Alternative 0.10/0.21,Frail,"3,504",156,"3,348","1,894",3.06%,2.46%,3.80%,Supported,9.07E-31
+HRS,Dementia,Alternative 0.08/0.25,Fit,"2,672",16,"2,656","1,566",0.34%,0.16%,0.73%,Supported,3.40E-32
+HRS,Dementia,Alternative 0.08/0.25,Pre-frail,"4,489",68,"4,421","2,509",1.08%,0.78%,1.51%,Supported,3.40E-32
+HRS,Dementia,Alternative 0.08/0.25,Frail,"2,999",142,"2,857","1,611",3.34%,2.66%,4.18%,Supported,3.40E-32
+HRS,Diabetes,Primary 0.10/0.25,Fit,"5,108",665,"4,443","3,413",7.42%,6.67%,8.25%,Supported,8.71E-08
+HRS,Diabetes,Primary 0.10/0.25,Pre-frail,"8,477","1,199","7,278","6,219",7.09%,6.53%,7.70%,Supported,8.71E-08
+HRS,Diabetes,Primary 0.10/0.25,Frail,"5,799",879,"4,920","3,761",9.28%,8.50%,10.13%,Supported,8.71E-08
+HRS,Diabetes,Alternative 0.10/0.21,Fit,"5,108",665,"4,443","3,413",7.42%,6.67%,8.25%,Supported,3.95E-07
+HRS,Diabetes,Alternative 0.10/0.21,Pre-frail,"7,239","1,013","6,226","5,330",6.79%,6.19%,7.43%,Supported,3.95E-07
+HRS,Diabetes,Alternative 0.10/0.21,Frail,"7,037","1,065","5,972","4,650",9.20%,8.50%,9.97%,Supported,3.95E-07
+HRS,Diabetes,Alternative 0.08/0.25,Fit,"4,565",613,"3,952","3,227",7.12%,6.36%,7.97%,Supported,6.28E-08
+HRS,Diabetes,Alternative 0.08/0.25,Pre-frail,"9,020","1,251","7,769","6,405",7.26%,6.71%,7.86%,Supported,6.28E-08
+HRS,Diabetes,Alternative 0.08/0.25,Frail,"5,799",879,"4,920","3,761",9.28%,8.50%,10.13%,Supported,6.28E-08
+HRS,Heart Disease,Primary 0.10/0.25,Fit,"5,263",578,"4,685","3,544",4.69%,4.10%,5.36%,Supported,4.11E-83
+HRS,Heart Disease,Primary 0.10/0.25,Pre-frail,"8,687","1,391","7,296","6,320",6.63%,6.09%,7.21%,Supported,4.11E-83
+HRS,Heart Disease,Primary 0.10/0.25,Frail,"5,736","1,301","4,435","3,654",12.70%,11.80%,13.67%,Supported,4.11E-83
+HRS,Heart Disease,Alternative 0.10/0.21,Fit,"5,263",578,"4,685","3,544",4.69%,4.10%,5.36%,Supported,8.46E-86
+HRS,Heart Disease,Alternative 0.10/0.21,Pre-frail,"7,421","1,119","6,302","5,425",6.19%,5.63%,6.80%,Supported,8.46E-86
+HRS,Heart Disease,Alternative 0.10/0.21,Frail,"7,002","1,573","5,429","4,549",12.06%,11.26%,12.91%,Supported,8.46E-86
+HRS,Heart Disease,Alternative 0.08/0.25,Fit,"4,716",521,"4,195","3,367",4.42%,3.83%,5.11%,Supported,3.55E-85
+HRS,Heart Disease,Alternative 0.08/0.25,Pre-frail,"9,234","1,448","7,786","6,497",6.69%,6.16%,7.26%,Supported,3.55E-85
+HRS,Heart Disease,Alternative 0.08/0.25,Frail,"5,736","1,301","4,435","3,654",12.70%,11.80%,13.67%,Supported,3.55E-85
+HRS,Lung Disease,Primary 0.10/0.25,Fit,"5,683",156,"5,527","4,000",1.04%,0.79%,1.38%,Supported,2.59E-97
+HRS,Lung Disease,Primary 0.10/0.25,Pre-frail,"9,672",668,"9,004","7,294",2.98%,2.64%,3.37%,Supported,2.59E-97
+HRS,Lung Disease,Primary 0.10/0.25,Frail,"6,816",780,"6,036","4,531",6.79%,6.16%,7.47%,Supported,2.59E-97
+HRS,Lung Disease,Alternative 0.10/0.21,Fit,"5,683",156,"5,527","4,000",1.04%,0.79%,1.38%,Supported,9.51E-92
+HRS,Lung Disease,Alternative 0.10/0.21,Pre-frail,"8,232",542,"7,690","6,225",2.72%,2.37%,3.13%,Supported,9.51E-92
+HRS,Lung Disease,Alternative 0.10/0.21,Frail,"8,256",906,"7,350","5,600",6.37%,5.82%,6.97%,Supported,9.51E-92
+HRS,Lung Disease,Alternative 0.08/0.25,Fit,"5,086",137,"4,949","3,773",0.97%,0.72%,1.32%,Supported,7.92E-98
+HRS,Lung Disease,Alternative 0.08/0.25,Pre-frail,"10,269",687,"9,582","7,521",2.94%,2.61%,3.31%,Supported,7.92E-98
+HRS,Lung Disease,Alternative 0.08/0.25,Frail,"6,816",780,"6,036","4,531",6.79%,6.16%,7.47%,Supported,7.92E-98
+HRS,Psychiatric,Primary 0.10/0.25,Fit,"5,319",274,"5,045","3,750",2.69%,2.25%,3.21%,Supported,7.85E-92
+HRS,Psychiatric,Primary 0.10/0.25,Pre-frail,"8,943",719,"8,224","6,678",4.29%,3.87%,4.76%,Supported,7.85E-92
+HRS,Psychiatric,Primary 0.10/0.25,Frail,"5,919",854,"5,065","3,806",9.43%,8.65%,10.28%,Supported,7.85E-92
+HRS,Psychiatric,Alternative 0.10/0.21,Fit,"5,319",274,"5,045","3,750",2.69%,2.25%,3.21%,Supported,5.11E-79
+HRS,Psychiatric,Alternative 0.10/0.21,Pre-frail,"7,611",593,"7,018","5,699",4.08%,3.63%,4.58%,Supported,5.11E-79
+HRS,Psychiatric,Alternative 0.10/0.21,Frail,"7,251",980,"6,271","4,785",8.68%,8.01%,9.41%,Supported,5.11E-79
+HRS,Psychiatric,Alternative 0.08/0.25,Fit,"4,772",257,"4,515","3,535",2.65%,2.20%,3.19%,Supported,4.20E-91
+HRS,Psychiatric,Alternative 0.08/0.25,Pre-frail,"9,490",736,"8,754","6,893",4.25%,3.83%,4.71%,Supported,4.20E-91
+HRS,Psychiatric,Alternative 0.08/0.25,Frail,"5,919",854,"5,065","3,806",9.43%,8.65%,10.28%,Supported,4.20E-91
+HRS,Stroke,Primary 0.10/0.25,Fit,"5,694",190,"5,504","3,990",1.38%,1.08%,1.76%,Supported,7.03E-86
+HRS,Stroke,Primary 0.10/0.25,Pre-frail,"9,734",636,"9,098","7,338",2.77%,2.44%,3.15%,Supported,7.03E-86
+HRS,Stroke,Primary 0.10/0.25,Frail,"7,150",792,"6,358","4,756",6.14%,5.56%,6.79%,Supported,7.03E-86
+HRS,Stroke,Alternative 0.10/0.21,Fit,"5,694",190,"5,504","3,990",1.38%,1.08%,1.76%,Supported,7.46E-77
+HRS,Stroke,Alternative 0.10/0.21,Pre-frail,"8,253",522,"7,731","6,242",2.72%,2.36%,3.12%,Supported,7.46E-77
+HRS,Stroke,Alternative 0.10/0.21,Frail,"8,631",906,"7,725","5,852",5.60%,5.09%,6.15%,Supported,7.46E-77
+HRS,Stroke,Alternative 0.08/0.25,Fit,"5,094",164,"4,930","3,766",1.31%,1.01%,1.70%,Supported,1.40E-87
+HRS,Stroke,Alternative 0.08/0.25,Pre-frail,"10,334",662,"9,672","7,562",2.75%,2.43%,3.12%,Supported,1.40E-87
+HRS,Stroke,Alternative 0.08/0.25,Frail,"7,150",792,"6,358","4,756",6.14%,5.56%,6.79%,Supported,1.40E-87
+SHARE,Psychiatric,Primary 0.10/0.25,Fit,"16,760",726,"16,034","8,619",3.60%,3.28%,3.94%,Supported,1.46E-291
+SHARE,Psychiatric,Primary 0.10/0.25,Pre-frail,"26,541","2,038","24,503","12,498",6.54%,6.20%,6.90%,Supported,1.46E-291
+SHARE,Psychiatric,Primary 0.10/0.25,Frail,"10,794","1,680","9,114","4,117",14.97%,14.17%,15.81%,Supported,1.46E-291
+SHARE,Psychiatric,Alternative 0.10/0.21,Fit,"16,760",726,"16,034","8,619",3.60%,3.28%,3.94%,Supported,8.72E-271
+SHARE,Psychiatric,Alternative 0.10/0.21,Pre-frail,"23,045","1,662","21,383","10,920",6.07%,5.72%,6.45%,Supported,8.72E-271
+SHARE,Psychiatric,Alternative 0.10/0.21,Frail,"14,290","2,056","12,234","5,695",13.62%,12.96%,14.32%,Supported,8.72E-271
+SHARE,Psychiatric,Alternative 0.08/0.25,Fit,"16,760",726,"16,034","8,619",3.60%,3.28%,3.94%,Supported,1.46E-291
+SHARE,Psychiatric,Alternative 0.08/0.25,Pre-frail,"26,541","2,038","24,503","12,498",6.54%,6.20%,6.90%,Supported,1.46E-291
+SHARE,Psychiatric,Alternative 0.08/0.25,Frail,"10,794","1,680","9,114","4,117",14.97%,14.17%,15.81%,Supported,1.46E-291
+SHARE,Arthritis,Primary 0.10/0.25,Fit,"23,364","4,645","18,719","13,250",10.26%,9.83%,10.70%,Supported,<1E−300
+SHARE,Arthritis,Primary 0.10/0.25,Pre-frail,"32,280","9,259","23,021","15,798",18.96%,18.48%,19.45%,Supported,<1E−300
+SHARE,Arthritis,Primary 0.10/0.25,Frail,"9,624","3,952","5,672","3,272",36.10%,34.99%,37.24%,Supported,<1E−300
+SHARE,Arthritis,Alternative 0.10/0.21,Fit,"23,364","4,645","18,719","13,250",10.26%,9.83%,10.70%,Supported,<1E−300
+SHARE,Arthritis,Alternative 0.10/0.21,Pre-frail,"28,623","7,905","20,718","14,214",18.00%,17.51%,18.51%,Supported,<1E−300
+SHARE,Arthritis,Alternative 0.10/0.21,Frail,"13,281","5,306","7,975","4,856",33.36%,32.44%,34.30%,Supported,<1E−300
+SHARE,Arthritis,Alternative 0.08/0.25,Fit,"23,364","4,645","18,719","13,250",10.26%,9.83%,10.70%,Supported,<1E−300
+SHARE,Arthritis,Alternative 0.08/0.25,Pre-frail,"32,280","9,259","23,021","15,798",18.96%,18.48%,19.45%,Supported,<1E−300
+SHARE,Arthritis,Alternative 0.08/0.25,Frail,"9,624","3,952","5,672","3,272",36.10%,34.99%,37.24%,Supported,<1E−300
+SHARE,Malignancy,Primary 0.10/0.25,Fit,"24,747","1,759","22,988","14,846",3.19%,2.96%,3.45%,Supported,9.61E-19
+SHARE,Malignancy,Primary 0.10/0.25,Pre-frail,"37,566","2,706","34,860","20,949",4.03%,3.81%,4.26%,Supported,9.61E-19
+SHARE,Malignancy,Primary 0.10/0.25,Frail,"16,000","1,232","14,768","7,459",5.56%,5.15%,6.00%,Supported,9.61E-19
+SHARE,Malignancy,Alternative 0.10/0.21,Fit,"24,747","1,759","22,988","14,846",3.19%,2.96%,3.45%,Supported,1.51E-16
+SHARE,Malignancy,Alternative 0.10/0.21,Pre-frail,"32,613","2,340","30,273","18,301",3.93%,3.70%,4.18%,Supported,1.51E-16
+SHARE,Malignancy,Alternative 0.10/0.21,Frail,"20,953","1,598","19,355","10,107",5.34%,5.00%,5.71%,Supported,1.51E-16
+SHARE,Malignancy,Alternative 0.08/0.25,Fit,"24,747","1,759","22,988","14,846",3.19%,2.96%,3.45%,Supported,9.61E-19
+SHARE,Malignancy,Alternative 0.08/0.25,Pre-frail,"37,566","2,706","34,860","20,949",4.03%,3.81%,4.26%,Supported,9.61E-19
+SHARE,Malignancy,Alternative 0.08/0.25,Frail,"16,000","1,232","14,768","7,459",5.56%,5.15%,6.00%,Supported,9.61E-19
+SHARE,Cataracts,Primary 0.10/0.25,Fit,"24,910","1,950","22,960","14,926",2.97%,2.74%,3.21%,Supported,<1E−300
+SHARE,Cataracts,Primary 0.10/0.25,Pre-frail,"37,064","4,729","32,335","20,153",6.66%,6.38%,6.95%,Supported,<1E−300
+SHARE,Cataracts,Primary 0.10/0.25,Frail,"14,416","2,769","11,647","6,373",14.52%,13.86%,15.22%,Supported,<1E−300
+SHARE,Cataracts,Alternative 0.10/0.21,Fit,"24,910","1,950","22,960","14,926",2.97%,2.74%,3.21%,Supported,<1E−300
+SHARE,Cataracts,Alternative 0.10/0.21,Pre-frail,"32,308","3,927","28,381","17,701",6.17%,5.88%,6.48%,Supported,<1E−300
+SHARE,Cataracts,Alternative 0.10/0.21,Frail,"19,172","3,571","15,601","8,825",13.35%,12.80%,13.93%,Supported,<1E−300
+SHARE,Cataracts,Alternative 0.08/0.25,Fit,"24,910","1,950","22,960","14,926",2.97%,2.74%,3.21%,Supported,<1E−300
+SHARE,Cataracts,Alternative 0.08/0.25,Pre-frail,"37,064","4,729","32,335","20,153",6.66%,6.38%,6.95%,Supported,<1E−300
+SHARE,Cataracts,Alternative 0.08/0.25,Frail,"14,416","2,769","11,647","6,373",14.52%,13.86%,15.22%,Supported,<1E−300
+SHARE,Diabetes,Primary 0.10/0.25,Fit,"23,927","1,866","22,061","14,340",3.97%,3.70%,4.26%,Supported,6.95E-127
+SHARE,Diabetes,Primary 0.10/0.25,Pre-frail,"35,997","3,167","32,830","19,919",5.49%,5.23%,5.77%,Supported,6.95E-127
+SHARE,Diabetes,Primary 0.10/0.25,Frail,"14,107","1,798","12,309","6,398",10.22%,9.64%,10.83%,Supported,6.95E-127
+SHARE,Diabetes,Alternative 0.10/0.21,Fit,"23,927","1,866","22,061","14,340",3.97%,3.70%,4.26%,Supported,4.50E-125
+SHARE,Diabetes,Alternative 0.10/0.21,Pre-frail,"31,350","2,651","28,699","17,480",5.20%,4.92%,5.48%,Supported,4.50E-125
+SHARE,Diabetes,Alternative 0.10/0.21,Frail,"18,754","2,314","16,440","8,837",9.52%,9.04%,10.03%,Supported,4.50E-125
+SHARE,Diabetes,Alternative 0.08/0.25,Fit,"23,927","1,866","22,061","14,340",3.97%,3.70%,4.26%,Supported,6.95E-127
+SHARE,Diabetes,Alternative 0.08/0.25,Pre-frail,"35,997","3,167","32,830","19,919",5.49%,5.23%,5.77%,Supported,6.95E-127
+SHARE,Diabetes,Alternative 0.08/0.25,Frail,"14,107","1,798","12,309","6,398",10.22%,9.64%,10.83%,Supported,6.95E-127
+SHARE,Heart Disease,Primary 0.10/0.25,Fit,"24,115","2,306","21,809","14,333",4.26%,3.98%,4.56%,Supported,<1E−300
+SHARE,Heart Disease,Primary 0.10/0.25,Pre-frail,"35,803","4,416","31,387","19,500",7.33%,7.03%,7.64%,Supported,<1E−300
+SHARE,Heart Disease,Primary 0.10/0.25,Frail,"13,237","2,746","10,491","5,791",16.34%,15.61%,17.10%,Supported,<1E−300
+SHARE,Heart Disease,Alternative 0.10/0.21,Fit,"24,115","2,306","21,809","14,333",4.26%,3.98%,4.56%,Supported,<1E−300
+SHARE,Heart Disease,Alternative 0.10/0.21,Pre-frail,"31,255","3,671","27,584","17,177",6.92%,6.60%,7.24%,Supported,<1E−300
+SHARE,Heart Disease,Alternative 0.10/0.21,Frail,"17,785","3,491","14,294","8,114",14.72%,14.12%,15.35%,Supported,<1E−300
+SHARE,Heart Disease,Alternative 0.08/0.25,Fit,"24,115","2,306","21,809","14,333",4.26%,3.98%,4.56%,Supported,<1E−300
+SHARE,Heart Disease,Alternative 0.08/0.25,Pre-frail,"35,803","4,416","31,387","19,500",7.33%,7.03%,7.64%,Supported,<1E−300
+SHARE,Heart Disease,Alternative 0.08/0.25,Frail,"13,237","2,746","10,491","5,791",16.34%,15.61%,17.10%,Supported,<1E−300
+SHARE,Hyperlipidemia,Primary 0.10/0.25,Fit,"21,154","4,116","17,038","11,815",11.92%,11.44%,12.42%,Supported,7.84E-151
+SHARE,Hyperlipidemia,Primary 0.10/0.25,Pre-frail,"31,144","7,145","23,999","15,812",16.04%,15.59%,16.51%,Supported,7.84E-151
+SHARE,Hyperlipidemia,Primary 0.10/0.25,Frail,"12,108","3,256","8,852","4,760",23.74%,22.85%,24.65%,Supported,7.84E-151
+SHARE,Hyperlipidemia,Alternative 0.10/0.21,Fit,"21,154","4,116","17,038","11,815",11.92%,11.44%,12.42%,Supported,4.00E-155
+SHARE,Hyperlipidemia,Alternative 0.10/0.21,Pre-frail,"27,241","6,118","21,123","14,000",15.45%,14.98%,15.95%,Supported,4.00E-155
+SHARE,Hyperlipidemia,Alternative 0.10/0.21,Frail,"16,011","4,283","11,728","6,572",22.84%,22.08%,23.61%,Supported,4.00E-155
+SHARE,Hyperlipidemia,Alternative 0.08/0.25,Fit,"21,154","4,116","17,038","11,815",11.92%,11.44%,12.42%,Supported,7.84E-151
+SHARE,Hyperlipidemia,Alternative 0.08/0.25,Pre-frail,"31,144","7,145","23,999","15,812",16.04%,15.59%,16.51%,Supported,7.84E-151
+SHARE,Hyperlipidemia,Alternative 0.08/0.25,Frail,"12,108","3,256","8,852","4,760",23.74%,22.85%,24.65%,Supported,7.84E-151
+SHARE,Hypertension,Primary 0.10/0.25,Fit,"18,519","5,230","13,289","10,145",16.50%,15.91%,17.11%,Supported,1.69E-179
+SHARE,Hypertension,Primary 0.10/0.25,Pre-frail,"26,157","7,896","18,261","13,003",20.35%,19.80%,20.90%,Supported,1.69E-179
+SHARE,Hypertension,Primary 0.10/0.25,Frail,"8,440","3,241","5,199","3,228",31.59%,30.45%,32.76%,Supported,1.69E-179
+SHARE,Hypertension,Alternative 0.10/0.21,Fit,"18,519","5,230","13,289","10,145",16.50%,15.91%,17.11%,Supported,5.24E-176
+SHARE,Hypertension,Alternative 0.10/0.21,Pre-frail,"23,126","6,836","16,290","11,640",19.60%,19.03%,20.18%,Supported,5.24E-176
+SHARE,Hypertension,Alternative 0.10/0.21,Frail,"11,471","4,301","7,170","4,591",30.11%,29.15%,31.10%,Supported,5.24E-176
+SHARE,Hypertension,Alternative 0.08/0.25,Fit,"18,519","5,230","13,289","10,145",16.50%,15.91%,17.11%,Supported,1.69E-179
+SHARE,Hypertension,Alternative 0.08/0.25,Pre-frail,"26,157","7,896","18,261","13,003",20.35%,19.80%,20.90%,Supported,1.69E-179
+SHARE,Hypertension,Alternative 0.08/0.25,Frail,"8,440","3,241","5,199","3,228",31.59%,30.45%,32.76%,Supported,1.69E-179
+SHARE,Renal Disease,Primary 0.10/0.25,Fit,"1,697",11,"1,686",12,2.28%,0.94%,5.50%,Supported,4.64E-09
+SHARE,Renal Disease,Primary 0.10/0.25,Pre-frail,"2,632",40,"2,592",36,3.26%,2.14%,4.93%,Supported,4.64E-09
+SHARE,Renal Disease,Primary 0.10/0.25,Frail,823,33,790,9,,,,Fewer than 10 at risk,4.64E-09
+SHARE,Renal Disease,Alternative 0.10/0.21,Fit,"1,697",11,"1,686",12,2.28%,0.94%,5.50%,Supported,4.17E-09
+SHARE,Renal Disease,Alternative 0.10/0.21,Pre-frail,"2,407",34,"2,373",36,3.13%,1.99%,4.92%,Supported,4.17E-09
+SHARE,Renal Disease,Alternative 0.10/0.21,Frail,"1,048",39,"1,009",9,,,,Fewer than 10 at risk,4.17E-09
+SHARE,Renal Disease,Alternative 0.08/0.25,Fit,"1,697",11,"1,686",12,2.28%,0.94%,5.50%,Supported,4.64E-09
+SHARE,Renal Disease,Alternative 0.08/0.25,Pre-frail,"2,632",40,"2,592",36,3.26%,2.14%,4.93%,Supported,4.64E-09
+SHARE,Renal Disease,Alternative 0.08/0.25,Frail,823,33,790,9,,,,Fewer than 10 at risk,4.64E-09
+SHARE,Lung Disease,Primary 0.10/0.25,Fit,"25,086","1,174","23,912","15,138",2.26%,2.07%,2.48%,Supported,3.80E-218
+SHARE,Lung Disease,Primary 0.10/0.25,Pre-frail,"37,990","2,617","35,373","21,063",4.48%,4.25%,4.72%,Supported,3.80E-218
+SHARE,Lung Disease,Primary 0.10/0.25,Frail,"15,423","1,726","13,697","7,033",8.55%,8.05%,9.09%,Supported,3.80E-218
+SHARE,Lung Disease,Alternative 0.10/0.21,Fit,"25,086","1,174","23,912","15,138",2.26%,2.07%,2.48%,Supported,3.13E-215
+SHARE,Lung Disease,Alternative 0.10/0.21,Pre-frail,"32,989","2,157","30,832","18,438",4.19%,3.95%,4.44%,Supported,3.13E-215
+SHARE,Lung Disease,Alternative 0.10/0.21,Frail,"20,424","2,186","18,238","9,658",8.00%,7.58%,8.45%,Supported,3.13E-215
+SHARE,Lung Disease,Alternative 0.08/0.25,Fit,"25,086","1,174","23,912","15,138",2.26%,2.07%,2.48%,Supported,3.80E-218
+SHARE,Lung Disease,Alternative 0.08/0.25,Pre-frail,"37,990","2,617","35,373","21,063",4.48%,4.25%,4.72%,Supported,3.80E-218
+SHARE,Lung Disease,Alternative 0.08/0.25,Frail,"15,423","1,726","13,697","7,033",8.55%,8.05%,9.09%,Supported,3.80E-218
+SHARE,Parkinson's,Primary 0.10/0.25,Fit,"25,648",177,"25,471","15,710",0.21%,0.15%,0.28%,Supported,1.35E-79
+SHARE,Parkinson's,Primary 0.10/0.25,Pre-frail,"39,745",399,"39,346","22,577",0.48%,0.40%,0.56%,Supported,1.35E-79
+SHARE,Parkinson's,Primary 0.10/0.25,Frail,"17,159",382,"16,777","8,153",1.70%,1.48%,1.94%,Supported,1.35E-79
+SHARE,Parkinson's,Alternative 0.10/0.21,Fit,"25,648",177,"25,471","15,710",0.21%,0.15%,0.28%,Supported,6.21E-70
+SHARE,Parkinson's,Alternative 0.10/0.21,Pre-frail,"34,412",326,"34,086","19,663",0.44%,0.36%,0.52%,Supported,6.21E-70
+SHARE,Parkinson's,Alternative 0.10/0.21,Frail,"22,492",455,"22,037","11,067",1.46%,1.29%,1.66%,Supported,6.21E-70
+SHARE,Parkinson's,Alternative 0.08/0.25,Fit,"25,648",177,"25,471","15,710",0.21%,0.15%,0.28%,Supported,1.35E-79
+SHARE,Parkinson's,Alternative 0.08/0.25,Pre-frail,"39,745",399,"39,346","22,577",0.48%,0.40%,0.56%,Supported,1.35E-79
+SHARE,Parkinson's,Alternative 0.08/0.25,Frail,"17,159",382,"16,777","8,153",1.70%,1.48%,1.94%,Supported,1.35E-79
+SHARE,Gastric Disease,Primary 0.10/0.25,Fit,"24,738",784,"23,954","15,015",1.80%,1.62%,1.99%,Supported,2.07E-169
+SHARE,Gastric Disease,Primary 0.10/0.25,Pre-frail,"37,645","1,680","35,965","21,065",2.92%,2.73%,3.13%,Supported,2.07E-169
+SHARE,Gastric Disease,Primary 0.10/0.25,Frail,"15,558","1,222","14,336","7,100",6.41%,5.97%,6.89%,Supported,2.07E-169
+SHARE,Gastric Disease,Alternative 0.10/0.21,Fit,"24,738",784,"23,954","15,015",1.80%,1.62%,1.99%,Supported,2.28E-156
+SHARE,Gastric Disease,Alternative 0.10/0.21,Pre-frail,"32,673","1,397","31,276","18,427",2.83%,2.63%,3.04%,Supported,2.28E-156
+SHARE,Gastric Disease,Alternative 0.10/0.21,Frail,"20,530","1,505","19,025","9,738",5.69%,5.33%,6.08%,Supported,2.28E-156
+SHARE,Gastric Disease,Alternative 0.08/0.25,Fit,"24,738",784,"23,954","15,015",1.80%,1.62%,1.99%,Supported,2.07E-169
+SHARE,Gastric Disease,Alternative 0.08/0.25,Pre-frail,"37,645","1,680","35,965","21,065",2.92%,2.73%,3.13%,Supported,2.07E-169
+SHARE,Gastric Disease,Alternative 0.08/0.25,Frail,"15,558","1,222","14,336","7,100",6.41%,5.97%,6.89%,Supported,2.07E-169
+SHARE,Stroke,Primary 0.10/0.25,Fit,"25,320","1,031","24,289","15,376",1.83%,1.65%,2.02%,Supported,1.47E-251
+SHARE,Stroke,Primary 0.10/0.25,Pre-frail,"38,868","2,155","36,713","21,785",2.92%,2.74%,3.12%,Supported,1.47E-251
+SHARE,Stroke,Primary 0.10/0.25,Frail,"15,793","1,641","14,152","7,308",8.22%,7.73%,8.75%,Supported,1.47E-251
+SHARE,Stroke,Alternative 0.10/0.21,Fit,"25,320","1,031","24,289","15,376",1.83%,1.65%,2.02%,Supported,1.66E-226
+SHARE,Stroke,Alternative 0.10/0.21,Pre-frail,"33,737","1,788","31,949","19,042",2.69%,2.50%,2.90%,Supported,1.66E-226
+SHARE,Stroke,Alternative 0.10/0.21,Frail,"20,924","2,008","18,916","10,051",7.27%,6.86%,7.70%,Supported,1.66E-226
+SHARE,Stroke,Alternative 0.08/0.25,Fit,"25,320","1,031","24,289","15,376",1.83%,1.65%,2.02%,Supported,1.47E-251
+SHARE,Stroke,Alternative 0.08/0.25,Pre-frail,"38,868","2,155","36,713","21,785",2.92%,2.74%,3.12%,Supported,1.47E-251
+SHARE,Stroke,Alternative 0.08/0.25,Frail,"15,793","1,641","14,152","7,308",8.22%,7.73%,8.75%,Supported,1.47E-251
